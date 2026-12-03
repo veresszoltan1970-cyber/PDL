@@ -177,7 +177,7 @@
   },
   {
     "datum": "2026.05.06",
-    "hazai_csapat": "MNB SK1",
+    "hazai_csapat": "MNB SK 1",
     "vendeg_csapat": "Raiffeisen",
     "papir_vegeredmeny": "8 : 4",
     "helyszin": "KATAKOMBA",
@@ -185,28 +185,28 @@
     "statisztikak": [
       {
         "nev": "Csjernyik István",
-        "csapat": "MNB SK1",
+        "csapat": "MNB SK 1",
         "d_140": 1,
         "d_170": 0,
         "co_70": 1
       },
       {
         "nev": "Tengely Veronika",
-        "csapat": "MNB SK1",
+        "csapat": "MNB SK 1",
         "d_140": 0,
         "d_170": 0,
         "co_70": 0
       },
       {
         "nev": "Nágel Balázs",
-        "csapat": "MNB SK1",
+        "csapat": "MNB SK 1",
         "d_140": 0,
         "d_170": 0,
         "co_70": 0
       },
       {
         "nev": "Katona József",
-        "csapat": "MNB SK1",
+        "csapat": "MNB SK 1",
         "d_140": 0,
         "d_170": 0,
         "co_70": 0
