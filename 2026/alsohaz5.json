@@ -1,0 +1,502 @@
+[
+  {
+    "datum": "2026.12.02",
+    "hazai_csapat": "COFIDIS",
+    "vendeg_csapat": "ERTSE",
+    "papir_vegeredmeny": "4 : 8",
+    "helyszin": "KATAKOMBA",
+    "tipus": "rajatszas_also",
+    "statisztikak": [
+      {
+        "nev": "CZUDAR FARKAS",
+        "csapat": "COFIDIS",
+        "d_140": 1,
+        "d_170": 0,
+        "co_70": 0
+      },
+      {
+        "nev": "KERÉKGYÁRTÓ JÓZSEF",
+        "csapat": "COFIDIS",
+        "d_140": 0,
+        "d_170": 0,
+        "co_70": 0
+      },
+      {
+        "nev": "NÉMETH ANIKÓ",
+        "csapat": "COFIDIS",
+        "d_140": 0,
+        "d_170": 0,
+        "co_70": 0
+      },
+      {
+        "nev": "BRUZSIK NIKOLETT TRINITI",
+        "csapat": "ERTSE",
+        "d_140": 4,
+        "d_170": 0,
+        "co_70": 0
+      },
+      {
+        "nev": "CSÍK BALÁZS",
+        "csapat": "ERTSE",
+        "d_140": 4,
+        "d_170": 0,
+        "co_70": 0
+      },
+      {
+        "nev": "KÖNYŰ JÁNOS",
+        "csapat": "ERTSE",
+        "d_140": 1,
+        "d_170": 0,
+        "co_70": 0
+      }
+    ],
+    "meccsek": [
+      {
+        "szam": 1,
+        "tipus": "egyeni",
+        "hazai": "CZUDAR FARKAS",
+        "vendeg": "CSÍK BALÁZS",
+        "eredmeny": "0:2",
+        "h_atlag": 39.1,
+        "v_atlag": 55.7
+      },
+      {
+        "szam": 2,
+        "tipus": "egyeni",
+        "hazai": "KERÉKGYÁRTÓ JÓZSEF",
+        "vendeg": "BRUZSIK NIKOLETT TRINITI",
+        "eredmeny": "2:0",
+        "h_atlag": 43.6,
+        "v_atlag": 30
+      },
+      {
+        "szam": 3,
+        "tipus": "egyeni",
+        "hazai": "NÉMETH ANIKÓ",
+        "vendeg": "KÖNYŰ JÁNOS",
+        "eredmeny": "0:2",
+        "h_atlag": 35.6,
+        "v_atlag": 46.3
+      },
+      {
+        "szam": 4,
+        "tipus": "paros",
+        "hazai": "CZUDAR FARKAS - KERÉKGYÁRTÓ JÓZSEF",
+        "vendeg": "BRUZSIK NIKOLETT TRINITI - CSÍK BALÁZS",
+        "eredmeny": "2:1",
+        "h_atlag": 0,
+        "v_atlag": 0
+      },
+      {
+        "szam": 5,
+        "tipus": "egyeni",
+        "hazai": "KERÉKGYÁRTÓ JÓZSEF",
+        "vendeg": "KÖNYŰ JÁNOS",
+        "eredmeny": "0:2",
+        "h_atlag": 46.1,
+        "v_atlag": 55.7
+      },
+      {
+        "szam": 6,
+        "tipus": "egyeni",
+        "hazai": "NÉMETH ANIKÓ",
+        "vendeg": "CSÍK BALÁZS",
+        "eredmeny": "0:2",
+        "h_atlag": 44.6,
+        "v_atlag": 61.3
+      },
+      {
+        "szam": 7,
+        "tipus": "egyeni",
+        "hazai": "CZUDAR FARKAS",
+        "vendeg": "BRUZSIK NIKOLETT TRINITI",
+        "eredmeny": "2:0",
+        "h_atlag": 29.6,
+        "v_atlag": 23.7
+      },
+      {
+        "szam": 8,
+        "tipus": "paros",
+        "hazai": "KERÉKGYÁRTÓ JÓZSEF - NÉMETH ANIKÓ",
+        "vendeg": "CSÍK BALÁZS - KÖNYŰ JÁNOS",
+        "eredmeny": "0:2",
+        "h_atlag": 0,
+        "v_atlag": 0
+      },
+      {
+        "szam": 9,
+        "tipus": "egyeni",
+        "hazai": "CZUDAR FARKAS",
+        "vendeg": "KÖNYŰ JÁNOS",
+        "eredmeny": "0:2",
+        "h_atlag": 44.4,
+        "v_atlag": 49.3
+      },
+      {
+        "szam": 10,
+        "tipus": "egyeni",
+        "hazai": "NÉMETH ANIKÓ",
+        "vendeg": "BRUZSIK NIKOLETT TRINITI",
+        "eredmeny": "2:0",
+        "h_atlag": 27.7,
+        "v_atlag": 24.9
+      },
+      {
+        "szam": 11,
+        "tipus": "egyeni",
+        "hazai": "KERÉKGYÁRTÓ JÓZSEF",
+        "vendeg": "CSÍK BALÁZS",
+        "eredmeny": "0:2",
+        "h_atlag": 45.3,
+        "v_atlag": 48.5
+      },
+      {
+        "szam": 12,
+        "tipus": "paros",
+        "hazai": "CZUDAR FARKAS - NÉMETH ANIKÓ",
+        "vendeg": "BRUZSIK NIKOLETT TRINITI - KÖNYŰ JÁNOS",
+        "eredmeny": "1:2",
+        "h_atlag": 0,
+        "v_atlag": 0
+      }
+    ]
+  },
+  {
+    "datum": "2026.12.02",
+    "hazai_csapat": "MBH 2",
+    "vendeg_csapat": "UNICREDIT",
+    "papir_vegeredmeny": "8 : 4",
+    "helyszin": "KATAKOMBA",
+    "tipus": "rajatszas_also",
+    "statisztikak": [
+      {
+        "nev": "Wéber Domonkos",
+        "csapat": "MBH 2",
+        "d_140": 0,
+        "d_170": 0,
+        "co_70": 0
+      },
+      {
+        "nev": "Kovács Ildikó",
+        "csapat": "MBH 2",
+        "d_140": 0,
+        "d_170": 0,
+        "co_70": 0
+      },
+      {
+        "nev": "Szász Tamás",
+        "csapat": "MBH 2",
+        "d_140": 1,
+        "d_170": 0,
+        "co_70": 0
+      },
+      {
+        "nev": "Khotricza Tamás",
+        "csapat": "MBH 2",
+        "d_140": 2,
+        "d_170": 0,
+        "co_70": 0
+      },
+      {
+        "nev": "Deák Csongor",
+        "csapat": "UNICREDIT",
+        "d_140": 1,
+        "d_170": 0,
+        "co_70": 0
+      },
+      {
+        "nev": "Kollár Ildikó",
+        "csapat": "UNICREDIT",
+        "d_140": 0,
+        "d_170": 0,
+        "co_70": 0
+      },
+      {
+        "nev": "Horváth Zoltán",
+        "csapat": "UNICREDIT",
+        "d_140": 0,
+        "d_170": 0,
+        "co_70": 1
+      },
+      {
+        "nev": "Tóth Viktor",
+        "csapat": "UNICREDIT",
+        "d_140": 0,
+        "d_170": 0,
+        "co_70": 0
+      }
+    ],
+    "meccsek": [
+      {
+        "szam": 1,
+        "tipus": "egyeni",
+        "hazai": "Wéber Domonkos",
+        "vendeg": "Kollár Ildikó",
+        "eredmeny": "0:2",
+        "h_atlag": 35.91,
+        "v_atlag": 34.37
+      },
+      {
+        "szam": 2,
+        "tipus": "egyeni",
+        "hazai": "Kovács Ildikó",
+        "vendeg": "Deák Csongor",
+        "eredmeny": "1:2",
+        "h_atlag": 34.13,
+        "v_atlag": 43.03
+      },
+      {
+        "szam": 3,
+        "tipus": "egyeni",
+        "hazai": "Szász Tamás",
+        "vendeg": "Horváth Zoltán",
+        "eredmeny": "2:0",
+        "h_atlag": 58.9,
+        "v_atlag": 34.1
+      },
+      {
+        "szam": 4,
+        "tipus": "paros",
+        "hazai": "Wéber Domonkos - Kovács Ildikó",
+        "vendeg": "Deák Csongor - Kollár Ildikó",
+        "eredmeny": "2:1",
+        "h_atlag": 0,
+        "v_atlag": 0
+      },
+      {
+        "szam": 5,
+        "tipus": "egyeni",
+        "hazai": "Kovács Ildikó",
+        "vendeg": "Horváth Zoltán",
+        "eredmeny": "2:1",
+        "h_atlag": 32.12,
+        "v_atlag": 37.75
+      },
+      {
+        "szam": 6,
+        "tipus": "egyeni",
+        "hazai": "Szász Tamás",
+        "vendeg": "Kollár Ildikó",
+        "eredmeny": "2:0",
+        "h_atlag": 48.5,
+        "v_atlag": 32.7
+      },
+      {
+        "szam": 7,
+        "tipus": "egyeni",
+        "hazai": "Khotricza Tamás",
+        "vendeg": "Deák Csongor",
+        "eredmeny": "2:1",
+        "h_atlag": 49.97,
+        "v_atlag": 44.05
+      },
+      {
+        "szam": 8,
+        "tipus": "paros",
+        "hazai": "Kovács Ildikó - Szász Tamás",
+        "vendeg": "Kollár Ildikó - Horváth Zoltán",
+        "eredmeny": "2:0",
+        "h_atlag": 0,
+        "v_atlag": 0
+      },
+      {
+        "szam": 9,
+        "tipus": "egyeni",
+        "hazai": "Khotricza Tamás",
+        "vendeg": "Horváth Zoltán",
+        "eredmeny": "1:2",
+        "h_atlag": 42.58,
+        "v_atlag": 47.9
+      },
+      {
+        "szam": 10,
+        "tipus": "egyeni",
+        "hazai": "Szász Tamás",
+        "vendeg": "Tóth Viktor",
+        "eredmeny": "2:1",
+        "h_atlag": 64.48,
+        "v_atlag": 53.3
+      },
+      {
+        "szam": 11,
+        "tipus": "egyeni",
+        "hazai": "Kovács Ildikó",
+        "vendeg": "Kollár Ildikó",
+        "eredmeny": "1:2",
+        "h_atlag": 33.13,
+        "v_atlag": 33.2
+      },
+      {
+        "szam": 12,
+        "tipus": "paros",
+        "hazai": "Khotricza Tamás - Szász Tamás",
+        "vendeg": "Tóth Viktor - Horváth Zoltán",
+        "eredmeny": "2:0",
+        "h_atlag": 0,
+        "v_atlag": 0
+      }
+    ]
+  },
+  {
+    "datum": "2026.12.02",
+    "hazai_csapat": "GARANTIQA",
+    "vendeg_csapat": "K&H",
+    "papir_vegeredmeny": "4 : 8",
+    "helyszin": "KATAKOMBA",
+    "tipus": "rajatszas_also",
+    "statisztikak": [
+      {
+        "nev": "Beregi Gabriella",
+        "csapat": "GARANTIQA",
+        "d_140": 0,
+        "d_170": 0,
+        "co_70": 0
+      },
+      {
+        "nev": "Kovács István",
+        "csapat": "GARANTIQA",
+        "d_140": 0,
+        "d_170": 0,
+        "co_70": 1
+      },
+      {
+        "nev": "Nagy Sándor Mátyás",
+        "csapat": "GARANTIQA",
+        "d_140": 0,
+        "d_170": 0,
+        "co_70": 0
+      },
+      {
+        "nev": "Németh Levente",
+        "csapat": "K&H",
+        "d_140": 0,
+        "d_170": 0,
+        "co_70": 0
+      },
+      {
+        "nev": "Major Veres Kata",
+        "csapat": "K&H",
+        "d_140": 0,
+        "d_170": 0,
+        "co_70": 0
+      },
+      {
+        "nev": "Bodnár András",
+        "csapat": "K&H",
+        "d_140": 0,
+        "d_170": 0,
+        "co_70": 1
+      }
+    ],
+    "meccsek": [
+      {
+        "szam": 1,
+        "tipus": "egyeni",
+        "hazai": "Beregi Gabriella",
+        "vendeg": "Major Veres Kata",
+        "eredmeny": "2:1",
+        "h_atlag": 26.57,
+        "v_atlag": 27
+      },
+      {
+        "szam": 2,
+        "tipus": "egyeni",
+        "hazai": "Kovács István",
+        "vendeg": "Németh Levente",
+        "eredmeny": "0:2",
+        "h_atlag": 31.87,
+        "v_atlag": 33.32
+      },
+      {
+        "szam": 3,
+        "tipus": "egyeni",
+        "hazai": "Nagy Sándor Mátyás",
+        "vendeg": "Bodnár András",
+        "eredmeny": "1:2",
+        "h_atlag": 39.03,
+        "v_atlag": 42.25
+      },
+      {
+        "szam": 4,
+        "tipus": "paros",
+        "hazai": "Beregi Gabriella - Kovács István",
+        "vendeg": "Németh Levente - Major Veres Kata",
+        "eredmeny": "2:0",
+        "h_atlag": 0,
+        "v_atlag": 0
+      },
+      {
+        "szam": 5,
+        "tipus": "egyeni",
+        "hazai": "Kovács István",
+        "vendeg": "Bodnár András",
+        "eredmeny": "1:2",
+        "h_atlag": 41.74,
+        "v_atlag": 42.89
+      },
+      {
+        "szam": 6,
+        "tipus": "egyeni",
+        "hazai": "Nagy Sándor Mátyás",
+        "vendeg": "Major Veres Kata",
+        "eredmeny": "2:1",
+        "h_atlag": 30.33,
+        "v_atlag": 23.09
+      },
+      {
+        "szam": 7,
+        "tipus": "egyeni",
+        "hazai": "Beregi Gabriella",
+        "vendeg": "Németh Levente",
+        "eredmeny": "2:1",
+        "h_atlag": 39.1,
+        "v_atlag": 42.26
+      },
+      {
+        "szam": 8,
+        "tipus": "paros",
+        "hazai": "Kovács István - Nagy Sándor Mátyás",
+        "vendeg": "Major Veres Kata - Bodnár András",
+        "eredmeny": "1:2",
+        "h_atlag": 0,
+        "v_atlag": 0
+      },
+      {
+        "szam": 9,
+        "tipus": "egyeni",
+        "hazai": "Beregi Gabriella",
+        "vendeg": "Bodnár András",
+        "eredmeny": "0:2",
+        "h_atlag": 33.69,
+        "v_atlag": 44.21
+      },
+      {
+        "szam": 10,
+        "tipus": "egyeni",
+        "hazai": "Nagy Sándor Mátyás",
+        "vendeg": "Németh Levente",
+        "eredmeny": "0:2",
+        "h_atlag": 32.1,
+        "v_atlag": 33.03
+      },
+      {
+        "szam": 11,
+        "tipus": "egyeni",
+        "hazai": "Kovács István",
+        "vendeg": "Major Veres Kata",
+        "eredmeny": "0:2",
+        "h_atlag": 25.33,
+        "v_atlag": 28.09
+      },
+      {
+        "szam": 12,
+        "tipus": "paros",
+        "hazai": "Beregi Gabriella - Nagy Sándor Mátyás",
+        "vendeg": "Németh Levente - Bodnár András",
+        "eredmeny": "1:2",
+        "h_atlag": 0,
+        "v_atlag": 0
+      }
+    ]
+  }
+]
