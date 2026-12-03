@@ -128,12 +128,6 @@
     "url": "https://raw.githubusercontent.com/veresszoltan1970-cyber/PDL/main/2026/felsohaz5.json"
   },
   {
-    "tipus": "rajatszas_felso",
-    "fordulo": 6,
-    "nev": "Rájátszás 6.",
-    "url": "https://gist.githubusercontent.com/veresszoltan1970-cyber/IDE_JON_A_6_FELSO_RAW_LINKJE/raw"
-  },
-  {
     "tipus": "rajatszas_also",
     "fordulo": 1,
     "nev": "Rájátszás 1.",
@@ -162,11 +156,5 @@
     "fordulo": 5,
     "nev": "Rájátszás 5.",
     "url": "https://raw.githubusercontent.com/veresszoltan1970-cyber/PDL/main/2026/alsohaz5.json"
-  },
-  {
-    "tipus": "rajatszas_also",
-    "fordulo": 6,
-    "nev": "Rájátszás 6.",
-    "url": "https://gist.githubusercontent.com/veresszoltan1970-cyber/IDE_JON_A_6_ALSO_RAW_LINKJE/raw"
   }
 ]
