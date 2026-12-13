@@ -1,0 +1,76 @@
+{
+  "forras": "web_scorer_501_merged_12",
+  "datum": "2026-12-12",
+  "szakasz": "alapszakasz",
+  "ag": null,
+  "fordulo": "1. Forduló",
+  "forduloNev": "1. Forduló",
+  "tipus": "alapszakasz",
+  "hazai_csapat": "OTP 1",
+  "vendeg_csapat": "UNICREDIT",
+  "papir_vegeredmeny": "2:0",
+  "osszes_leg": "4:1",
+  "reszmeccsek_szama": 2,
+  "meccsek": [
+    {
+      "reszmeccs_sorszam": 1,
+      "blokk": 1,
+      "hazai": "Asztalán Teréz",
+      "vendeg": "Belicza Fanni Mirella",
+      "eredmeny": "2:1",
+      "h_atlag": 111.57,
+      "v_atlag": 103.54,
+      "h_max_kiszallo": 81,
+      "v_max_kiszallo": 40
+    },
+    {
+      "reszmeccs_sorszam": 4,
+      "blokk": 1,
+      "hazai": "Asztalán Teréz & Bakondi Milán",
+      "vendeg": "Belicza Fanni Mirella & Deák Csongor",
+      "eredmeny": "2:0",
+      "h_atlag": 167,
+      "v_atlag": 168.4,
+      "h_max_kiszallo": 150,
+      "v_max_kiszallo": 0
+    }
+  ],
+  "statisztikak": [
+    {
+      "nev": "Asztalán Teréz",
+      "csapat": "OTP 1",
+      "d_170": 5,
+      "d_140": 7,
+      "do_100": 2,
+      "co_70": 1,
+      "extra_pont": 22
+    },
+    {
+      "nev": "Belicza Fanni Mirella",
+      "csapat": "UNICREDIT",
+      "d_170": 5,
+      "d_140": 6,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 16
+    },
+    {
+      "nev": "Bakondi Milán",
+      "csapat": "OTP 1",
+      "d_170": 4,
+      "d_140": 2,
+      "do_100": 2,
+      "co_70": 0,
+      "extra_pont": 14
+    },
+    {
+      "nev": "Deák Csongor",
+      "csapat": "UNICREDIT",
+      "d_170": 4,
+      "d_140": 1,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 9
+    }
+  ]
+}
