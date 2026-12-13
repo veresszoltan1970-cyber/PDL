@@ -424,5 +424,52 @@
     "papir_vegeredmeny": "6:6",
     "osszes_leg": "12:12",
     "reszmeccsek_szama": 12
+  },
+  {
+    "forras": "github_inbox_merged",
+    "datum": "2027-01-15",
+    "szakasz": "alapszakasz",
+    "ag": null,
+    "fordulo": 1,
+    "forduloNev": "1. Forduló",
+    "tipus": "alapszakasz",
+    "hazai_csapat": "COFIDIS",
+    "vendeg_csapat": "ERSTE",
+    "meccsek": [
+      {
+        "reszmeccs_sorszam": 2,
+        "blokk": 1,
+        "hazai": "Bányainé Kocsis Mariann",
+        "vendeg": "Bruzsik Nikolett Triniti",
+        "eredmeny": "2:0",
+        "h_atlag": 130.7,
+        "v_atlag": 62.57,
+        "h_max_kiszallo": 141,
+        "v_max_kiszallo": 0
+      }
+    ],
+    "statisztikak": [
+      {
+        "nev": "Bányainé Kocsis Mariann",
+        "csapat": "COFIDIS",
+        "d_170": 2,
+        "d_140": 4,
+        "do_100": 1,
+        "co_70": 0,
+        "extra_pont": 10
+      },
+      {
+        "nev": "Bruzsik Nikolett Triniti",
+        "csapat": "ERSTE",
+        "d_170": 0,
+        "d_140": 3,
+        "do_100": 0,
+        "co_70": 0,
+        "extra_pont": 3
+      }
+    ],
+    "papir_vegeredmeny": "1:0",
+    "osszes_leg": "2:0",
+    "reszmeccsek_szama": 1
   }
 ]
