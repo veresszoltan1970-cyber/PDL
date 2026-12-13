@@ -1,0 +1,35 @@
+name: Merge Inbox Matches (2027+)
+
+on:
+  push:
+    paths:
+      - "inbox/**/*.json"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  merge:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Merge 2027+ match JSONs
+        run: node scripts/merge-inbox.js
+
+      - name: Commit updated season files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: merge inbox match files (2027+)"
+            git push
+          fi
