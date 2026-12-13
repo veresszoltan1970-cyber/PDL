@@ -493,6 +493,39 @@
         "v_atlag": 63.29,
         "h_max_kiszallo": 81,
         "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 3,
+        "blokk": 1,
+        "hazai": "Janisch Ádám",
+        "vendeg": "Fülöp Ádám",
+        "eredmeny": "2:1",
+        "h_atlag": 83.35,
+        "v_atlag": 80.33,
+        "h_max_kiszallo": 91,
+        "v_max_kiszallo": 167
+      },
+      {
+        "reszmeccs_sorszam": 9,
+        "blokk": 3,
+        "hazai": "???",
+        "vendeg": "Fülöp Ádám",
+        "eredmeny": "0:2",
+        "h_atlag": 0,
+        "v_atlag": 0,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 12,
+        "blokk": 3,
+        "hazai": "??? & Sütő Zsolt",
+        "vendeg": "Bodnár András & Fülöp Ádám",
+        "eredmeny": "0:2",
+        "h_atlag": 0,
+        "v_atlag": 0,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 0
       }
     ],
     "statisztikak": [
@@ -513,10 +546,37 @@
         "do_100": 0,
         "co_70": 0,
         "extra_pont": 3
+      },
+      {
+        "nev": "Janisch Ádám",
+        "csapat": "GARANTIQA",
+        "d_170": 0,
+        "d_140": 1,
+        "do_100": 0,
+        "co_70": 2,
+        "extra_pont": 3
+      },
+      {
+        "nev": "Fülöp Ádám",
+        "csapat": "K&H",
+        "d_170": 0,
+        "d_140": 1,
+        "do_100": 1,
+        "co_70": 0,
+        "extra_pont": 3
+      },
+      {
+        "nev": "Sütő Zsolt",
+        "csapat": "GARANTIQA",
+        "d_170": 0,
+        "d_140": 0,
+        "do_100": 0,
+        "co_70": 0,
+        "extra_pont": 0
       }
     ],
-    "papir_vegeredmeny": "1:0",
-    "osszes_leg": "2:0",
-    "reszmeccsek_szama": 1
+    "papir_vegeredmeny": "2:2",
+    "osszes_leg": "4:5",
+    "reszmeccsek_szama": 4
   }
 ]
