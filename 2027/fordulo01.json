@@ -517,6 +517,17 @@
         "v_max_kiszallo": 0
       },
       {
+        "reszmeccs_sorszam": 10,
+        "blokk": 3,
+        "hazai": "Sütő Zsolt",
+        "vendeg": "Bodnár András",
+        "eredmeny": "2:0",
+        "h_atlag": 167,
+        "v_atlag": 77.4,
+        "h_max_kiszallo": 141,
+        "v_max_kiszallo": 0
+      },
+      {
         "reszmeccs_sorszam": 12,
         "blokk": 3,
         "hazai": "??? & Sütő Zsolt",
@@ -541,11 +552,11 @@
       {
         "nev": "Bodnár András",
         "csapat": "K&H",
-        "d_170": 0,
+        "d_170": 2,
         "d_140": 3,
         "do_100": 0,
         "co_70": 0,
-        "extra_pont": 3
+        "extra_pont": 7
       },
       {
         "nev": "Janisch Ádám",
@@ -568,15 +579,15 @@
       {
         "nev": "Sütő Zsolt",
         "csapat": "GARANTIQA",
-        "d_170": 0,
-        "d_140": 0,
-        "do_100": 0,
+        "d_170": 4,
+        "d_140": 2,
+        "do_100": 2,
         "co_70": 0,
-        "extra_pont": 0
+        "extra_pont": 14
       }
     ],
-    "papir_vegeredmeny": "2:2",
-    "osszes_leg": "4:5",
-    "reszmeccsek_szama": 4
+    "papir_vegeredmeny": "3:2",
+    "osszes_leg": "6:5",
+    "reszmeccsek_szama": 5
   }
 ]
