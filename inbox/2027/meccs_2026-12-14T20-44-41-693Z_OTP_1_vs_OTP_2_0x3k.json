@@ -1,0 +1,264 @@
+{
+  "forras": "web_scorer_501_merged_12",
+  "datum": "2027-01-15",
+  "szakasz": "alapszakasz",
+  "ag": null,
+  "fordulo": "1. Forduló",
+  "forduloNev": "1. Forduló",
+  "tipus": "alapszakasz",
+  "hazai_csapat": "OTP 1",
+  "vendeg_csapat": "OTP 2",
+  "papir_vegeredmeny": "4:2",
+  "osszes_leg": "8:5",
+  "reszmeccsek_szama": 6,
+  "meccsek": [
+    {
+      "reszmeccs_sorszam": 1,
+      "blokk": 1,
+      "hazai": "Asztalán Teréz",
+      "vendeg": "Bárdos Boglárka",
+      "eredmeny": "2:0",
+      "h_atlag": 143.14,
+      "v_atlag": 51,
+      "h_max_kiszallo": 141,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 2,
+      "blokk": 1,
+      "hazai": "Bakondi Milán",
+      "vendeg": "Benkő Lajos",
+      "eredmeny": "2:0",
+      "h_atlag": 130.7,
+      "v_atlag": 7.14,
+      "h_max_kiszallo": 81,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 3,
+      "blokk": 1,
+      "hazai": "Janisch Ádám",
+      "vendeg": "Fülöp Ádám",
+      "eredmeny": "2:1",
+      "h_atlag": 83.35,
+      "v_atlag": 80.33,
+      "h_max_kiszallo": 91,
+      "v_max_kiszallo": 167
+    },
+    {
+      "reszmeccs_sorszam": 9,
+      "blokk": 3,
+      "hazai": "???",
+      "vendeg": "Fülöp Ádám",
+      "eredmeny": "0:2",
+      "h_atlag": 0,
+      "v_atlag": 0,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 10,
+      "blokk": 3,
+      "hazai": "Sütő Zsolt",
+      "vendeg": "Bodnár András",
+      "eredmeny": "2:0",
+      "h_atlag": 167,
+      "v_atlag": 77.4,
+      "h_max_kiszallo": 141,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 12,
+      "blokk": 3,
+      "hazai": "??? & Sütő Zsolt",
+      "vendeg": "Bodnár András & Fülöp Ádám",
+      "eredmeny": "0:2",
+      "h_atlag": 0,
+      "v_atlag": 0,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 0
+    }
+  ],
+  "statisztikak": [
+    {
+      "nev": "Asztalán Teréz",
+      "csapat": "OTP 1",
+      "d_170": 2,
+      "d_140": 4,
+      "do_100": 1,
+      "co_70": 1,
+      "extra_pont": 11
+    },
+    {
+      "nev": "Bárdos Boglárka",
+      "csapat": "OTP 2",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 2
+    },
+    {
+      "nev": "Bakondi Milán",
+      "csapat": "OTP 1",
+      "d_170": 1,
+      "d_140": 5,
+      "do_100": 0,
+      "co_70": 1,
+      "extra_pont": 8
+    },
+    {
+      "nev": "Benkő Lajos",
+      "csapat": "OTP 2",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 0
+    },
+    {
+      "nev": "Janisch Ádám",
+      "csapat": "OTP 1",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 0
+    },
+    {
+      "nev": "Fülöp Ádám",
+      "csapat": "OTP 2",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 0
+    },
+    {
+      "nev": "Janisch Ádám",
+      "csapat": "MNB SK 1",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 0
+    },
+    {
+      "nev": "Fülöp Ádám",
+      "csapat": "MNB SK 2",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 0
+    },
+    {
+      "nev": "Janisch Ádám",
+      "csapat": "MBH 1",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 0
+    },
+    {
+      "nev": "Fülöp Ádám",
+      "csapat": "MBH 2",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 0
+    },
+    {
+      "nev": "Janisch Ádám",
+      "csapat": "GARANTIQA",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 0,
+      "co_70": 2,
+      "extra_pont": 3
+    },
+    {
+      "nev": "Fülöp Ádám",
+      "csapat": "K&H",
+      "d_170": 0,
+      "d_140": 729,
+      "do_100": 729,
+      "co_70": 0,
+      "extra_pont": 2187
+    },
+    {
+      "nev": "Sütő Zsolt",
+      "csapat": "OTP 1",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 0
+    },
+    {
+      "nev": "Bodnár András",
+      "csapat": "OTP 2",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 0
+    },
+    {
+      "nev": "Sütő Zsolt",
+      "csapat": "MNB SK 1",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 0
+    },
+    {
+      "nev": "Bodnár András",
+      "csapat": "MNB SK 2",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 0
+    },
+    {
+      "nev": "Sütő Zsolt",
+      "csapat": "MBH 1",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 0
+    },
+    {
+      "nev": "Bodnár András",
+      "csapat": "MBH 2",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 0
+    },
+    {
+      "nev": "Bodnár András",
+      "csapat": "K&H",
+      "d_170": 128,
+      "d_140": 192,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 448
+    },
+    {
+      "nev": "Sütő Zsolt",
+      "csapat": "GARANTIQA",
+      "d_170": 256,
+      "d_140": 128,
+      "do_100": 128,
+      "co_70": 0,
+      "extra_pont": 896
+    }
+  ]
+}
