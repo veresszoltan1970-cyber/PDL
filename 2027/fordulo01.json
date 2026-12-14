@@ -707,10 +707,10 @@
         "nev": "Fülöp Ádám",
         "csapat": "K&H",
         "d_170": 0,
-        "d_140": 3,
-        "do_100": 3,
+        "d_140": 9,
+        "do_100": 9,
         "co_70": 0,
-        "extra_pont": 9
+        "extra_pont": 27
       },
       {
         "nev": "Sütő Zsolt",
@@ -733,20 +733,20 @@
       {
         "nev": "Bodnár András",
         "csapat": "K&H",
-        "d_170": 4,
-        "d_140": 6,
+        "d_170": 8,
+        "d_140": 12,
         "do_100": 0,
         "co_70": 0,
-        "extra_pont": 14
+        "extra_pont": 28
       },
       {
         "nev": "Sütő Zsolt",
         "csapat": "GARANTIQA",
-        "d_170": 8,
-        "d_140": 4,
-        "do_100": 4,
+        "d_170": 16,
+        "d_140": 8,
+        "do_100": 8,
         "co_70": 0,
-        "extra_pont": 28
+        "extra_pont": 56
       }
     ],
     "papir_vegeredmeny": "3:2",
