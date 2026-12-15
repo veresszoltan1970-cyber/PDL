@@ -55,6 +55,17 @@
         "v_max_kiszallo": 0
       },
       {
+        "reszmeccs_sorszam": 11,
+        "blokk": 3,
+        "hazai": "Bakondi Milán",
+        "vendeg": "Benkő Lajos",
+        "eredmeny": "0:2",
+        "h_atlag": 4,
+        "v_atlag": 6,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 0
+      },
+      {
         "reszmeccs_sorszam": 12,
         "blokk": 3,
         "hazai": "Asztalán Teréz & Kovács Erzsébet",
@@ -70,11 +81,11 @@
       {
         "nev": "Asztalán Teréz",
         "csapat": "OTP 1",
-        "d_170": 4,
-        "d_140": 2,
-        "do_100": 2,
+        "d_170": 8,
+        "d_140": 4,
+        "do_100": 4,
         "co_70": 0,
-        "extra_pont": 14
+        "extra_pont": 28
       },
       {
         "nev": "Bárdos Boglárka",
@@ -106,11 +117,11 @@
       {
         "nev": "Kovács Erzsébet",
         "csapat": "OTP 1",
-        "d_170": 4,
-        "d_140": 2,
-        "do_100": 2,
+        "d_170": 8,
+        "d_140": 4,
+        "do_100": 4,
         "co_70": 0,
-        "extra_pont": 14
+        "extra_pont": 28
       },
       {
         "nev": "Csák Márton",
@@ -122,8 +133,8 @@
         "extra_pont": 0
       }
     ],
-    "papir_vegeredmeny": "4:1",
-    "osszes_leg": "8:3",
-    "reszmeccsek_szama": 5
+    "papir_vegeredmeny": "4:2",
+    "osszes_leg": "8:5",
+    "reszmeccsek_szama": 6
   }
 ]
