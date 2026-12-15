@@ -42,6 +42,17 @@
         "v_atlag": 6,
         "h_max_kiszallo": 0,
         "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 5,
+        "blokk": 2,
+        "hazai": "Bakondi Milán",
+        "vendeg": "Csák Márton",
+        "eredmeny": "2:1",
+        "h_atlag": 4.67,
+        "v_atlag": 5,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 0
       }
     ],
     "statisztikak": [
@@ -100,8 +111,8 @@
         "extra_pont": 0
       }
     ],
-    "papir_vegeredmeny": "2:1",
-    "osszes_leg": "4:2",
-    "reszmeccsek_szama": 3
+    "papir_vegeredmeny": "3:1",
+    "osszes_leg": "6:3",
+    "reszmeccsek_szama": 4
   }
 ]
