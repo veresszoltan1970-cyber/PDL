@@ -77,6 +77,17 @@
         "v_max_kiszallo": 0
       },
       {
+        "reszmeccs_sorszam": 9,
+        "blokk": 3,
+        "hazai": "Asztalán Teréz",
+        "vendeg": "Csák Márton",
+        "eredmeny": "0:2",
+        "h_atlag": 2.5,
+        "v_atlag": 4.5,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 0
+      },
+      {
         "reszmeccs_sorszam": 10,
         "blokk": 3,
         "hazai": "Kovács Erzsébet",
@@ -166,8 +177,8 @@
         "extra_pont": 0
       }
     ],
-    "papir_vegeredmeny": "6:3",
-    "osszes_leg": "12:7",
-    "reszmeccsek_szama": 9
+    "papir_vegeredmeny": "6:4",
+    "osszes_leg": "12:9",
+    "reszmeccsek_szama": 10
   }
 ]
