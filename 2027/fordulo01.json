@@ -53,17 +53,28 @@
         "v_atlag": 5,
         "h_max_kiszallo": 0,
         "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 12,
+        "blokk": 3,
+        "hazai": "Asztalán Teréz & Kovács Erzsébet",
+        "vendeg": "Bárdos Boglárka & Csák Márton",
+        "eredmeny": "2:0",
+        "h_atlag": 143.14,
+        "v_atlag": 7.33,
+        "h_max_kiszallo": 141,
+        "v_max_kiszallo": 0
       }
     ],
     "statisztikak": [
       {
         "nev": "Asztalán Teréz",
         "csapat": "OTP 1",
-        "d_170": 0,
-        "d_140": 0,
-        "do_100": 0,
+        "d_170": 4,
+        "d_140": 2,
+        "do_100": 2,
         "co_70": 0,
-        "extra_pont": 0
+        "extra_pont": 14
       },
       {
         "nev": "Bárdos Boglárka",
@@ -95,11 +106,11 @@
       {
         "nev": "Kovács Erzsébet",
         "csapat": "OTP 1",
-        "d_170": 0,
-        "d_140": 0,
-        "do_100": 0,
+        "d_170": 4,
+        "d_140": 2,
+        "do_100": 2,
         "co_70": 0,
-        "extra_pont": 0
+        "extra_pont": 14
       },
       {
         "nev": "Csák Márton",
@@ -111,8 +122,8 @@
         "extra_pont": 0
       }
     ],
-    "papir_vegeredmeny": "3:1",
-    "osszes_leg": "6:3",
-    "reszmeccsek_szama": 4
+    "papir_vegeredmeny": "4:1",
+    "osszes_leg": "8:3",
+    "reszmeccsek_szama": 5
   }
 ]
