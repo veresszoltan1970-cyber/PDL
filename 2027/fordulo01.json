@@ -31,6 +31,17 @@
         "v_atlag": 2.5,
         "h_max_kiszallo": 0,
         "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 3,
+        "blokk": 1,
+        "hazai": "Kovács Erzsébet",
+        "vendeg": "Csák Márton",
+        "eredmeny": "0:2",
+        "h_atlag": 4,
+        "v_atlag": 6,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 0
       }
     ],
     "statisztikak": [
@@ -69,10 +80,28 @@
         "do_100": 0,
         "co_70": 0,
         "extra_pont": 0
+      },
+      {
+        "nev": "Kovács Erzsébet",
+        "csapat": "OTP 1",
+        "d_170": 0,
+        "d_140": 0,
+        "do_100": 0,
+        "co_70": 0,
+        "extra_pont": 0
+      },
+      {
+        "nev": "Csák Márton",
+        "csapat": "OTP 2",
+        "d_170": 0,
+        "d_140": 0,
+        "do_100": 0,
+        "co_70": 0,
+        "extra_pont": 0
       }
     ],
-    "papir_vegeredmeny": "2:0",
-    "osszes_leg": "4:0",
-    "reszmeccsek_szama": 2
+    "papir_vegeredmeny": "2:1",
+    "osszes_leg": "4:2",
+    "reszmeccsek_szama": 3
   }
 ]
