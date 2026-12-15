@@ -44,6 +44,17 @@
         "v_max_kiszallo": 0
       },
       {
+        "reszmeccs_sorszam": 4,
+        "blokk": 1,
+        "hazai": "Asztalán Teréz & Bakondi Milán",
+        "vendeg": "Bárdos Boglárka & Benkő Lajos",
+        "eredmeny": "2:0",
+        "h_atlag": 167,
+        "v_atlag": 4.2,
+        "h_max_kiszallo": 141,
+        "v_max_kiszallo": 0
+      },
+      {
         "reszmeccs_sorszam": 5,
         "blokk": 2,
         "hazai": "Bakondi Milán",
@@ -51,6 +62,28 @@
         "eredmeny": "2:1",
         "h_atlag": 4.67,
         "v_atlag": 5,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 6,
+        "blokk": 2,
+        "hazai": "Kovács Erzsébet",
+        "vendeg": "Benkő Lajos",
+        "eredmeny": "2:0",
+        "h_atlag": 107.36,
+        "v_atlag": 5.67,
+        "h_max_kiszallo": 81,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 10,
+        "blokk": 3,
+        "hazai": "Kovács Erzsébet",
+        "vendeg": "Bárdos Boglárka",
+        "eredmeny": "0:2",
+        "h_atlag": 3.5,
+        "v_atlag": 4,
         "h_max_kiszallo": 0,
         "v_max_kiszallo": 0
       },
@@ -81,11 +114,11 @@
       {
         "nev": "Asztalán Teréz",
         "csapat": "OTP 1",
-        "d_170": 8,
-        "d_140": 4,
-        "do_100": 4,
+        "d_170": 12,
+        "d_140": 6,
+        "do_100": 6,
         "co_70": 0,
-        "extra_pont": 28
+        "extra_pont": 42
       },
       {
         "nev": "Bárdos Boglárka",
@@ -99,11 +132,11 @@
       {
         "nev": "Bakondi Milán",
         "csapat": "OTP 1",
-        "d_170": 0,
-        "d_140": 0,
-        "do_100": 0,
+        "d_170": 4,
+        "d_140": 2,
+        "do_100": 2,
         "co_70": 0,
-        "extra_pont": 0
+        "extra_pont": 14
       },
       {
         "nev": "Benkő Lajos",
@@ -117,11 +150,11 @@
       {
         "nev": "Kovács Erzsébet",
         "csapat": "OTP 1",
-        "d_170": 8,
-        "d_140": 4,
+        "d_170": 9,
+        "d_140": 9,
         "do_100": 4,
-        "co_70": 0,
-        "extra_pont": 28
+        "co_70": 1,
+        "extra_pont": 36
       },
       {
         "nev": "Csák Márton",
@@ -133,8 +166,8 @@
         "extra_pont": 0
       }
     ],
-    "papir_vegeredmeny": "4:2",
-    "osszes_leg": "8:5",
-    "reszmeccsek_szama": 6
+    "papir_vegeredmeny": "6:3",
+    "osszes_leg": "12:7",
+    "reszmeccsek_szama": 9
   }
 ]
