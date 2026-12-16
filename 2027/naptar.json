@@ -8,7 +8,7 @@
    "MBH 1 vs MBH 2",
    "MNB SK 1 vs MNB SK 2",
    "GARANTIQA vs Cofidis",
-   "Unicredit vs Erste ",
+   "Unicredit vs Erste",
    "K&H vs Raiffeisen"
   ]
  },
@@ -17,9 +17,9 @@
   "datum": "2027-02-11",
   "piheno": "OTP 2",
   "meccsek": [
-   "Cofidis vs MFB ",
+   "Cofidis vs MFB",
    "MBH 2 vs OTP 1",
-   "GARANTIQA vs Erste ",
+   "GARANTIQA vs Erste",
    "MNB SK 2 vs MBH 1",
    "Raiffeisen vs Unicredit",
    "K&H vs MNB SK 1"
@@ -28,14 +28,14 @@
  {
   "nev": "3. Forduló",
   "datum": "2027-02-25",
-  "piheno": "K&H ",
+  "piheno": "K&H",
   "meccsek": [
    "Raiffeisen vs MNB SK 1",
    "Unicredit vs MNB SK 2",
-   "MBH 1 vs Erste ",
+   "MBH 1 vs Erste",
    "MBH 2 vs GARANTIQA",
    "Cofidis vs OTP 1",
-   "OTP 2 vs MFB "
+   "OTP 2 vs MFB"
   ]
  },
  {
@@ -43,7 +43,7 @@
   "datum": "2027-03-11",
   "piheno": "MNB SK 1",
   "meccsek": [
-   "Unicredit vs K&H ",
+   "Unicredit vs K&H",
    "MBH 1 vs Raiffeisen",
    "MNB SK 2 vs GARANTIQA",
    "Erste vs OTP 1",
@@ -56,7 +56,7 @@
   "datum": "2027-03-25",
   "piheno": "Cofidis",
   "meccsek": [
-   "MFB vs Erste ",
+   "MFB vs Erste",
    "OTP 1 vs MNB SK 2",
    "GARANTIQA vs Raiffeisen",
    "K&H vs MBH 1",
@@ -70,9 +70,9 @@
   "piheno": "Unicredit",
   "meccsek": [
    "MNB SK 1 vs MBH 1",
-   "GARANTIQA vs K&H ",
+   "GARANTIQA vs K&H",
    "Raiffeisen vs OTP 1",
-   "MNB SK 2 vs MFB ",
+   "MNB SK 2 vs MFB",
    "Erste vs OTP 2",
    "Cofidis vs MBH 2"
   ]
@@ -83,7 +83,7 @@
   "piheno": "MBH 2",
   "meccsek": [
    "MFB vs Raiffeisen",
-   "OTP 1 vs K&H ",
+   "OTP 1 vs K&H",
    "GARANTIQA vs MNB SK 1",
    "MBH 1 vs Unicredit",
    "Erste vs Cofidis",
@@ -97,23 +97,23 @@
   "meccsek": [
    "Unicredit vs GARANTIQA",
    "OTP 1 vs MNB SK 1",
-   "K&H vs MFB ",
+   "K&H vs MFB",
    "Raiffeisen vs OTP 2",
    "MNB SK 2 vs Cofidis",
-   "MBH 2 vs Erste "
+   "MBH 2 vs Erste"
   ]
  },
  {
   "nev": "9. Forduló",
   "datum": "2027-05-20",
-  "piheno": "Erste ",
+  "piheno": "Erste",
   "meccsek": [
    "MFB vs MNB SK 1",
    "OTP 1 vs Unicredit",
    "MBH 1 vs GARANTIQA",
    "MNB SK 2 vs MBH 2",
    "Cofidis vs Raiffeisen",
-   "OTP 2 vs K&H "
+   "OTP 2 vs K&H"
   ]
  },
  {
@@ -121,7 +121,7 @@
   "datum": "2027-06-03",
   "piheno": "GARANTIQA",
   "meccsek": [
-   "Unicredit vs MFB ",
+   "Unicredit vs MFB",
    "MNB SK 1 vs OTP 2",
    "K&H vs Cofidis",
    "Raiffeisen vs MBH 2",
@@ -138,7 +138,7 @@
    "OTP 2 vs MBH 1",
    "Cofidis vs Unicredit",
    "MNB SK 1 vs MBH 2",
-   "K&H vs Erste ",
+   "K&H vs Erste",
    "Raiffeisen vs MNB SK 2"
   ]
  },
@@ -147,10 +147,10 @@
   "datum": "2027-09-09",
   "piheno": "MNB SK 2",
   "meccsek": [
-   "MBH 1 vs MFB ",
+   "MBH 1 vs MFB",
    "GARANTIQA vs OTP 1",
    "Erste vs Raiffeisen",
-   "MBH 2 vs K&H ",
+   "MBH 2 vs K&H",
    "MNB SK 1 vs Cofidis",
    "Unicredit vs OTP 2"
   ]
@@ -161,7 +161,7 @@
   "piheno": "Raiffeisen",
   "meccsek": [
    "MFB vs OTP 1",
-   "MNB SK 2 vs K&H ",
+   "MNB SK 2 vs K&H",
    "Raiffeisen vs MNB SK 1",
    "MBH 2 vs Unicredit",
    "Cofidis vs MBH 1",
@@ -199,8 +199,8 @@
   "nev": "Rájátszás - 2. Forduló (Alsóház)",
   "datum": "2027-10-21",
   "meccsek": [
-   "MBH 2 vs K&H ",
-   "GARANTIQA vs Erste ",
+   "MBH 2 vs K&H",
+   "GARANTIQA vs Erste",
    "Unicredit vs Cofidis"
   ]
  },
@@ -219,7 +219,7 @@
   "meccsek": [
    "GARANTIQA vs Unicredit",
    "Cofidis vs MBH 2",
-   "Erste vs K&H "
+   "Erste vs K&H"
   ]
  },
  {
@@ -235,7 +235,7 @@
   "nev": "Rájátszás - 4. Forduló (Alsóház)",
   "datum": "2027-11-18",
   "meccsek": [
-   "Unicredit vs Erste ",
+   "Unicredit vs Erste",
    "MBH 2 vs GARANTIQA",
    "K&H vs Cofidis"
   ]
@@ -254,8 +254,8 @@
   "datum": "2027-12-02",
   "meccsek": [
    "MBH 2 vs Unicredit",
-   "GARANTIQA vs K&H ",
-   "Cofidis vs Erste "
+   "GARANTIQA vs K&H",
+   "Cofidis vs Erste"
   ]
  }
 ]
