@@ -1,0 +1,47 @@
+{
+  "forras": "web_scorer_501_merged_12",
+  "datum": "2027-01-15",
+  "szakasz": "alapszakasz",
+  "ag": null,
+  "fordulo": "1. Forduló",
+  "forduloNev": "1. Forduló",
+  "tipus": "alapszakasz",
+  "hazai_csapat": "GARANTIQA",
+  "vendeg_csapat": "COFIDIS",
+  "papir_vegeredmeny": "0:1",
+  "osszes_leg": "0:2",
+  "reszmeccsek_szama": 1,
+  "meccsek": [
+    {
+      "reszmeccs_sorszam": 1,
+      "blokk": 1,
+      "hazai": "Nagy Sándor Mátyás",
+      "vendeg": "Czudar Farkas",
+      "eredmeny": "0:2",
+      "h_atlag": 2,
+      "v_atlag": 2,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 0
+    }
+  ],
+  "statisztikak": [
+    {
+      "nev": "Nagy Sándor Mátyás",
+      "csapat": "GARANTIQA",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 0
+    },
+    {
+      "nev": "Czudar Farkas",
+      "csapat": "COFIDIS",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 0
+    }
+  ]
+}
