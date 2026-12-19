@@ -1,0 +1,204 @@
+{
+  "forras": "web_scorer_501_merged_12",
+  "datum": "2027-01-15",
+  "szakasz": "alapszakasz",
+  "ag": null,
+  "fordulo": "4. Forduló",
+  "forduloNev": "4. Forduló",
+  "tipus": "alapszakasz",
+  "hazai_csapat": "OTP 2",
+  "vendeg_csapat": "COFIDIS",
+  "papir_vegeredmeny": "12:0",
+  "osszes_leg": "24:4",
+  "reszmeccsek_szama": 12,
+  "meccsek": [
+    {
+      "reszmeccs_sorszam": 1,
+      "blokk": 1,
+      "hazai": "Bárdos Boglárka",
+      "vendeg": "Abai Sándor",
+      "eredmeny": "2:0",
+      "h_atlag": 62.5,
+      "v_atlag": 58.9,
+      "h_max_kiszallo": 108,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 2,
+      "blokk": 1,
+      "hazai": "Benkő Lajos",
+      "vendeg": "Bányainé Kocsis Mariann",
+      "eredmeny": "2:0",
+      "h_atlag": 56.5,
+      "v_atlag": 56,
+      "h_max_kiszallo": 58,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 3,
+      "blokk": 1,
+      "hazai": "Csák Márton",
+      "vendeg": "Baranyai Nagy Erzsébet",
+      "eredmeny": "2:0",
+      "h_atlag": 63,
+      "v_atlag": 65.1,
+      "h_max_kiszallo": 89,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 4,
+      "blokk": 1,
+      "hazai": "Bárdos Boglárka & Benkő Lajos",
+      "vendeg": "Abai Sándor & Bányainé Kocsis Mariann",
+      "eredmeny": "2:1",
+      "h_atlag": 63.3,
+      "v_atlag": 64.2,
+      "h_max_kiszallo": 60,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 5,
+      "blokk": 2,
+      "hazai": "Benkő Lajos",
+      "vendeg": "Baranyai Nagy Erzsébet",
+      "eredmeny": "2:1",
+      "h_atlag": 72.1,
+      "v_atlag": 62,
+      "h_max_kiszallo": 62,
+      "v_max_kiszallo": 72
+    },
+    {
+      "reszmeccs_sorszam": 6,
+      "blokk": 2,
+      "hazai": "Csák Márton",
+      "vendeg": "Bányainé Kocsis Mariann",
+      "eredmeny": "2:0",
+      "h_atlag": 59.5,
+      "v_atlag": 70.8,
+      "h_max_kiszallo": 97,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 7,
+      "blokk": 2,
+      "hazai": "Bárdos Boglárka",
+      "vendeg": "Abai Sándor",
+      "eredmeny": "2:0",
+      "h_atlag": 73.8,
+      "v_atlag": 60.7,
+      "h_max_kiszallo": 56,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 8,
+      "blokk": 2,
+      "hazai": "Benkő Lajos & Csák Márton",
+      "vendeg": "Bányainé Kocsis Mariann & Baranyai Nagy Erzsébet",
+      "eredmeny": "2:0",
+      "h_atlag": 75.5,
+      "v_atlag": 61.4,
+      "h_max_kiszallo": 120,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 9,
+      "blokk": 3,
+      "hazai": "Bárdos Boglárka",
+      "vendeg": "Baranyai Nagy Erzsébet",
+      "eredmeny": "2:0",
+      "h_atlag": 69.5,
+      "v_atlag": 66.7,
+      "h_max_kiszallo": 102,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 10,
+      "blokk": 3,
+      "hazai": "Csák Márton",
+      "vendeg": "Abai Sándor",
+      "eredmeny": "2:1",
+      "h_atlag": 72.8,
+      "v_atlag": 63,
+      "h_max_kiszallo": 96,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 11,
+      "blokk": 3,
+      "hazai": "Benkő Lajos",
+      "vendeg": "Bányainé Kocsis Mariann",
+      "eredmeny": "2:0",
+      "h_atlag": 64.2,
+      "v_atlag": 59,
+      "h_max_kiszallo": 46,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 12,
+      "blokk": 3,
+      "hazai": "Bárdos Boglárka & Csák Márton",
+      "vendeg": "Abai Sándor & Baranyai Nagy Erzsébet",
+      "eredmeny": "2:1",
+      "h_atlag": 57.5,
+      "v_atlag": 58.5,
+      "h_max_kiszallo": 74,
+      "v_max_kiszallo": 0
+    }
+  ],
+  "statisztikak": [
+    {
+      "nev": "Bárdos Boglárka",
+      "csapat": "OTP 2",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 2,
+      "co_70": 1,
+      "extra_pont": 5
+    },
+    {
+      "nev": "Abai Sándor",
+      "csapat": "COFIDIS",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 1
+    },
+    {
+      "nev": "Benkő Lajos",
+      "csapat": "OTP 2",
+      "d_170": 1,
+      "d_140": 1,
+      "do_100": 1,
+      "co_70": 0,
+      "extra_pont": 5
+    },
+    {
+      "nev": "Bányainé Kocsis Mariann",
+      "csapat": "COFIDIS",
+      "d_170": 0,
+      "d_140": 3,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 3
+    },
+    {
+      "nev": "Csák Márton",
+      "csapat": "OTP 2",
+      "d_170": 1,
+      "d_140": 1,
+      "do_100": 1,
+      "co_70": 4,
+      "extra_pont": 9
+    },
+    {
+      "nev": "Baranyai Nagy Erzsébet",
+      "csapat": "COFIDIS",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 1
+    }
+  ]
+}
