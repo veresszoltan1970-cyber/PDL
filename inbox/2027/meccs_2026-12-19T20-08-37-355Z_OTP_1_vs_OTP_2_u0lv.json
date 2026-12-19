@@ -1,0 +1,206 @@
+{
+  "forras": "web_scorer_501_merged_12",
+  "datum": "2027-01-15",
+  "szakasz": "rajatszas",
+  "ag": "felso",
+  "fordulo": "Rájátszás - 1. Forduló (Felsőház)",
+  "forduloNev": "Rájátszás - 1. Forduló (Felsőház) (Felső ág)",
+  "tipus": "rajatszas_felso",
+  "hazai_csapat": "OTP 1",
+  "vendeg_csapat": "OTP 2",
+  "papir_vegeredmeny": "8:4",
+  "osszes_leg": "19:10",
+  "reszmeccsek_szama": 12,
+  "meccsek": [
+    {
+      "reszmeccs_sorszam": 1,
+      "blokk": 1,
+      "hazai": "Ááááotp1teszt",
+      "vendeg": "Bárdos Boglárka",
+      "eredmeny": "2:0",
+      "h_atlag": 64.3,
+      "v_atlag": 68.8,
+      "h_max_kiszallo": 64,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 2,
+      "blokk": 1,
+      "hazai": "Asztalán Teréz",
+      "vendeg": "Benkő Lajos",
+      "eredmeny": "2:0",
+      "h_atlag": 74.3,
+      "v_atlag": 58.5,
+      "h_max_kiszallo": 65,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 3,
+      "blokk": 1,
+      "hazai": "Bakondi Milán",
+      "vendeg": "Csák Márton",
+      "eredmeny": "2:1",
+      "h_atlag": 60,
+      "v_atlag": 55.4,
+      "h_max_kiszallo": 42,
+      "v_max_kiszallo": 75
+    },
+    {
+      "reszmeccs_sorszam": 4,
+      "blokk": 1,
+      "hazai": "Ááááotp1teszt & Asztalán Teréz",
+      "vendeg": "Bárdos Boglárka & Benkő Lajos",
+      "eredmeny": "1:2",
+      "h_atlag": 75.6,
+      "v_atlag": 70.6,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 62
+    },
+    {
+      "reszmeccs_sorszam": 5,
+      "blokk": 2,
+      "hazai": "Asztalán Teréz",
+      "vendeg": "Csák Márton",
+      "eredmeny": "2:0",
+      "h_atlag": 62.7,
+      "v_atlag": 75.4,
+      "h_max_kiszallo": 112,
+      "v_max_kiszallo": 58
+    },
+    {
+      "reszmeccs_sorszam": 6,
+      "blokk": 2,
+      "hazai": "Bakondi Milán",
+      "vendeg": "Benkő Lajos",
+      "eredmeny": "1:2",
+      "h_atlag": 58.4,
+      "v_atlag": 54.3,
+      "h_max_kiszallo": 63,
+      "v_max_kiszallo": 98
+    },
+    {
+      "reszmeccs_sorszam": 7,
+      "blokk": 2,
+      "hazai": "Ááááotp1teszt",
+      "vendeg": "Bárdos Boglárka",
+      "eredmeny": "2:0",
+      "h_atlag": 62.3,
+      "v_atlag": 56.6,
+      "h_max_kiszallo": 96,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 8,
+      "blokk": 2,
+      "hazai": "Asztalán Teréz & Bakondi Milán",
+      "vendeg": "Benkő Lajos & Csák Márton",
+      "eredmeny": "0:2",
+      "h_atlag": 75,
+      "v_atlag": 67.1,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 73
+    },
+    {
+      "reszmeccs_sorszam": 9,
+      "blokk": 3,
+      "hazai": "Ááááotp1teszt",
+      "vendeg": "Csák Márton",
+      "eredmeny": "1:2",
+      "h_atlag": 68.3,
+      "v_atlag": 58.2,
+      "h_max_kiszallo": 56,
+      "v_max_kiszallo": 103
+    },
+    {
+      "reszmeccs_sorszam": 10,
+      "blokk": 3,
+      "hazai": "Bakondi Milán",
+      "vendeg": "Bárdos Boglárka",
+      "eredmeny": "2:1",
+      "h_atlag": 54,
+      "v_atlag": 75.5,
+      "h_max_kiszallo": 42,
+      "v_max_kiszallo": 70
+    },
+    {
+      "reszmeccs_sorszam": 11,
+      "blokk": 3,
+      "hazai": "Asztalán Teréz",
+      "vendeg": "Benkő Lajos",
+      "eredmeny": "2:0",
+      "h_atlag": 71.4,
+      "v_atlag": 68.8,
+      "h_max_kiszallo": 73,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 12,
+      "blokk": 3,
+      "hazai": "Ááááotp1teszt & Bakondi Milán",
+      "vendeg": "Bárdos Boglárka & Csák Márton",
+      "eredmeny": "2:0",
+      "h_atlag": 62.7,
+      "v_atlag": 55.3,
+      "h_max_kiszallo": 119,
+      "v_max_kiszallo": 0
+    }
+  ],
+  "statisztikak": [
+    {
+      "nev": "Ááááotp1teszt",
+      "csapat": "OTP 1",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 1,
+      "co_70": 1,
+      "extra_pont": 3
+    },
+    {
+      "nev": "Bárdos Boglárka",
+      "csapat": "OTP 2",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 2
+    },
+    {
+      "nev": "Asztalán Teréz",
+      "csapat": "OTP 1",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 1,
+      "co_70": 1,
+      "extra_pont": 4
+    },
+    {
+      "nev": "Benkő Lajos",
+      "csapat": "OTP 2",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 0,
+      "co_70": 2,
+      "extra_pont": 3
+    },
+    {
+      "nev": "Bakondi Milán",
+      "csapat": "OTP 1",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 1,
+      "co_70": 0,
+      "extra_pont": 3
+    },
+    {
+      "nev": "Csák Márton",
+      "csapat": "OTP 2",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 1,
+      "co_70": 1,
+      "extra_pont": 3
+    }
+  ],
+  "nem_nevezett_jatekosok": [],
+  "figyelmeztetesek": []
+}
