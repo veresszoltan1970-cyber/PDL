@@ -1,0 +1,204 @@
+{
+  "forras": "web_scorer_501_merged_12",
+  "datum": "2027-01-15",
+  "szakasz": "alapszakasz",
+  "ag": null,
+  "fordulo": "11. Forduló",
+  "forduloNev": "11. Forduló",
+  "tipus": "alapszakasz",
+  "hazai_csapat": "OTP 2",
+  "vendeg_csapat": "MBH 1",
+  "papir_vegeredmeny": "8:4",
+  "osszes_leg": "18:8",
+  "reszmeccsek_szama": 12,
+  "meccsek": [
+    {
+      "reszmeccs_sorszam": 1,
+      "blokk": 1,
+      "hazai": "Bárdos Boglárka",
+      "vendeg": "Csibor László",
+      "eredmeny": "2:0",
+      "h_atlag": 65.2,
+      "v_atlag": 63.8,
+      "h_max_kiszallo": 53,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 2,
+      "blokk": 1,
+      "hazai": "Benkő Lajos",
+      "vendeg": "Kamarás Róbert",
+      "eredmeny": "1:2",
+      "h_atlag": 58.2,
+      "v_atlag": 62.7,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 66
+    },
+    {
+      "reszmeccs_sorszam": 3,
+      "blokk": 1,
+      "hazai": "Csák Márton",
+      "vendeg": "Kovács Dániel",
+      "eredmeny": "2:0",
+      "h_atlag": 74.2,
+      "v_atlag": 69.3,
+      "h_max_kiszallo": 94,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 4,
+      "blokk": 1,
+      "hazai": "Bárdos Boglárka & Benkő Lajos",
+      "vendeg": "Csibor László & Kamarás Róbert",
+      "eredmeny": "1:2",
+      "h_atlag": 72,
+      "v_atlag": 70.5,
+      "h_max_kiszallo": 51,
+      "v_max_kiszallo": 45
+    },
+    {
+      "reszmeccs_sorszam": 5,
+      "blokk": 2,
+      "hazai": "Benkő Lajos",
+      "vendeg": "Kovács Dániel",
+      "eredmeny": "2:0",
+      "h_atlag": 64.7,
+      "v_atlag": 70.5,
+      "h_max_kiszallo": 50,
+      "v_max_kiszallo": 33
+    },
+    {
+      "reszmeccs_sorszam": 6,
+      "blokk": 2,
+      "hazai": "Csák Márton",
+      "vendeg": "Kamarás Róbert",
+      "eredmeny": "2:0",
+      "h_atlag": 58.3,
+      "v_atlag": 74,
+      "h_max_kiszallo": 85,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 7,
+      "blokk": 2,
+      "hazai": "Bárdos Boglárka",
+      "vendeg": "Csibor László",
+      "eredmeny": "2:0",
+      "h_atlag": 67.8,
+      "v_atlag": 56.3,
+      "h_max_kiszallo": 50,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 8,
+      "blokk": 2,
+      "hazai": "Benkő Lajos & Csák Márton",
+      "vendeg": "Kamarás Róbert & Kovács Dániel",
+      "eredmeny": "2:0",
+      "h_atlag": 63.8,
+      "v_atlag": 72.3,
+      "h_max_kiszallo": 59,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 9,
+      "blokk": 3,
+      "hazai": "Bárdos Boglárka",
+      "vendeg": "Kovács Dániel",
+      "eredmeny": "2:0",
+      "h_atlag": 75.3,
+      "v_atlag": 55.5,
+      "h_max_kiszallo": 116,
+      "v_max_kiszallo": 55
+    },
+    {
+      "reszmeccs_sorszam": 10,
+      "blokk": 3,
+      "hazai": "Csák Márton",
+      "vendeg": "Csibor László",
+      "eredmeny": "2:0",
+      "h_atlag": 74.8,
+      "v_atlag": 55.3,
+      "h_max_kiszallo": 63,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 11,
+      "blokk": 3,
+      "hazai": "Benkő Lajos",
+      "vendeg": "Kamarás Róbert",
+      "eredmeny": "0:2",
+      "h_atlag": 60.5,
+      "v_atlag": 62.9,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 53
+    },
+    {
+      "reszmeccs_sorszam": 12,
+      "blokk": 3,
+      "hazai": "Bárdos Boglárka & Csák Márton",
+      "vendeg": "Csibor László & Kovács Dániel",
+      "eredmeny": "0:2",
+      "h_atlag": 54.2,
+      "v_atlag": 72.8,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 45
+    }
+  ],
+  "statisztikak": [
+    {
+      "nev": "Bárdos Boglárka",
+      "csapat": "OTP 2",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 1,
+      "co_70": 0,
+      "extra_pont": 3
+    },
+    {
+      "nev": "Csibor László",
+      "csapat": "MBH 1",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 1
+    },
+    {
+      "nev": "Benkő Lajos",
+      "csapat": "OTP 2",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 0
+    },
+    {
+      "nev": "Kamarás Róbert",
+      "csapat": "MBH 1",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 2
+    },
+    {
+      "nev": "Csák Márton",
+      "csapat": "OTP 2",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 0,
+      "co_70": 2,
+      "extra_pont": 2
+    },
+    {
+      "nev": "Kovács Dániel",
+      "csapat": "MBH 1",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 0
+    }
+  ]
+}
