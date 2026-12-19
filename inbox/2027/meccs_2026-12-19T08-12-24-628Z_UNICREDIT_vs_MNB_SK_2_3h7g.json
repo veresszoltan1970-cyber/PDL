@@ -1,0 +1,206 @@
+{
+  "forras": "web_scorer_501_merged_12",
+  "datum": "2027-01-15",
+  "szakasz": "alapszakasz",
+  "ag": null,
+  "fordulo": "3. Forduló",
+  "forduloNev": "3. Forduló",
+  "tipus": "alapszakasz",
+  "hazai_csapat": "UNICREDIT",
+  "vendeg_csapat": "MNB SK 2",
+  "papir_vegeredmeny": "11:1",
+  "osszes_leg": "22:5",
+  "reszmeccsek_szama": 12,
+  "meccsek": [
+    {
+      "reszmeccs_sorszam": 1,
+      "blokk": 1,
+      "hazai": "Belicza Fanni Mirella",
+      "vendeg": "Gyarmati Adrienne",
+      "eredmeny": "2:1",
+      "h_atlag": 73,
+      "v_atlag": 54.8,
+      "h_max_kiszallo": 108,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 2,
+      "blokk": 1,
+      "hazai": "Deák Csongor",
+      "vendeg": "Kovács Gergő",
+      "eredmeny": "2:0",
+      "h_atlag": 73.5,
+      "v_atlag": 60.3,
+      "h_max_kiszallo": 61,
+      "v_max_kiszallo": 38
+    },
+    {
+      "reszmeccs_sorszam": 3,
+      "blokk": 1,
+      "hazai": "Horváth Zoltán",
+      "vendeg": "Nagy Csaba",
+      "eredmeny": "2:0",
+      "h_atlag": 54.7,
+      "v_atlag": 63.5,
+      "h_max_kiszallo": 69,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 4,
+      "blokk": 1,
+      "hazai": "Belicza Fanni Mirella & Deák Csongor",
+      "vendeg": "Gyarmati Adrienne & Kovács Gergő",
+      "eredmeny": "2:0",
+      "h_atlag": 73.2,
+      "v_atlag": 73.3,
+      "h_max_kiszallo": 52,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 5,
+      "blokk": 2,
+      "hazai": "Deák Csongor",
+      "vendeg": "Nagy Csaba",
+      "eredmeny": "2:0",
+      "h_atlag": 60.7,
+      "v_atlag": 75.7,
+      "h_max_kiszallo": 76,
+      "v_max_kiszallo": 44
+    },
+    {
+      "reszmeccs_sorszam": 6,
+      "blokk": 2,
+      "hazai": "Horváth Zoltán",
+      "vendeg": "Kovács Gergő",
+      "eredmeny": "0:2",
+      "h_atlag": 74.3,
+      "v_atlag": 64.5,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 46
+    },
+    {
+      "reszmeccs_sorszam": 7,
+      "blokk": 2,
+      "hazai": "Belicza Fanni Mirella",
+      "vendeg": "Gyarmati Adrienne",
+      "eredmeny": "2:0",
+      "h_atlag": 71.3,
+      "v_atlag": 61.1,
+      "h_max_kiszallo": 42,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 8,
+      "blokk": 2,
+      "hazai": "Deák Csongor & Horváth Zoltán",
+      "vendeg": "Kovács Gergő & Nagy Csaba",
+      "eredmeny": "2:1",
+      "h_atlag": 74.3,
+      "v_atlag": 67,
+      "h_max_kiszallo": 92,
+      "v_max_kiszallo": 70
+    },
+    {
+      "reszmeccs_sorszam": 9,
+      "blokk": 3,
+      "hazai": "Belicza Fanni Mirella",
+      "vendeg": "Nagy Csaba",
+      "eredmeny": "2:1",
+      "h_atlag": 59.6,
+      "v_atlag": 69.4,
+      "h_max_kiszallo": 56,
+      "v_max_kiszallo": 39
+    },
+    {
+      "reszmeccs_sorszam": 10,
+      "blokk": 3,
+      "hazai": "Horváth Zoltán",
+      "vendeg": "Gyarmati Adrienne",
+      "eredmeny": "2:0",
+      "h_atlag": 54.4,
+      "v_atlag": 73.7,
+      "h_max_kiszallo": 91,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 11,
+      "blokk": 3,
+      "hazai": "Deák Csongor",
+      "vendeg": "Kovács Gergő",
+      "eredmeny": "2:0",
+      "h_atlag": 65.5,
+      "v_atlag": 64.1,
+      "h_max_kiszallo": 46,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 12,
+      "blokk": 3,
+      "hazai": "Belicza Fanni Mirella & Horváth Zoltán",
+      "vendeg": "Gyarmati Adrienne & Nagy Csaba",
+      "eredmeny": "2:0",
+      "h_atlag": 54,
+      "v_atlag": 62.1,
+      "h_max_kiszallo": 54,
+      "v_max_kiszallo": 0
+    }
+  ],
+  "statisztikak": [
+    {
+      "nev": "Belicza Fanni Mirella",
+      "csapat": "UNICREDIT",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 1,
+      "co_70": 0,
+      "extra_pont": 3
+    },
+    {
+      "nev": "Gyarmati Adrienne",
+      "csapat": "MNB SK 2",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 1
+    },
+    {
+      "nev": "Deák Csongor",
+      "csapat": "UNICREDIT",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 0,
+      "co_70": 2,
+      "extra_pont": 2
+    },
+    {
+      "nev": "Kovács Gergő",
+      "csapat": "MNB SK 2",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 1
+    },
+    {
+      "nev": "Horváth Zoltán",
+      "csapat": "UNICREDIT",
+      "d_170": 1,
+      "d_140": 1,
+      "do_100": 0,
+      "co_70": 2,
+      "extra_pont": 5
+    },
+    {
+      "nev": "Nagy Csaba",
+      "csapat": "MNB SK 2",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 0
+    }
+  ],
+  "nem_nevezett_jatekosok": [],
+  "figyelmeztetesek": []
+}
