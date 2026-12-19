@@ -1,0 +1,204 @@
+{
+  "forras": "web_scorer_501_merged_12",
+  "datum": "2027-01-15",
+  "szakasz": "alapszakasz",
+  "ag": null,
+  "fordulo": "5. Forduló",
+  "forduloNev": "5. Forduló",
+  "tipus": "alapszakasz",
+  "hazai_csapat": "MNB SK 1",
+  "vendeg_csapat": "UNICREDIT",
+  "papir_vegeredmeny": "1:11",
+  "osszes_leg": "5:23",
+  "reszmeccsek_szama": 12,
+  "meccsek": [
+    {
+      "reszmeccs_sorszam": 1,
+      "blokk": 1,
+      "hazai": "Csjernyik István",
+      "vendeg": "Belicza Fanni Mirella",
+      "eredmeny": "0:2",
+      "h_atlag": 70.3,
+      "v_atlag": 57.5,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 66
+    },
+    {
+      "reszmeccs_sorszam": 2,
+      "blokk": 1,
+      "hazai": "Katona József",
+      "vendeg": "Deák Csongor",
+      "eredmeny": "1:2",
+      "h_atlag": 67.3,
+      "v_atlag": 58.2,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 116
+    },
+    {
+      "reszmeccs_sorszam": 3,
+      "blokk": 1,
+      "hazai": "Nágel Balázs",
+      "vendeg": "Horváth Zoltán",
+      "eredmeny": "0:2",
+      "h_atlag": 66.4,
+      "v_atlag": 60.8,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 51
+    },
+    {
+      "reszmeccs_sorszam": 4,
+      "blokk": 1,
+      "hazai": "Csjernyik István & Katona József",
+      "vendeg": "Belicza Fanni Mirella & Deák Csongor",
+      "eredmeny": "0:2",
+      "h_atlag": 72.9,
+      "v_atlag": 68.4,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 117
+    },
+    {
+      "reszmeccs_sorszam": 5,
+      "blokk": 2,
+      "hazai": "Katona József",
+      "vendeg": "Horváth Zoltán",
+      "eredmeny": "0:2",
+      "h_atlag": 72.9,
+      "v_atlag": 72.2,
+      "h_max_kiszallo": 34,
+      "v_max_kiszallo": 60
+    },
+    {
+      "reszmeccs_sorszam": 6,
+      "blokk": 2,
+      "hazai": "Nágel Balázs",
+      "vendeg": "Deák Csongor",
+      "eredmeny": "0:2",
+      "h_atlag": 68.8,
+      "v_atlag": 58.8,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 55
+    },
+    {
+      "reszmeccs_sorszam": 7,
+      "blokk": 2,
+      "hazai": "Csjernyik István",
+      "vendeg": "Belicza Fanni Mirella",
+      "eredmeny": "2:1",
+      "h_atlag": 54,
+      "v_atlag": 58.8,
+      "h_max_kiszallo": 89,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 8,
+      "blokk": 2,
+      "hazai": "Katona József & Nágel Balázs",
+      "vendeg": "Deák Csongor & Horváth Zoltán",
+      "eredmeny": "1:2",
+      "h_atlag": 58.5,
+      "v_atlag": 71.5,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 88
+    },
+    {
+      "reszmeccs_sorszam": 9,
+      "blokk": 3,
+      "hazai": "Csjernyik István",
+      "vendeg": "Horváth Zoltán",
+      "eredmeny": "0:2",
+      "h_atlag": 76,
+      "v_atlag": 61.7,
+      "h_max_kiszallo": 37,
+      "v_max_kiszallo": 73
+    },
+    {
+      "reszmeccs_sorszam": 10,
+      "blokk": 3,
+      "hazai": "Nágel Balázs",
+      "vendeg": "Belicza Fanni Mirella",
+      "eredmeny": "1:2",
+      "h_atlag": 66.9,
+      "v_atlag": 73.3,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 96
+    },
+    {
+      "reszmeccs_sorszam": 11,
+      "blokk": 3,
+      "hazai": "Katona József",
+      "vendeg": "Deák Csongor",
+      "eredmeny": "0:2",
+      "h_atlag": 73.7,
+      "v_atlag": 61.1,
+      "h_max_kiszallo": 45,
+      "v_max_kiszallo": 87
+    },
+    {
+      "reszmeccs_sorszam": 12,
+      "blokk": 3,
+      "hazai": "Csjernyik István & Nágel Balázs",
+      "vendeg": "Belicza Fanni Mirella & Horváth Zoltán",
+      "eredmeny": "0:2",
+      "h_atlag": 60.2,
+      "v_atlag": 66.4,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 77
+    }
+  ],
+  "statisztikak": [
+    {
+      "nev": "Csjernyik István",
+      "csapat": "MNB SK 1",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 0,
+      "co_70": 1,
+      "extra_pont": 2
+    },
+    {
+      "nev": "Belicza Fanni Mirella",
+      "csapat": "UNICREDIT",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 1,
+      "co_70": 2,
+      "extra_pont": 5
+    },
+    {
+      "nev": "Katona József",
+      "csapat": "MNB SK 1",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 2
+    },
+    {
+      "nev": "Deák Csongor",
+      "csapat": "UNICREDIT",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 2,
+      "co_70": 2,
+      "extra_pont": 8
+    },
+    {
+      "nev": "Nágel Balázs",
+      "csapat": "MNB SK 1",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 2
+    },
+    {
+      "nev": "Horváth Zoltán",
+      "csapat": "UNICREDIT",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 0,
+      "co_70": 3,
+      "extra_pont": 3
+    }
+  ]
+}
