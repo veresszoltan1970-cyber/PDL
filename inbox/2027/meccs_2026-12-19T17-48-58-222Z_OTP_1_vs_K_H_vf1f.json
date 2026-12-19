@@ -1,0 +1,206 @@
+{
+  "forras": "web_scorer_501_merged_12",
+  "datum": "2027-01-15",
+  "szakasz": "alapszakasz",
+  "ag": null,
+  "fordulo": "7. Forduló",
+  "forduloNev": "7. Forduló",
+  "tipus": "alapszakasz",
+  "hazai_csapat": "OTP 1",
+  "vendeg_csapat": "K&H",
+  "papir_vegeredmeny": "5:7",
+  "osszes_leg": "14:16",
+  "reszmeccsek_szama": 12,
+  "meccsek": [
+    {
+      "reszmeccs_sorszam": 1,
+      "blokk": 1,
+      "hazai": "Ááááotp1teszt",
+      "vendeg": "Bodnár András",
+      "eredmeny": "0:2",
+      "h_atlag": 66,
+      "v_atlag": 56.2,
+      "h_max_kiszallo": 69,
+      "v_max_kiszallo": 74
+    },
+    {
+      "reszmeccs_sorszam": 2,
+      "blokk": 1,
+      "hazai": "Asztalán Teréz",
+      "vendeg": "Fekete Barbara",
+      "eredmeny": "2:1",
+      "h_atlag": 59.3,
+      "v_atlag": 71.9,
+      "h_max_kiszallo": 75,
+      "v_max_kiszallo": 54
+    },
+    {
+      "reszmeccs_sorszam": 3,
+      "blokk": 1,
+      "hazai": "Bakondi Milán",
+      "vendeg": "Fülöp Ádám",
+      "eredmeny": "2:0",
+      "h_atlag": 56.4,
+      "v_atlag": 75.9,
+      "h_max_kiszallo": 116,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 4,
+      "blokk": 1,
+      "hazai": "Ááááotp1teszt & Asztalán Teréz",
+      "vendeg": "Bodnár András & Fekete Barbara",
+      "eredmeny": "1:2",
+      "h_atlag": 64.6,
+      "v_atlag": 69,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 118
+    },
+    {
+      "reszmeccs_sorszam": 5,
+      "blokk": 2,
+      "hazai": "Asztalán Teréz",
+      "vendeg": "Fülöp Ádám",
+      "eredmeny": "2:0",
+      "h_atlag": 61.2,
+      "v_atlag": 66.7,
+      "h_max_kiszallo": 48,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 6,
+      "blokk": 2,
+      "hazai": "Bakondi Milán",
+      "vendeg": "Fekete Barbara",
+      "eredmeny": "0:2",
+      "h_atlag": 54.3,
+      "v_atlag": 56,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 79
+    },
+    {
+      "reszmeccs_sorszam": 7,
+      "blokk": 2,
+      "hazai": "Ááááotp1teszt",
+      "vendeg": "Bodnár András",
+      "eredmeny": "1:2",
+      "h_atlag": 60.4,
+      "v_atlag": 73.7,
+      "h_max_kiszallo": 49,
+      "v_max_kiszallo": 49
+    },
+    {
+      "reszmeccs_sorszam": 8,
+      "blokk": 2,
+      "hazai": "Asztalán Teréz & Bakondi Milán",
+      "vendeg": "Fekete Barbara & Fülöp Ádám",
+      "eredmeny": "0:2",
+      "h_atlag": 72.9,
+      "v_atlag": 70.7,
+      "h_max_kiszallo": 65,
+      "v_max_kiszallo": 105
+    },
+    {
+      "reszmeccs_sorszam": 9,
+      "blokk": 3,
+      "hazai": "Ááááotp1teszt",
+      "vendeg": "Fülöp Ádám",
+      "eredmeny": "1:2",
+      "h_atlag": 62.2,
+      "v_atlag": 54.7,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 87
+    },
+    {
+      "reszmeccs_sorszam": 10,
+      "blokk": 3,
+      "hazai": "Bakondi Milán",
+      "vendeg": "Bodnár András",
+      "eredmeny": "2:0",
+      "h_atlag": 56.2,
+      "v_atlag": 73.3,
+      "h_max_kiszallo": 80,
+      "v_max_kiszallo": 46
+    },
+    {
+      "reszmeccs_sorszam": 11,
+      "blokk": 3,
+      "hazai": "Asztalán Teréz",
+      "vendeg": "Fekete Barbara",
+      "eredmeny": "2:1",
+      "h_atlag": 56.1,
+      "v_atlag": 71.2,
+      "h_max_kiszallo": 113,
+      "v_max_kiszallo": 52
+    },
+    {
+      "reszmeccs_sorszam": 12,
+      "blokk": 3,
+      "hazai": "Ááááotp1teszt & Bakondi Milán",
+      "vendeg": "Bodnár András & Fülöp Ádám",
+      "eredmeny": "1:2",
+      "h_atlag": 66,
+      "v_atlag": 60.5,
+      "h_max_kiszallo": 57,
+      "v_max_kiszallo": 65
+    }
+  ],
+  "statisztikak": [
+    {
+      "nev": "Ááááotp1teszt",
+      "csapat": "OTP 1",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 1
+    },
+    {
+      "nev": "Bodnár András",
+      "csapat": "K&H",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 1,
+      "co_70": 1,
+      "extra_pont": 4
+    },
+    {
+      "nev": "Asztalán Teréz",
+      "csapat": "OTP 1",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 1,
+      "co_70": 1,
+      "extra_pont": 3
+    },
+    {
+      "nev": "Fekete Barbara",
+      "csapat": "K&H",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 2,
+      "co_70": 1,
+      "extra_pont": 7
+    },
+    {
+      "nev": "Bakondi Milán",
+      "csapat": "OTP 1",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 1,
+      "co_70": 1,
+      "extra_pont": 4
+    },
+    {
+      "nev": "Fülöp Ádám",
+      "csapat": "K&H",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 1,
+      "co_70": 1,
+      "extra_pont": 4
+    }
+  ],
+  "nem_nevezett_jatekosok": [],
+  "figyelmeztetesek": []
+}
