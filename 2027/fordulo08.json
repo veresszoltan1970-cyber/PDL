@@ -1,0 +1,206 @@
+[
+  {
+    "forras": "github_inbox_merged",
+    "datum": "2027-01-15",
+    "szakasz": "alapszakasz",
+    "ag": null,
+    "fordulo": 8,
+    "forduloNev": "8. Forduló",
+    "tipus": "alapszakasz",
+    "hazai_csapat": "UNICREDIT",
+    "vendeg_csapat": "GARANTIQA",
+    "meccsek": [
+      {
+        "reszmeccs_sorszam": 1,
+        "blokk": 1,
+        "hazai": "Belicza Fanni Mirella",
+        "vendeg": "Beregi Gabriella",
+        "eredmeny": "2:0",
+        "h_atlag": 63.3,
+        "v_atlag": 67.2,
+        "h_max_kiszallo": 94,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 2,
+        "blokk": 1,
+        "hazai": "Deák Csongor",
+        "vendeg": "Énekes Andrea",
+        "eredmeny": "0:2",
+        "h_atlag": 63.4,
+        "v_atlag": 55.6,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 92
+      },
+      {
+        "reszmeccs_sorszam": 3,
+        "blokk": 1,
+        "hazai": "Horváth Zoltán",
+        "vendeg": "Janisch Ádám",
+        "eredmeny": "1:2",
+        "h_atlag": 59.1,
+        "v_atlag": 57.6,
+        "h_max_kiszallo": 45,
+        "v_max_kiszallo": 106
+      },
+      {
+        "reszmeccs_sorszam": 4,
+        "blokk": 1,
+        "hazai": "Belicza Fanni Mirella & Deák Csongor",
+        "vendeg": "Beregi Gabriella & Énekes Andrea",
+        "eredmeny": "2:0",
+        "h_atlag": 55.6,
+        "v_atlag": 66.1,
+        "h_max_kiszallo": 43,
+        "v_max_kiszallo": 63
+      },
+      {
+        "reszmeccs_sorszam": 5,
+        "blokk": 2,
+        "hazai": "Deák Csongor",
+        "vendeg": "Janisch Ádám",
+        "eredmeny": "0:2",
+        "h_atlag": 63,
+        "v_atlag": 56.3,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 90
+      },
+      {
+        "reszmeccs_sorszam": 6,
+        "blokk": 2,
+        "hazai": "Horváth Zoltán",
+        "vendeg": "Énekes Andrea",
+        "eredmeny": "0:2",
+        "h_atlag": 72,
+        "v_atlag": 67.6,
+        "h_max_kiszallo": 34,
+        "v_max_kiszallo": 80
+      },
+      {
+        "reszmeccs_sorszam": 7,
+        "blokk": 2,
+        "hazai": "Belicza Fanni Mirella",
+        "vendeg": "Beregi Gabriella",
+        "eredmeny": "0:2",
+        "h_atlag": 60.1,
+        "v_atlag": 55.4,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 62
+      },
+      {
+        "reszmeccs_sorszam": 8,
+        "blokk": 2,
+        "hazai": "Deák Csongor & Horváth Zoltán",
+        "vendeg": "Énekes Andrea & Janisch Ádám",
+        "eredmeny": "0:2",
+        "h_atlag": 61.9,
+        "v_atlag": 60.5,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 120
+      },
+      {
+        "reszmeccs_sorszam": 9,
+        "blokk": 3,
+        "hazai": "Belicza Fanni Mirella",
+        "vendeg": "Janisch Ádám",
+        "eredmeny": "2:0",
+        "h_atlag": 59.7,
+        "v_atlag": 67.1,
+        "h_max_kiszallo": 92,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 10,
+        "blokk": 3,
+        "hazai": "Horváth Zoltán",
+        "vendeg": "Beregi Gabriella",
+        "eredmeny": "0:2",
+        "h_atlag": 56.7,
+        "v_atlag": 74.5,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 52
+      },
+      {
+        "reszmeccs_sorszam": 11,
+        "blokk": 3,
+        "hazai": "Deák Csongor",
+        "vendeg": "Énekes Andrea",
+        "eredmeny": "0:2",
+        "h_atlag": 56.9,
+        "v_atlag": 68,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 67
+      },
+      {
+        "reszmeccs_sorszam": 12,
+        "blokk": 3,
+        "hazai": "Belicza Fanni Mirella & Horváth Zoltán",
+        "vendeg": "Beregi Gabriella & Janisch Ádám",
+        "eredmeny": "0:2",
+        "h_atlag": 58.4,
+        "v_atlag": 66,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 63
+      }
+    ],
+    "statisztikak": [
+      {
+        "nev": "Belicza Fanni Mirella",
+        "csapat": "UNICREDIT",
+        "d_170": 0,
+        "d_140": 1,
+        "do_100": 0,
+        "co_70": 2,
+        "extra_pont": 3
+      },
+      {
+        "nev": "Beregi Gabriella",
+        "csapat": "GARANTIQA",
+        "d_170": 0,
+        "d_140": 1,
+        "do_100": 0,
+        "co_70": 0,
+        "extra_pont": 1
+      },
+      {
+        "nev": "Deák Csongor",
+        "csapat": "UNICREDIT",
+        "d_170": 0,
+        "d_140": 1,
+        "do_100": 0,
+        "co_70": 0,
+        "extra_pont": 1
+      },
+      {
+        "nev": "Énekes Andrea",
+        "csapat": "GARANTIQA",
+        "d_170": 1,
+        "d_140": 1,
+        "do_100": 1,
+        "co_70": 2,
+        "extra_pont": 7
+      },
+      {
+        "nev": "Horváth Zoltán",
+        "csapat": "UNICREDIT",
+        "d_170": 0,
+        "d_140": 2,
+        "do_100": 0,
+        "co_70": 0,
+        "extra_pont": 2
+      },
+      {
+        "nev": "Janisch Ádám",
+        "csapat": "GARANTIQA",
+        "d_170": 0,
+        "d_140": 1,
+        "do_100": 2,
+        "co_70": 1,
+        "extra_pont": 6
+      }
+    ],
+    "papir_vegeredmeny": "3:9",
+    "osszes_leg": "7:18",
+    "reszmeccsek_szama": 12
+  }
+]
