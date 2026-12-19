@@ -1,0 +1,204 @@
+{
+  "forras": "web_scorer_501_merged_12",
+  "datum": "2027-01-15",
+  "szakasz": "alapszakasz",
+  "ag": null,
+  "fordulo": "12. Forduló",
+  "forduloNev": "12. Forduló",
+  "tipus": "alapszakasz",
+  "hazai_csapat": "UNICREDIT",
+  "vendeg_csapat": "OTP 2",
+  "papir_vegeredmeny": "9:3",
+  "osszes_leg": "19:9",
+  "reszmeccsek_szama": 12,
+  "meccsek": [
+    {
+      "reszmeccs_sorszam": 1,
+      "blokk": 1,
+      "hazai": "Belicza Fanni Mirella",
+      "vendeg": "Bárdos Boglárka",
+      "eredmeny": "2:0",
+      "h_atlag": 57,
+      "v_atlag": 56.9,
+      "h_max_kiszallo": 99,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 2,
+      "blokk": 1,
+      "hazai": "Deák Csongor",
+      "vendeg": "Benkő Lajos",
+      "eredmeny": "2:1",
+      "h_atlag": 73.7,
+      "v_atlag": 70.8,
+      "h_max_kiszallo": 114,
+      "v_max_kiszallo": 47
+    },
+    {
+      "reszmeccs_sorszam": 3,
+      "blokk": 1,
+      "hazai": "Horváth Zoltán",
+      "vendeg": "Csák Márton",
+      "eredmeny": "2:0",
+      "h_atlag": 69.8,
+      "v_atlag": 70.8,
+      "h_max_kiszallo": 83,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 4,
+      "blokk": 1,
+      "hazai": "Belicza Fanni Mirella & Deák Csongor",
+      "vendeg": "Bárdos Boglárka & Benkő Lajos",
+      "eredmeny": "1:2",
+      "h_atlag": 60.3,
+      "v_atlag": 70.6,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 70
+    },
+    {
+      "reszmeccs_sorszam": 5,
+      "blokk": 2,
+      "hazai": "Deák Csongor",
+      "vendeg": "Csák Márton",
+      "eredmeny": "2:0",
+      "h_atlag": 76,
+      "v_atlag": 67.9,
+      "h_max_kiszallo": 102,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 6,
+      "blokk": 2,
+      "hazai": "Horváth Zoltán",
+      "vendeg": "Benkő Lajos",
+      "eredmeny": "0:2",
+      "h_atlag": 74,
+      "v_atlag": 68.8,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 64
+    },
+    {
+      "reszmeccs_sorszam": 7,
+      "blokk": 2,
+      "hazai": "Belicza Fanni Mirella",
+      "vendeg": "Bárdos Boglárka",
+      "eredmeny": "0:2",
+      "h_atlag": 58.8,
+      "v_atlag": 63.5,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 42
+    },
+    {
+      "reszmeccs_sorszam": 8,
+      "blokk": 2,
+      "hazai": "Deák Csongor & Horváth Zoltán",
+      "vendeg": "Benkő Lajos & Csák Márton",
+      "eredmeny": "2:1",
+      "h_atlag": 69.2,
+      "v_atlag": 63.1,
+      "h_max_kiszallo": 107,
+      "v_max_kiszallo": 55
+    },
+    {
+      "reszmeccs_sorszam": 9,
+      "blokk": 3,
+      "hazai": "Belicza Fanni Mirella",
+      "vendeg": "Csák Márton",
+      "eredmeny": "2:0",
+      "h_atlag": 74.4,
+      "v_atlag": 54.5,
+      "h_max_kiszallo": 82,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 10,
+      "blokk": 3,
+      "hazai": "Horváth Zoltán",
+      "vendeg": "Bárdos Boglárka",
+      "eredmeny": "2:0",
+      "h_atlag": 58,
+      "v_atlag": 55.5,
+      "h_max_kiszallo": 65,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 11,
+      "blokk": 3,
+      "hazai": "Deák Csongor",
+      "vendeg": "Benkő Lajos",
+      "eredmeny": "2:1",
+      "h_atlag": 57.1,
+      "v_atlag": 73.7,
+      "h_max_kiszallo": 71,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 12,
+      "blokk": 3,
+      "hazai": "Belicza Fanni Mirella & Horváth Zoltán",
+      "vendeg": "Bárdos Boglárka & Csák Márton",
+      "eredmeny": "2:0",
+      "h_atlag": 65.7,
+      "v_atlag": 72.9,
+      "h_max_kiszallo": 91,
+      "v_max_kiszallo": 0
+    }
+  ],
+  "statisztikak": [
+    {
+      "nev": "Belicza Fanni Mirella",
+      "csapat": "UNICREDIT",
+      "d_170": 0,
+      "d_140": 3,
+      "do_100": 0,
+      "co_70": 3,
+      "extra_pont": 6
+    },
+    {
+      "nev": "Bárdos Boglárka",
+      "csapat": "OTP 2",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 0,
+      "co_70": 1,
+      "extra_pont": 3
+    },
+    {
+      "nev": "Deák Csongor",
+      "csapat": "UNICREDIT",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 3,
+      "co_70": 1,
+      "extra_pont": 8
+    },
+    {
+      "nev": "Benkő Lajos",
+      "csapat": "OTP 2",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 0,
+      "co_70": 1,
+      "extra_pont": 1
+    },
+    {
+      "nev": "Horváth Zoltán",
+      "csapat": "UNICREDIT",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 1,
+      "co_70": 2,
+      "extra_pont": 5
+    },
+    {
+      "nev": "Csák Márton",
+      "csapat": "OTP 2",
+      "d_170": 0,
+      "d_140": 3,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 3
+    }
+  ]
+}
