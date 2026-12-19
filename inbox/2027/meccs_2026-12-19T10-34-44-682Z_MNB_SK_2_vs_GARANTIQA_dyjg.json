@@ -1,0 +1,224 @@
+{
+  "forras": "web_scorer_501_merged_12",
+  "datum": "2027-01-15",
+  "szakasz": "alapszakasz",
+  "ag": null,
+  "fordulo": "4. Forduló",
+  "forduloNev": "4. Forduló",
+  "tipus": "alapszakasz",
+  "hazai_csapat": "MNB SK 2",
+  "vendeg_csapat": "GARANTIQA",
+  "papir_vegeredmeny": "7:5",
+  "osszes_leg": "15:10",
+  "reszmeccsek_szama": 12,
+  "meccsek": [
+    {
+      "reszmeccs_sorszam": 1,
+      "blokk": 1,
+      "hazai": "Gyarmati Adrienne",
+      "vendeg": "Kummer Ildikó",
+      "eredmeny": "0:2",
+      "h_atlag": 5,
+      "v_atlag": 5,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 2,
+      "blokk": 1,
+      "hazai": "Kovács Gergő",
+      "vendeg": "Énekes Andrea",
+      "eredmeny": "1:2",
+      "h_atlag": 67.7,
+      "v_atlag": 66.1,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 112
+    },
+    {
+      "reszmeccs_sorszam": 3,
+      "blokk": 1,
+      "hazai": "Nagy Csaba",
+      "vendeg": "Janisch Ádám",
+      "eredmeny": "2:0",
+      "h_atlag": 65.5,
+      "v_atlag": 66.1,
+      "h_max_kiszallo": 92,
+      "v_max_kiszallo": 43
+    },
+    {
+      "reszmeccs_sorszam": 4,
+      "blokk": 1,
+      "hazai": "Gyarmati Adrienne & Kovács Gergő",
+      "vendeg": "Beregi Gabriella & Énekes Andrea",
+      "eredmeny": "0:2",
+      "h_atlag": 69.5,
+      "v_atlag": 64.6,
+      "h_max_kiszallo": 73,
+      "v_max_kiszallo": 108
+    },
+    {
+      "reszmeccs_sorszam": 5,
+      "blokk": 2,
+      "hazai": "Kovács Gergő",
+      "vendeg": "Janisch Ádám",
+      "eredmeny": "0:2",
+      "h_atlag": 62.6,
+      "v_atlag": 72.3,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 57
+    },
+    {
+      "reszmeccs_sorszam": 6,
+      "blokk": 2,
+      "hazai": "Nagy Csaba",
+      "vendeg": "Énekes Andrea",
+      "eredmeny": "2:0",
+      "h_atlag": 58.1,
+      "v_atlag": 64.1,
+      "h_max_kiszallo": 47,
+      "v_max_kiszallo": 49
+    },
+    {
+      "reszmeccs_sorszam": 7,
+      "blokk": 2,
+      "hazai": "Völgyi Tamás",
+      "vendeg": "Beregi Gabriella",
+      "eredmeny": "2:0",
+      "h_atlag": 74.7,
+      "v_atlag": 63.1,
+      "h_max_kiszallo": 85,
+      "v_max_kiszallo": 75
+    },
+    {
+      "reszmeccs_sorszam": 8,
+      "blokk": 2,
+      "hazai": "Kovács Gergő & Nagy Csaba",
+      "vendeg": "Énekes Andrea & Janisch Ádám",
+      "eredmeny": "2:0",
+      "h_atlag": 69,
+      "v_atlag": 66.5,
+      "h_max_kiszallo": 63,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 9,
+      "blokk": 3,
+      "hazai": "Völgyi Tamás",
+      "vendeg": "Janisch Ádám",
+      "eredmeny": "0:2",
+      "h_atlag": 68.1,
+      "v_atlag": 72.8,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 42
+    },
+    {
+      "reszmeccs_sorszam": 10,
+      "blokk": 3,
+      "hazai": "Nagy Csaba",
+      "vendeg": "Beregi Gabriella",
+      "eredmeny": "2:0",
+      "h_atlag": 56.5,
+      "v_atlag": 71,
+      "h_max_kiszallo": 54,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 11,
+      "blokk": 3,
+      "hazai": "Kovács Gergő",
+      "vendeg": "Énekes Andrea",
+      "eredmeny": "2:0",
+      "h_atlag": 68.2,
+      "v_atlag": 63.9,
+      "h_max_kiszallo": 118,
+      "v_max_kiszallo": 75
+    },
+    {
+      "reszmeccs_sorszam": 12,
+      "blokk": 3,
+      "hazai": "Völgyi Tamás & Nagy Csaba",
+      "vendeg": "Beregi Gabriella & Janisch Ádám",
+      "eredmeny": "2:0",
+      "h_atlag": 60,
+      "v_atlag": 74,
+      "h_max_kiszallo": 61,
+      "v_max_kiszallo": 0
+    }
+  ],
+  "statisztikak": [
+    {
+      "nev": "Gyarmati Adrienne",
+      "csapat": "MNB SK 2",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 1,
+      "co_70": 0,
+      "extra_pont": 2
+    },
+    {
+      "nev": "Kummer Ildikó",
+      "csapat": "GARANTIQA",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 0
+    },
+    {
+      "nev": "Kovács Gergő",
+      "csapat": "MNB SK 2",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 1,
+      "co_70": 0,
+      "extra_pont": 2
+    },
+    {
+      "nev": "Énekes Andrea",
+      "csapat": "GARANTIQA",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 2,
+      "co_70": 0,
+      "extra_pont": 5
+    },
+    {
+      "nev": "Nagy Csaba",
+      "csapat": "MNB SK 2",
+      "d_170": 1,
+      "d_140": 1,
+      "do_100": 0,
+      "co_70": 1,
+      "extra_pont": 4
+    },
+    {
+      "nev": "Janisch Ádám",
+      "csapat": "GARANTIQA",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 1
+    },
+    {
+      "nev": "Beregi Gabriella",
+      "csapat": "GARANTIQA",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 1,
+      "co_70": 0,
+      "extra_pont": 3
+    },
+    {
+      "nev": "Völgyi Tamás",
+      "csapat": "MNB SK 2",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 0,
+      "co_70": 1,
+      "extra_pont": 2
+    }
+  ],
+  "nem_nevezett_jatekosok": [],
+  "figyelmeztetesek": []
+}
