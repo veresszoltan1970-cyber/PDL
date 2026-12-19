@@ -1,0 +1,204 @@
+{
+  "forras": "web_scorer_501_merged_12",
+  "datum": "2027-01-15",
+  "szakasz": "alapszakasz",
+  "ag": null,
+  "fordulo": "8. Forduló",
+  "forduloNev": "8. Forduló",
+  "tipus": "alapszakasz",
+  "hazai_csapat": "MBH 2",
+  "vendeg_csapat": "ERSTE",
+  "papir_vegeredmeny": "0:12",
+  "osszes_leg": "4:24",
+  "reszmeccsek_szama": 12,
+  "meccsek": [
+    {
+      "reszmeccs_sorszam": 1,
+      "blokk": 1,
+      "hazai": "Khotricza Tamás",
+      "vendeg": "Beregszászi Brigitta",
+      "eredmeny": "1:2",
+      "h_atlag": 74.4,
+      "v_atlag": 67.4,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 84
+    },
+    {
+      "reszmeccs_sorszam": 2,
+      "blokk": 1,
+      "hazai": "Kissné Kovács Ildikó",
+      "vendeg": "Bruzsik Nikolett Triniti",
+      "eredmeny": "0:2",
+      "h_atlag": 56.8,
+      "v_atlag": 66.4,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 47
+    },
+    {
+      "reszmeccs_sorszam": 3,
+      "blokk": 1,
+      "hazai": "Szász Tamás",
+      "vendeg": "Csík Balázs",
+      "eredmeny": "0:2",
+      "h_atlag": 69.2,
+      "v_atlag": 64,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 96
+    },
+    {
+      "reszmeccs_sorszam": 4,
+      "blokk": 1,
+      "hazai": "Khotricza Tamás & Kissné Kovács Ildikó",
+      "vendeg": "Beregszászi Brigitta & Bruzsik Nikolett Triniti",
+      "eredmeny": "0:2",
+      "h_atlag": 59.3,
+      "v_atlag": 62.4,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 114
+    },
+    {
+      "reszmeccs_sorszam": 5,
+      "blokk": 2,
+      "hazai": "Kissné Kovács Ildikó",
+      "vendeg": "Csík Balázs",
+      "eredmeny": "0:2",
+      "h_atlag": 62.7,
+      "v_atlag": 64,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 120
+    },
+    {
+      "reszmeccs_sorszam": 6,
+      "blokk": 2,
+      "hazai": "Szász Tamás",
+      "vendeg": "Bruzsik Nikolett Triniti",
+      "eredmeny": "1:2",
+      "h_atlag": 55.7,
+      "v_atlag": 65.4,
+      "h_max_kiszallo": 76,
+      "v_max_kiszallo": 81
+    },
+    {
+      "reszmeccs_sorszam": 7,
+      "blokk": 2,
+      "hazai": "Khotricza Tamás",
+      "vendeg": "Beregszászi Brigitta",
+      "eredmeny": "1:2",
+      "h_atlag": 73.2,
+      "v_atlag": 70,
+      "h_max_kiszallo": 76,
+      "v_max_kiszallo": 55
+    },
+    {
+      "reszmeccs_sorszam": 8,
+      "blokk": 2,
+      "hazai": "Kissné Kovács Ildikó & Szász Tamás",
+      "vendeg": "Bruzsik Nikolett Triniti & Csík Balázs",
+      "eredmeny": "0:2",
+      "h_atlag": 56.3,
+      "v_atlag": 61.1,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 89
+    },
+    {
+      "reszmeccs_sorszam": 9,
+      "blokk": 3,
+      "hazai": "Khotricza Tamás",
+      "vendeg": "Csík Balázs",
+      "eredmeny": "0:2",
+      "h_atlag": 56.6,
+      "v_atlag": 69.3,
+      "h_max_kiszallo": 41,
+      "v_max_kiszallo": 116
+    },
+    {
+      "reszmeccs_sorszam": 10,
+      "blokk": 3,
+      "hazai": "Szász Tamás",
+      "vendeg": "Beregszászi Brigitta",
+      "eredmeny": "1:2",
+      "h_atlag": 72.8,
+      "v_atlag": 73.4,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 101
+    },
+    {
+      "reszmeccs_sorszam": 11,
+      "blokk": 3,
+      "hazai": "Kissné Kovács Ildikó",
+      "vendeg": "Bruzsik Nikolett Triniti",
+      "eredmeny": "0:2",
+      "h_atlag": 63.3,
+      "v_atlag": 57.4,
+      "h_max_kiszallo": 68,
+      "v_max_kiszallo": 83
+    },
+    {
+      "reszmeccs_sorszam": 12,
+      "blokk": 3,
+      "hazai": "Khotricza Tamás & Szász Tamás",
+      "vendeg": "Beregszászi Brigitta & Csík Balázs",
+      "eredmeny": "0:2",
+      "h_atlag": 60.1,
+      "v_atlag": 62.8,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 108
+    }
+  ],
+  "statisztikak": [
+    {
+      "nev": "Khotricza Tamás",
+      "csapat": "MBH 2",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 1
+    },
+    {
+      "nev": "Beregszászi Brigitta",
+      "csapat": "ERSTE",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 3,
+      "co_70": 1,
+      "extra_pont": 7
+    },
+    {
+      "nev": "Kissné Kovács Ildikó",
+      "csapat": "MBH 2",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 2
+    },
+    {
+      "nev": "Bruzsik Nikolett Triniti",
+      "csapat": "ERSTE",
+      "d_170": 1,
+      "d_140": 3,
+      "do_100": 1,
+      "co_70": 3,
+      "extra_pont": 10
+    },
+    {
+      "nev": "Szász Tamás",
+      "csapat": "MBH 2",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 1
+    },
+    {
+      "nev": "Csík Balázs",
+      "csapat": "ERSTE",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 3,
+      "co_70": 2,
+      "extra_pont": 10
+    }
+  ]
+}
