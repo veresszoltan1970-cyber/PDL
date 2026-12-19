@@ -1222,5 +1222,209 @@
     "papir_vegeredmeny": "9:3",
     "osszes_leg": "18:7",
     "reszmeccsek_szama": 12
+  },
+  {
+    "forras": "github_inbox_merged",
+    "datum": "2027-01-15",
+    "szakasz": "alapszakasz",
+    "ag": null,
+    "fordulo": 11,
+    "forduloNev": "11. Forduló",
+    "tipus": "alapszakasz",
+    "hazai_csapat": "RAIFFEISEN",
+    "vendeg_csapat": "MNB SK 2",
+    "meccsek": [
+      {
+        "reszmeccs_sorszam": 1,
+        "blokk": 1,
+        "hazai": "Balázs Tünde",
+        "vendeg": "Gyarmati Adrienne",
+        "eredmeny": "0:2",
+        "h_atlag": 72,
+        "v_atlag": 57.9,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 80
+      },
+      {
+        "reszmeccs_sorszam": 2,
+        "blokk": 1,
+        "hazai": "Kelemen Tamás",
+        "vendeg": "Kovács Gergő",
+        "eredmeny": "2:1",
+        "h_atlag": 70,
+        "v_atlag": 54.9,
+        "h_max_kiszallo": 102,
+        "v_max_kiszallo": 66
+      },
+      {
+        "reszmeccs_sorszam": 3,
+        "blokk": 1,
+        "hazai": "Kertész Krisztina",
+        "vendeg": "Nagy Csaba",
+        "eredmeny": "0:2",
+        "h_atlag": 62.5,
+        "v_atlag": 68,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 65
+      },
+      {
+        "reszmeccs_sorszam": 4,
+        "blokk": 1,
+        "hazai": "Balázs Tünde & Kelemen Tamás",
+        "vendeg": "Gyarmati Adrienne & Kovács Gergő",
+        "eredmeny": "2:0",
+        "h_atlag": 67.3,
+        "v_atlag": 57.1,
+        "h_max_kiszallo": 86,
+        "v_max_kiszallo": 63
+      },
+      {
+        "reszmeccs_sorszam": 5,
+        "blokk": 2,
+        "hazai": "Kelemen Tamás",
+        "vendeg": "Nagy Csaba",
+        "eredmeny": "0:2",
+        "h_atlag": 74.5,
+        "v_atlag": 62.5,
+        "h_max_kiszallo": 34,
+        "v_max_kiszallo": 47
+      },
+      {
+        "reszmeccs_sorszam": 6,
+        "blokk": 2,
+        "hazai": "Kertész Krisztina",
+        "vendeg": "Kovács Gergő",
+        "eredmeny": "2:0",
+        "h_atlag": 74.5,
+        "v_atlag": 60.8,
+        "h_max_kiszallo": 82,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 7,
+        "blokk": 2,
+        "hazai": "Balázs Tünde",
+        "vendeg": "Gyarmati Adrienne",
+        "eredmeny": "0:2",
+        "h_atlag": 57.9,
+        "v_atlag": 69,
+        "h_max_kiszallo": 67,
+        "v_max_kiszallo": 42
+      },
+      {
+        "reszmeccs_sorszam": 8,
+        "blokk": 2,
+        "hazai": "Kelemen Tamás & Kertész Krisztina",
+        "vendeg": "Kovács Gergő & Nagy Csaba",
+        "eredmeny": "0:2",
+        "h_atlag": 60.2,
+        "v_atlag": 66.5,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 67
+      },
+      {
+        "reszmeccs_sorszam": 9,
+        "blokk": 3,
+        "hazai": "Balázs Tünde",
+        "vendeg": "Nagy Csaba",
+        "eredmeny": "0:2",
+        "h_atlag": 63.5,
+        "v_atlag": 73.6,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 87
+      },
+      {
+        "reszmeccs_sorszam": 10,
+        "blokk": 3,
+        "hazai": "Kertész Krisztina",
+        "vendeg": "Gyarmati Adrienne",
+        "eredmeny": "1:2",
+        "h_atlag": 74.1,
+        "v_atlag": 69.1,
+        "h_max_kiszallo": 40,
+        "v_max_kiszallo": 118
+      },
+      {
+        "reszmeccs_sorszam": 11,
+        "blokk": 3,
+        "hazai": "Kelemen Tamás",
+        "vendeg": "Kovács Gergő",
+        "eredmeny": "2:0",
+        "h_atlag": 54.9,
+        "v_atlag": 60.1,
+        "h_max_kiszallo": 55,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 12,
+        "blokk": 3,
+        "hazai": "Balázs Tünde & Kertész Krisztina",
+        "vendeg": "Gyarmati Adrienne & Nagy Csaba",
+        "eredmeny": "2:1",
+        "h_atlag": 67.8,
+        "v_atlag": 65.1,
+        "h_max_kiszallo": 84,
+        "v_max_kiszallo": 0
+      }
+    ],
+    "statisztikak": [
+      {
+        "nev": "Balázs Tünde",
+        "csapat": "RAIFFEISEN",
+        "d_170": 0,
+        "d_140": 2,
+        "do_100": 0,
+        "co_70": 2,
+        "extra_pont": 4
+      },
+      {
+        "nev": "Gyarmati Adrienne",
+        "csapat": "MNB SK 2",
+        "d_170": 0,
+        "d_140": 0,
+        "do_100": 1,
+        "co_70": 1,
+        "extra_pont": 3
+      },
+      {
+        "nev": "Kelemen Tamás",
+        "csapat": "RAIFFEISEN",
+        "d_170": 0,
+        "d_140": 1,
+        "do_100": 1,
+        "co_70": 1,
+        "extra_pont": 4
+      },
+      {
+        "nev": "Kovács Gergő",
+        "csapat": "MNB SK 2",
+        "d_170": 0,
+        "d_140": 0,
+        "do_100": 0,
+        "co_70": 0,
+        "extra_pont": 0
+      },
+      {
+        "nev": "Kertész Krisztina",
+        "csapat": "RAIFFEISEN",
+        "d_170": 0,
+        "d_140": 1,
+        "do_100": 0,
+        "co_70": 2,
+        "extra_pont": 3
+      },
+      {
+        "nev": "Nagy Csaba",
+        "csapat": "MNB SK 2",
+        "d_170": 0,
+        "d_140": 1,
+        "do_100": 0,
+        "co_70": 1,
+        "extra_pont": 2
+      }
+    ],
+    "papir_vegeredmeny": "5:7",
+    "osszes_leg": "11:16",
+    "reszmeccsek_szama": 12
   }
 ]
