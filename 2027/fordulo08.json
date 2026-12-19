@@ -610,5 +610,70 @@
     "papir_vegeredmeny": "9:3",
     "osszes_leg": "18:8",
     "reszmeccsek_szama": 12
+  },
+  {
+    "forras": "github_inbox_merged",
+    "datum": "2027-01-15",
+    "szakasz": "alapszakasz",
+    "ag": null,
+    "fordulo": 8,
+    "forduloNev": "8. Forduló",
+    "tipus": "alapszakasz",
+    "hazai_csapat": "RAIFFEISEN",
+    "vendeg_csapat": "OTP 2",
+    "meccsek": [
+      {
+        "reszmeccs_sorszam": 4,
+        "blokk": 1,
+        "hazai": "Szajkó Bálint & Szabó Gergely",
+        "vendeg": "Kozlok Krisztián & Réthelyi Attila",
+        "eredmeny": "1:2",
+        "h_atlag": 2.33,
+        "v_atlag": 2.33,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 0
+      }
+    ],
+    "statisztikak": [
+      {
+        "nev": "Szajkó Bálint",
+        "csapat": "RAIFFEISEN",
+        "d_170": 0,
+        "d_140": 0,
+        "do_100": 0,
+        "co_70": 0,
+        "extra_pont": 0
+      },
+      {
+        "nev": "Szabó Gergely",
+        "csapat": "RAIFFEISEN",
+        "d_170": 0,
+        "d_140": 0,
+        "do_100": 0,
+        "co_70": 0,
+        "extra_pont": 0
+      },
+      {
+        "nev": "Kozlok Krisztián",
+        "csapat": "OTP 2",
+        "d_170": 0,
+        "d_140": 0,
+        "do_100": 0,
+        "co_70": 0,
+        "extra_pont": 0
+      },
+      {
+        "nev": "Réthelyi Attila",
+        "csapat": "OTP 2",
+        "d_170": 0,
+        "d_140": 0,
+        "do_100": 0,
+        "co_70": 0,
+        "extra_pont": 0
+      }
+    ],
+    "papir_vegeredmeny": "0:1",
+    "osszes_leg": "1:2",
+    "reszmeccsek_szama": 1
   }
 ]
