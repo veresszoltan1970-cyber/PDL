@@ -1,0 +1,206 @@
+{
+  "forras": "web_scorer_501_merged_12",
+  "datum": "2027-01-15",
+  "szakasz": "alapszakasz",
+  "ag": null,
+  "fordulo": "8. Forduló",
+  "forduloNev": "8. Forduló",
+  "tipus": "alapszakasz",
+  "hazai_csapat": "MNB SK 2",
+  "vendeg_csapat": "COFIDIS",
+  "papir_vegeredmeny": "12:0",
+  "osszes_leg": "24:3",
+  "reszmeccsek_szama": 12,
+  "meccsek": [
+    {
+      "reszmeccs_sorszam": 1,
+      "blokk": 1,
+      "hazai": "Gyarmati Adrienne",
+      "vendeg": "Abai Sándor",
+      "eredmeny": "2:0",
+      "h_atlag": 69.5,
+      "v_atlag": 67.5,
+      "h_max_kiszallo": 111,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 2,
+      "blokk": 1,
+      "hazai": "Kovács Gergő",
+      "vendeg": "Bányainé Kocsis Mariann",
+      "eredmeny": "2:0",
+      "h_atlag": 73.8,
+      "v_atlag": 54,
+      "h_max_kiszallo": 97,
+      "v_max_kiszallo": 46
+    },
+    {
+      "reszmeccs_sorszam": 3,
+      "blokk": 1,
+      "hazai": "Nagy Csaba",
+      "vendeg": "Baranyai Nagy Erzsébet",
+      "eredmeny": "2:0",
+      "h_atlag": 59.6,
+      "v_atlag": 69.9,
+      "h_max_kiszallo": 58,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 4,
+      "blokk": 1,
+      "hazai": "Gyarmati Adrienne & Kovács Gergő",
+      "vendeg": "Abai Sándor & Bányainé Kocsis Mariann",
+      "eredmeny": "2:0",
+      "h_atlag": 73.3,
+      "v_atlag": 57.2,
+      "h_max_kiszallo": 108,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 5,
+      "blokk": 2,
+      "hazai": "Kovács Gergő",
+      "vendeg": "Baranyai Nagy Erzsébet",
+      "eredmeny": "2:0",
+      "h_atlag": 64.6,
+      "v_atlag": 67.7,
+      "h_max_kiszallo": 90,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 6,
+      "blokk": 2,
+      "hazai": "Nagy Csaba",
+      "vendeg": "Bányainé Kocsis Mariann",
+      "eredmeny": "2:1",
+      "h_atlag": 67.6,
+      "v_atlag": 63,
+      "h_max_kiszallo": 112,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 7,
+      "blokk": 2,
+      "hazai": "Gyarmati Adrienne",
+      "vendeg": "Abai Sándor",
+      "eredmeny": "2:1",
+      "h_atlag": 55.8,
+      "v_atlag": 65.8,
+      "h_max_kiszallo": 54,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 8,
+      "blokk": 2,
+      "hazai": "Kovács Gergő & Nagy Csaba",
+      "vendeg": "Bányainé Kocsis Mariann & Baranyai Nagy Erzsébet",
+      "eredmeny": "2:0",
+      "h_atlag": 62.7,
+      "v_atlag": 60.5,
+      "h_max_kiszallo": 118,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 9,
+      "blokk": 3,
+      "hazai": "Gyarmati Adrienne",
+      "vendeg": "Baranyai Nagy Erzsébet",
+      "eredmeny": "2:1",
+      "h_atlag": 56.1,
+      "v_atlag": 70.7,
+      "h_max_kiszallo": 118,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 10,
+      "blokk": 3,
+      "hazai": "Nagy Csaba",
+      "vendeg": "Abai Sándor",
+      "eredmeny": "2:0",
+      "h_atlag": 56.2,
+      "v_atlag": 73.8,
+      "h_max_kiszallo": 66,
+      "v_max_kiszallo": 48
+    },
+    {
+      "reszmeccs_sorszam": 11,
+      "blokk": 3,
+      "hazai": "Kovács Gergő",
+      "vendeg": "Bányainé Kocsis Mariann",
+      "eredmeny": "2:0",
+      "h_atlag": 60.7,
+      "v_atlag": 72.4,
+      "h_max_kiszallo": 109,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 12,
+      "blokk": 3,
+      "hazai": "Gyarmati Adrienne & Nagy Csaba",
+      "vendeg": "Abai Sándor & Baranyai Nagy Erzsébet",
+      "eredmeny": "2:0",
+      "h_atlag": 54.7,
+      "v_atlag": 75.7,
+      "h_max_kiszallo": 112,
+      "v_max_kiszallo": 35
+    }
+  ],
+  "statisztikak": [
+    {
+      "nev": "Gyarmati Adrienne",
+      "csapat": "MNB SK 2",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 4,
+      "co_70": 0,
+      "extra_pont": 10
+    },
+    {
+      "nev": "Abai Sándor",
+      "csapat": "COFIDIS",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 2
+    },
+    {
+      "nev": "Kovács Gergő",
+      "csapat": "MNB SK 2",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 3,
+      "co_70": 2,
+      "extra_pont": 10
+    },
+    {
+      "nev": "Bányainé Kocsis Mariann",
+      "csapat": "COFIDIS",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 2
+    },
+    {
+      "nev": "Nagy Csaba",
+      "csapat": "MNB SK 2",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 3,
+      "co_70": 0,
+      "extra_pont": 8
+    },
+    {
+      "nev": "Baranyai Nagy Erzsébet",
+      "csapat": "COFIDIS",
+      "d_170": 0,
+      "d_140": 4,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 4
+    }
+  ],
+  "nem_nevezett_jatekosok": [],
+  "figyelmeztetesek": []
+}
