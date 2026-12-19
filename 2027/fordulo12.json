@@ -610,5 +610,209 @@
     "papir_vegeredmeny": "0:12",
     "osszes_leg": "4:24",
     "reszmeccsek_szama": 12
+  },
+  {
+    "forras": "github_inbox_merged",
+    "datum": "2027-01-15",
+    "szakasz": "alapszakasz",
+    "ag": null,
+    "fordulo": 12,
+    "forduloNev": "12. Forduló",
+    "tipus": "alapszakasz",
+    "hazai_csapat": "MBH 2",
+    "vendeg_csapat": "K&H",
+    "meccsek": [
+      {
+        "reszmeccs_sorszam": 1,
+        "blokk": 1,
+        "hazai": "Khotricza Tamás",
+        "vendeg": "Bodnár András",
+        "eredmeny": "1:2",
+        "h_atlag": 56,
+        "v_atlag": 71.1,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 100
+      },
+      {
+        "reszmeccs_sorszam": 2,
+        "blokk": 1,
+        "hazai": "Kissné Kovács Ildikó",
+        "vendeg": "Fekete Barbara",
+        "eredmeny": "0:2",
+        "h_atlag": 65.8,
+        "v_atlag": 60.5,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 72
+      },
+      {
+        "reszmeccs_sorszam": 3,
+        "blokk": 1,
+        "hazai": "Szász Tamás",
+        "vendeg": "Fülöp Ádám",
+        "eredmeny": "1:2",
+        "h_atlag": 65.7,
+        "v_atlag": 66.5,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 51
+      },
+      {
+        "reszmeccs_sorszam": 4,
+        "blokk": 1,
+        "hazai": "Khotricza Tamás & Kissné Kovács Ildikó",
+        "vendeg": "Bodnár András & Fekete Barbara",
+        "eredmeny": "0:2",
+        "h_atlag": 60.3,
+        "v_atlag": 65.3,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 97
+      },
+      {
+        "reszmeccs_sorszam": 5,
+        "blokk": 2,
+        "hazai": "Kissné Kovács Ildikó",
+        "vendeg": "Fülöp Ádám",
+        "eredmeny": "0:2",
+        "h_atlag": 56,
+        "v_atlag": 60.5,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 101
+      },
+      {
+        "reszmeccs_sorszam": 6,
+        "blokk": 2,
+        "hazai": "Szász Tamás",
+        "vendeg": "Fekete Barbara",
+        "eredmeny": "0:2",
+        "h_atlag": 68,
+        "v_atlag": 64,
+        "h_max_kiszallo": 42,
+        "v_max_kiszallo": 71
+      },
+      {
+        "reszmeccs_sorszam": 7,
+        "blokk": 2,
+        "hazai": "Khotricza Tamás",
+        "vendeg": "Bodnár András",
+        "eredmeny": "2:1",
+        "h_atlag": 64.3,
+        "v_atlag": 57.1,
+        "h_max_kiszallo": 79,
+        "v_max_kiszallo": 34
+      },
+      {
+        "reszmeccs_sorszam": 8,
+        "blokk": 2,
+        "hazai": "Kissné Kovács Ildikó & Szász Tamás",
+        "vendeg": "Fekete Barbara & Fülöp Ádám",
+        "eredmeny": "0:2",
+        "h_atlag": 76,
+        "v_atlag": 55.6,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 70
+      },
+      {
+        "reszmeccs_sorszam": 9,
+        "blokk": 3,
+        "hazai": "Khotricza Tamás",
+        "vendeg": "Fülöp Ádám",
+        "eredmeny": "0:2",
+        "h_atlag": 73.6,
+        "v_atlag": 70.4,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 62
+      },
+      {
+        "reszmeccs_sorszam": 10,
+        "blokk": 3,
+        "hazai": "Szász Tamás",
+        "vendeg": "Bodnár András",
+        "eredmeny": "0:2",
+        "h_atlag": 56.3,
+        "v_atlag": 72.6,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 104
+      },
+      {
+        "reszmeccs_sorszam": 11,
+        "blokk": 3,
+        "hazai": "Kissné Kovács Ildikó",
+        "vendeg": "Fekete Barbara",
+        "eredmeny": "0:2",
+        "h_atlag": 71.3,
+        "v_atlag": 69.5,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 78
+      },
+      {
+        "reszmeccs_sorszam": 12,
+        "blokk": 3,
+        "hazai": "Khotricza Tamás & Szász Tamás",
+        "vendeg": "Bodnár András & Fülöp Ádám",
+        "eredmeny": "0:2",
+        "h_atlag": 61.6,
+        "v_atlag": 56.4,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 41
+      }
+    ],
+    "statisztikak": [
+      {
+        "nev": "Khotricza Tamás",
+        "csapat": "MBH 2",
+        "d_170": 0,
+        "d_140": 1,
+        "do_100": 0,
+        "co_70": 1,
+        "extra_pont": 2
+      },
+      {
+        "nev": "Bodnár András",
+        "csapat": "K&H",
+        "d_170": 0,
+        "d_140": 1,
+        "do_100": 2,
+        "co_70": 1,
+        "extra_pont": 6
+      },
+      {
+        "nev": "Kissné Kovács Ildikó",
+        "csapat": "MBH 2",
+        "d_170": 0,
+        "d_140": 2,
+        "do_100": 0,
+        "co_70": 0,
+        "extra_pont": 2
+      },
+      {
+        "nev": "Fekete Barbara",
+        "csapat": "K&H",
+        "d_170": 1,
+        "d_140": 2,
+        "do_100": 0,
+        "co_70": 5,
+        "extra_pont": 9
+      },
+      {
+        "nev": "Szász Tamás",
+        "csapat": "MBH 2",
+        "d_170": 0,
+        "d_140": 2,
+        "do_100": 0,
+        "co_70": 0,
+        "extra_pont": 2
+      },
+      {
+        "nev": "Fülöp Ádám",
+        "csapat": "K&H",
+        "d_170": 1,
+        "d_140": 1,
+        "do_100": 1,
+        "co_70": 1,
+        "extra_pont": 6
+      }
+    ],
+    "papir_vegeredmeny": "1:11",
+    "osszes_leg": "4:23",
+    "reszmeccsek_szama": 12
   }
 ]
