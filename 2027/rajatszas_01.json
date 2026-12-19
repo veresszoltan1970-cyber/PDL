@@ -13,12 +13,12 @@
       {
         "reszmeccs_sorszam": 1,
         "blokk": 1,
-        "hazai": "Ááááotp1teszt",
-        "vendeg": "Bárdos Boglárka",
+        "hazai": "Veress Zoltán",
+        "vendeg": "Kozlok Krisztián",
         "eredmeny": "2:0",
-        "h_atlag": 64.3,
-        "v_atlag": 68.8,
-        "h_max_kiszallo": 64,
+        "h_atlag": 1.5,
+        "v_atlag": 1.5,
+        "h_max_kiszallo": 0,
         "v_max_kiszallo": 0
       },
       {
@@ -197,6 +197,33 @@
         "do_100": 1,
         "co_70": 1,
         "extra_pont": 3
+      },
+      {
+        "nev": "Veress Zoltán",
+        "csapat": "OTP 1",
+        "d_170": 0,
+        "d_140": 0,
+        "do_100": 0,
+        "co_70": 0,
+        "extra_pont": 0
+      },
+      {
+        "nev": "Kozlok Krisztián",
+        "csapat": "OTP 2",
+        "d_170": 0,
+        "d_140": 0,
+        "do_100": 0,
+        "co_70": 0,
+        "extra_pont": 0
+      },
+      {
+        "nev": "Kovács Erzsébet",
+        "csapat": "OTP 1",
+        "d_170": 0,
+        "d_140": 0,
+        "do_100": 0,
+        "co_70": 0,
+        "extra_pont": 0
       }
     ],
     "papir_vegeredmeny": "8:4",
