@@ -1018,5 +1018,209 @@
     "papir_vegeredmeny": "6:6",
     "osszes_leg": "16:13",
     "reszmeccsek_szama": 12
+  },
+  {
+    "forras": "github_inbox_merged",
+    "datum": "2027-01-15",
+    "szakasz": "alapszakasz",
+    "ag": null,
+    "fordulo": 6,
+    "forduloNev": "6. Forduló",
+    "tipus": "alapszakasz",
+    "hazai_csapat": "COFIDIS",
+    "vendeg_csapat": "MBH 2",
+    "meccsek": [
+      {
+        "reszmeccs_sorszam": 1,
+        "blokk": 1,
+        "hazai": "Abai Sándor",
+        "vendeg": "Khotricza Tamás",
+        "eredmeny": "2:0",
+        "h_atlag": 62.6,
+        "v_atlag": 58.2,
+        "h_max_kiszallo": 94,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 2,
+        "blokk": 1,
+        "hazai": "Bányainé Kocsis Mariann",
+        "vendeg": "Kissné Kovács Ildikó",
+        "eredmeny": "2:0",
+        "h_atlag": 61.6,
+        "v_atlag": 54.7,
+        "h_max_kiszallo": 117,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 3,
+        "blokk": 1,
+        "hazai": "Baranyai Nagy Erzsébet",
+        "vendeg": "Szász Tamás",
+        "eredmeny": "0:2",
+        "h_atlag": 67,
+        "v_atlag": 68.4,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 90
+      },
+      {
+        "reszmeccs_sorszam": 4,
+        "blokk": 1,
+        "hazai": "Abai Sándor & Bányainé Kocsis Mariann",
+        "vendeg": "Khotricza Tamás & Kissné Kovács Ildikó",
+        "eredmeny": "1:2",
+        "h_atlag": 69.9,
+        "v_atlag": 67,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 45
+      },
+      {
+        "reszmeccs_sorszam": 5,
+        "blokk": 2,
+        "hazai": "Bányainé Kocsis Mariann",
+        "vendeg": "Szász Tamás",
+        "eredmeny": "1:2",
+        "h_atlag": 73.8,
+        "v_atlag": 73.3,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 96
+      },
+      {
+        "reszmeccs_sorszam": 6,
+        "blokk": 2,
+        "hazai": "Baranyai Nagy Erzsébet",
+        "vendeg": "Kissné Kovács Ildikó",
+        "eredmeny": "2:0",
+        "h_atlag": 62.7,
+        "v_atlag": 60.6,
+        "h_max_kiszallo": 43,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 7,
+        "blokk": 2,
+        "hazai": "Abai Sándor",
+        "vendeg": "Khotricza Tamás",
+        "eredmeny": "2:1",
+        "h_atlag": 64.2,
+        "v_atlag": 71.4,
+        "h_max_kiszallo": 88,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 8,
+        "blokk": 2,
+        "hazai": "Bányainé Kocsis Mariann & Baranyai Nagy Erzsébet",
+        "vendeg": "Kissné Kovács Ildikó & Szász Tamás",
+        "eredmeny": "2:1",
+        "h_atlag": 68.6,
+        "v_atlag": 60.8,
+        "h_max_kiszallo": 112,
+        "v_max_kiszallo": 37
+      },
+      {
+        "reszmeccs_sorszam": 9,
+        "blokk": 3,
+        "hazai": "Abai Sándor",
+        "vendeg": "Szász Tamás",
+        "eredmeny": "2:1",
+        "h_atlag": 58.7,
+        "v_atlag": 70.5,
+        "h_max_kiszallo": 81,
+        "v_max_kiszallo": 49
+      },
+      {
+        "reszmeccs_sorszam": 10,
+        "blokk": 3,
+        "hazai": "Baranyai Nagy Erzsébet",
+        "vendeg": "Khotricza Tamás",
+        "eredmeny": "2:1",
+        "h_atlag": 63.6,
+        "v_atlag": 55.4,
+        "h_max_kiszallo": 119,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 11,
+        "blokk": 3,
+        "hazai": "Bányainé Kocsis Mariann",
+        "vendeg": "Kissné Kovács Ildikó",
+        "eredmeny": "1:2",
+        "h_atlag": 55.9,
+        "v_atlag": 67.5,
+        "h_max_kiszallo": 59,
+        "v_max_kiszallo": 52
+      },
+      {
+        "reszmeccs_sorszam": 12,
+        "blokk": 3,
+        "hazai": "Abai Sándor & Baranyai Nagy Erzsébet",
+        "vendeg": "Khotricza Tamás & Szász Tamás",
+        "eredmeny": "0:2",
+        "h_atlag": 66,
+        "v_atlag": 56.7,
+        "h_max_kiszallo": 66,
+        "v_max_kiszallo": 56
+      }
+    ],
+    "statisztikak": [
+      {
+        "nev": "Abai Sándor",
+        "csapat": "COFIDIS",
+        "d_170": 0,
+        "d_140": 0,
+        "do_100": 0,
+        "co_70": 3,
+        "extra_pont": 3
+      },
+      {
+        "nev": "Khotricza Tamás",
+        "csapat": "MBH 2",
+        "d_170": 0,
+        "d_140": 2,
+        "do_100": 0,
+        "co_70": 0,
+        "extra_pont": 2
+      },
+      {
+        "nev": "Bányainé Kocsis Mariann",
+        "csapat": "COFIDIS",
+        "d_170": 0,
+        "d_140": 2,
+        "do_100": 2,
+        "co_70": 0,
+        "extra_pont": 6
+      },
+      {
+        "nev": "Kissné Kovács Ildikó",
+        "csapat": "MBH 2",
+        "d_170": 0,
+        "d_140": 1,
+        "do_100": 0,
+        "co_70": 0,
+        "extra_pont": 1
+      },
+      {
+        "nev": "Baranyai Nagy Erzsébet",
+        "csapat": "COFIDIS",
+        "d_170": 0,
+        "d_140": 1,
+        "do_100": 2,
+        "co_70": 0,
+        "extra_pont": 5
+      },
+      {
+        "nev": "Szász Tamás",
+        "csapat": "MBH 2",
+        "d_170": 0,
+        "d_140": 0,
+        "do_100": 0,
+        "co_70": 2,
+        "extra_pont": 2
+      }
+    ],
+    "papir_vegeredmeny": "7:5",
+    "osszes_leg": "17:14",
+    "reszmeccsek_szama": 12
   }
 ]
