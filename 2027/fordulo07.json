@@ -1,0 +1,206 @@
+[
+  {
+    "forras": "github_inbox_merged",
+    "datum": "2027-01-15",
+    "szakasz": "alapszakasz",
+    "ag": null,
+    "fordulo": 7,
+    "forduloNev": "7. Forduló",
+    "tipus": "alapszakasz",
+    "hazai_csapat": "MFB",
+    "vendeg_csapat": "RAIFFEISEN",
+    "meccsek": [
+      {
+        "reszmeccs_sorszam": 1,
+        "blokk": 1,
+        "hazai": "Albrecht Balázs",
+        "vendeg": "Balázs Tünde",
+        "eredmeny": "0:2",
+        "h_atlag": 67.3,
+        "v_atlag": 73.4,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 103
+      },
+      {
+        "reszmeccs_sorszam": 2,
+        "blokk": 1,
+        "hazai": "Csala Nagy Ildikó",
+        "vendeg": "Kelemen Tamás",
+        "eredmeny": "0:2",
+        "h_atlag": 57.4,
+        "v_atlag": 56.5,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 46
+      },
+      {
+        "reszmeccs_sorszam": 3,
+        "blokk": 1,
+        "hazai": "Dolhai Zsolt",
+        "vendeg": "Kertész Krisztina",
+        "eredmeny": "0:2",
+        "h_atlag": 57.9,
+        "v_atlag": 71.1,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 118
+      },
+      {
+        "reszmeccs_sorszam": 4,
+        "blokk": 1,
+        "hazai": "Albrecht Balázs & Csala Nagy Ildikó",
+        "vendeg": "Balázs Tünde & Kelemen Tamás",
+        "eredmeny": "0:2",
+        "h_atlag": 63.1,
+        "v_atlag": 67.6,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 51
+      },
+      {
+        "reszmeccs_sorszam": 5,
+        "blokk": 2,
+        "hazai": "Csala Nagy Ildikó",
+        "vendeg": "Kertész Krisztina",
+        "eredmeny": "1:2",
+        "h_atlag": 54,
+        "v_atlag": 60.1,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 46
+      },
+      {
+        "reszmeccs_sorszam": 6,
+        "blokk": 2,
+        "hazai": "Dolhai Zsolt",
+        "vendeg": "Kelemen Tamás",
+        "eredmeny": "2:0",
+        "h_atlag": 63.4,
+        "v_atlag": 61.5,
+        "h_max_kiszallo": 112,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 7,
+        "blokk": 2,
+        "hazai": "Albrecht Balázs",
+        "vendeg": "Balázs Tünde",
+        "eredmeny": "2:0",
+        "h_atlag": 75.8,
+        "v_atlag": 54.3,
+        "h_max_kiszallo": 111,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 8,
+        "blokk": 2,
+        "hazai": "Csala Nagy Ildikó & Dolhai Zsolt",
+        "vendeg": "Kelemen Tamás & Kertész Krisztina",
+        "eredmeny": "2:0",
+        "h_atlag": 65.6,
+        "v_atlag": 72.4,
+        "h_max_kiszallo": 93,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 9,
+        "blokk": 3,
+        "hazai": "Albrecht Balázs",
+        "vendeg": "Kertész Krisztina",
+        "eredmeny": "2:0",
+        "h_atlag": 75.7,
+        "v_atlag": 71.3,
+        "h_max_kiszallo": 43,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 10,
+        "blokk": 3,
+        "hazai": "Dolhai Zsolt",
+        "vendeg": "Balázs Tünde",
+        "eredmeny": "0:2",
+        "h_atlag": 64.9,
+        "v_atlag": 59.9,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 98
+      },
+      {
+        "reszmeccs_sorszam": 11,
+        "blokk": 3,
+        "hazai": "Csala Nagy Ildikó",
+        "vendeg": "Kelemen Tamás",
+        "eredmeny": "1:2",
+        "h_atlag": 59.2,
+        "v_atlag": 67.3,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 72
+      },
+      {
+        "reszmeccs_sorszam": 12,
+        "blokk": 3,
+        "hazai": "Albrecht Balázs & Dolhai Zsolt",
+        "vendeg": "Balázs Tünde & Kertész Krisztina",
+        "eredmeny": "0:2",
+        "h_atlag": 57,
+        "v_atlag": 57.3,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 103
+      }
+    ],
+    "statisztikak": [
+      {
+        "nev": "Albrecht Balázs",
+        "csapat": "MFB",
+        "d_170": 0,
+        "d_140": 0,
+        "do_100": 1,
+        "co_70": 0,
+        "extra_pont": 2
+      },
+      {
+        "nev": "Balázs Tünde",
+        "csapat": "RAIFFEISEN",
+        "d_170": 0,
+        "d_140": 2,
+        "do_100": 2,
+        "co_70": 1,
+        "extra_pont": 7
+      },
+      {
+        "nev": "Csala Nagy Ildikó",
+        "csapat": "MFB",
+        "d_170": 0,
+        "d_140": 0,
+        "do_100": 0,
+        "co_70": 1,
+        "extra_pont": 1
+      },
+      {
+        "nev": "Kelemen Tamás",
+        "csapat": "RAIFFEISEN",
+        "d_170": 0,
+        "d_140": 0,
+        "do_100": 0,
+        "co_70": 1,
+        "extra_pont": 1
+      },
+      {
+        "nev": "Dolhai Zsolt",
+        "csapat": "MFB",
+        "d_170": 0,
+        "d_140": 2,
+        "do_100": 1,
+        "co_70": 1,
+        "extra_pont": 5
+      },
+      {
+        "nev": "Kertész Krisztina",
+        "csapat": "RAIFFEISEN",
+        "d_170": 0,
+        "d_140": 0,
+        "do_100": 2,
+        "co_70": 0,
+        "extra_pont": 4
+      }
+    ],
+    "papir_vegeredmeny": "4:8",
+    "osszes_leg": "10:16",
+    "reszmeccsek_szama": 12
+  }
+]
