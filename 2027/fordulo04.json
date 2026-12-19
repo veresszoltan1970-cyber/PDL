@@ -1,0 +1,206 @@
+[
+  {
+    "forras": "github_inbox_merged",
+    "datum": "2027-01-15",
+    "szakasz": "alapszakasz",
+    "ag": null,
+    "fordulo": 4,
+    "forduloNev": "4. Forduló",
+    "tipus": "alapszakasz",
+    "hazai_csapat": "UNICREDIT",
+    "vendeg_csapat": "K&H",
+    "meccsek": [
+      {
+        "reszmeccs_sorszam": 1,
+        "blokk": 1,
+        "hazai": "Belicza Fanni Mirella",
+        "vendeg": "Fülöp Ádám",
+        "eredmeny": "0:2",
+        "h_atlag": 75.38,
+        "v_atlag": 111.33,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 150
+      },
+      {
+        "reszmeccs_sorszam": 2,
+        "blokk": 1,
+        "hazai": "Deák Csongor",
+        "vendeg": "Fekete Barbara",
+        "eredmeny": "1:2",
+        "h_atlag": 56,
+        "v_atlag": 63.5,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 110
+      },
+      {
+        "reszmeccs_sorszam": 3,
+        "blokk": 1,
+        "hazai": "Horváth Zoltán",
+        "vendeg": "Fülöp Ádám",
+        "eredmeny": "2:0",
+        "h_atlag": 71.1,
+        "v_atlag": 61.2,
+        "h_max_kiszallo": 81,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 4,
+        "blokk": 1,
+        "hazai": "Belicza Fanni Mirella & Deák Csongor",
+        "vendeg": "Bodnár András & Fekete Barbara",
+        "eredmeny": "1:2",
+        "h_atlag": 59.7,
+        "v_atlag": 63.7,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 91
+      },
+      {
+        "reszmeccs_sorszam": 5,
+        "blokk": 2,
+        "hazai": "Deák Csongor",
+        "vendeg": "Fülöp Ádám",
+        "eredmeny": "0:2",
+        "h_atlag": 57.4,
+        "v_atlag": 68.1,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 96
+      },
+      {
+        "reszmeccs_sorszam": 6,
+        "blokk": 2,
+        "hazai": "Horváth Zoltán",
+        "vendeg": "Fekete Barbara",
+        "eredmeny": "0:2",
+        "h_atlag": 57.4,
+        "v_atlag": 75.4,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 49
+      },
+      {
+        "reszmeccs_sorszam": 7,
+        "blokk": 2,
+        "hazai": "Belicza Fanni Mirella",
+        "vendeg": "Bodnár András",
+        "eredmeny": "0:2",
+        "h_atlag": 71.7,
+        "v_atlag": 71.5,
+        "h_max_kiszallo": 44,
+        "v_max_kiszallo": 67
+      },
+      {
+        "reszmeccs_sorszam": 8,
+        "blokk": 2,
+        "hazai": "Deák Csongor & Horváth Zoltán",
+        "vendeg": "Fekete Barbara & Fülöp Ádám",
+        "eredmeny": "2:0",
+        "h_atlag": 74.7,
+        "v_atlag": 55.1,
+        "h_max_kiszallo": 106,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 9,
+        "blokk": 3,
+        "hazai": "Belicza Fanni Mirella",
+        "vendeg": "Fülöp Ádám",
+        "eredmeny": "2:0",
+        "h_atlag": 63.7,
+        "v_atlag": 67.9,
+        "h_max_kiszallo": 109,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 10,
+        "blokk": 3,
+        "hazai": "Horváth Zoltán",
+        "vendeg": "Bodnár András",
+        "eredmeny": "2:0",
+        "h_atlag": 72.4,
+        "v_atlag": 61.6,
+        "h_max_kiszallo": 40,
+        "v_max_kiszallo": 48
+      },
+      {
+        "reszmeccs_sorszam": 11,
+        "blokk": 3,
+        "hazai": "Deák Csongor",
+        "vendeg": "Fekete Barbara",
+        "eredmeny": "0:2",
+        "h_atlag": 70.4,
+        "v_atlag": 56.7,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 50
+      },
+      {
+        "reszmeccs_sorszam": 12,
+        "blokk": 3,
+        "hazai": "Belicza Fanni Mirella & Horváth Zoltán",
+        "vendeg": "Bodnár András & Fülöp Ádám",
+        "eredmeny": "0:2",
+        "h_atlag": 56.3,
+        "v_atlag": 65.9,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 66
+      }
+    ],
+    "statisztikak": [
+      {
+        "nev": "Belicza Fanni Mirella",
+        "csapat": "UNICREDIT",
+        "d_170": 0,
+        "d_140": 5,
+        "do_100": 1,
+        "co_70": 0,
+        "extra_pont": 7
+      },
+      {
+        "nev": "Fülöp Ádám",
+        "csapat": "K&H",
+        "d_170": 0,
+        "d_140": 5,
+        "do_100": 1,
+        "co_70": 2,
+        "extra_pont": 9
+      },
+      {
+        "nev": "Deák Csongor",
+        "csapat": "UNICREDIT",
+        "d_170": 0,
+        "d_140": 0,
+        "do_100": 1,
+        "co_70": 0,
+        "extra_pont": 2
+      },
+      {
+        "nev": "Fekete Barbara",
+        "csapat": "K&H",
+        "d_170": 0,
+        "d_140": 1,
+        "do_100": 1,
+        "co_70": 1,
+        "extra_pont": 4
+      },
+      {
+        "nev": "Horváth Zoltán",
+        "csapat": "UNICREDIT",
+        "d_170": 0,
+        "d_140": 2,
+        "do_100": 1,
+        "co_70": 1,
+        "extra_pont": 5
+      },
+      {
+        "nev": "Bodnár András",
+        "csapat": "K&H",
+        "d_170": 0,
+        "d_140": 3,
+        "do_100": 0,
+        "co_70": 1,
+        "extra_pont": 4
+      }
+    ],
+    "papir_vegeredmeny": "4:8",
+    "osszes_leg": "10:16",
+    "reszmeccsek_szama": 12
+  }
+]
