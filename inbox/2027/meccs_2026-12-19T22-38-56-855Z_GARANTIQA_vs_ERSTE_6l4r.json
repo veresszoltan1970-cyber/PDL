@@ -1,0 +1,204 @@
+{
+  "forras": "web_scorer_501_merged_12",
+  "datum": "2027-01-15",
+  "szakasz": "alapszakasz",
+  "ag": null,
+  "fordulo": "2. Forduló",
+  "forduloNev": "2. Forduló",
+  "tipus": "alapszakasz",
+  "hazai_csapat": "GARANTIQA",
+  "vendeg_csapat": "ERSTE",
+  "papir_vegeredmeny": "4:8",
+  "osszes_leg": "10:17",
+  "reszmeccsek_szama": 12,
+  "meccsek": [
+    {
+      "reszmeccs_sorszam": 1,
+      "blokk": 1,
+      "hazai": "Beregi Gabriella",
+      "vendeg": "Beregszászi Brigitta",
+      "eredmeny": "1:2",
+      "h_atlag": 62.7,
+      "v_atlag": 62.3,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 68
+    },
+    {
+      "reszmeccs_sorszam": 2,
+      "blokk": 1,
+      "hazai": "Énekes Andrea",
+      "vendeg": "Bruzsik Nikolett Triniti",
+      "eredmeny": "0:2",
+      "h_atlag": 75.9,
+      "v_atlag": 75.5,
+      "h_max_kiszallo": 66,
+      "v_max_kiszallo": 111
+    },
+    {
+      "reszmeccs_sorszam": 3,
+      "blokk": 1,
+      "hazai": "Janisch Ádám",
+      "vendeg": "Csík Balázs",
+      "eredmeny": "2:0",
+      "h_atlag": 55.9,
+      "v_atlag": 58.7,
+      "h_max_kiszallo": 42,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 4,
+      "blokk": 1,
+      "hazai": "Beregi Gabriella & Énekes Andrea",
+      "vendeg": "Beregszászi Brigitta & Bruzsik Nikolett Triniti",
+      "eredmeny": "2:1",
+      "h_atlag": 75.7,
+      "v_atlag": 65.7,
+      "h_max_kiszallo": 47,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 5,
+      "blokk": 2,
+      "hazai": "Énekes Andrea",
+      "vendeg": "Csík Balázs",
+      "eredmeny": "2:0",
+      "h_atlag": 56.9,
+      "v_atlag": 59.9,
+      "h_max_kiszallo": 68,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 6,
+      "blokk": 2,
+      "hazai": "Janisch Ádám",
+      "vendeg": "Bruzsik Nikolett Triniti",
+      "eredmeny": "0:2",
+      "h_atlag": 68.5,
+      "v_atlag": 64.4,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 69
+    },
+    {
+      "reszmeccs_sorszam": 7,
+      "blokk": 2,
+      "hazai": "Beregi Gabriella",
+      "vendeg": "Beregszászi Brigitta",
+      "eredmeny": "2:0",
+      "h_atlag": 54.9,
+      "v_atlag": 55.7,
+      "h_max_kiszallo": 51,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 8,
+      "blokk": 2,
+      "hazai": "Énekes Andrea & Janisch Ádám",
+      "vendeg": "Bruzsik Nikolett Triniti & Csík Balázs",
+      "eredmeny": "0:2",
+      "h_atlag": 75,
+      "v_atlag": 71,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 116
+    },
+    {
+      "reszmeccs_sorszam": 9,
+      "blokk": 3,
+      "hazai": "Beregi Gabriella",
+      "vendeg": "Csík Balázs",
+      "eredmeny": "0:2",
+      "h_atlag": 57.6,
+      "v_atlag": 73.4,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 91
+    },
+    {
+      "reszmeccs_sorszam": 10,
+      "blokk": 3,
+      "hazai": "Janisch Ádám",
+      "vendeg": "Beregszászi Brigitta",
+      "eredmeny": "0:2",
+      "h_atlag": 60.5,
+      "v_atlag": 61.8,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 91
+    },
+    {
+      "reszmeccs_sorszam": 11,
+      "blokk": 3,
+      "hazai": "Énekes Andrea",
+      "vendeg": "Bruzsik Nikolett Triniti",
+      "eredmeny": "0:2",
+      "h_atlag": 75,
+      "v_atlag": 69.9,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 46
+    },
+    {
+      "reszmeccs_sorszam": 12,
+      "blokk": 3,
+      "hazai": "Beregi Gabriella & Janisch Ádám",
+      "vendeg": "Beregszászi Brigitta & Csík Balázs",
+      "eredmeny": "1:2",
+      "h_atlag": 57.4,
+      "v_atlag": 66,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 115
+    }
+  ],
+  "statisztikak": [
+    {
+      "nev": "Beregi Gabriella",
+      "csapat": "GARANTIQA",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 1
+    },
+    {
+      "nev": "Beregszászi Brigitta",
+      "csapat": "ERSTE",
+      "d_170": 1,
+      "d_140": 0,
+      "do_100": 1,
+      "co_70": 1,
+      "extra_pont": 5
+    },
+    {
+      "nev": "Énekes Andrea",
+      "csapat": "GARANTIQA",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 2
+    },
+    {
+      "nev": "Bruzsik Nikolett Triniti",
+      "csapat": "ERSTE",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 2,
+      "co_70": 0,
+      "extra_pont": 4
+    },
+    {
+      "nev": "Janisch Ádám",
+      "csapat": "GARANTIQA",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 0
+    },
+    {
+      "nev": "Csík Balázs",
+      "csapat": "ERSTE",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 2,
+      "co_70": 1,
+      "extra_pont": 6
+    }
+  ]
+}
