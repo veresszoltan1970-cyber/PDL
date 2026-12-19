@@ -451,9 +451,9 @@
         "hazai": "Bodnár András",
         "vendeg": "Belicza Fanni Mirella",
         "eredmeny": "2:0",
-        "h_atlag": 60.4,
-        "v_atlag": 55.7,
-        "h_max_kiszallo": 70,
+        "h_atlag": 63.4,
+        "v_atlag": 74.8,
+        "h_max_kiszallo": 117,
         "v_max_kiszallo": 0
       },
       {
@@ -462,9 +462,9 @@
         "hazai": "Fekete Barbara",
         "vendeg": "Deák Csongor",
         "eredmeny": "2:0",
-        "h_atlag": 60.5,
-        "v_atlag": 73,
-        "h_max_kiszallo": 68,
+        "h_atlag": 71.1,
+        "v_atlag": 63.5,
+        "h_max_kiszallo": 98,
         "v_max_kiszallo": 0
       },
       {
@@ -472,11 +472,11 @@
         "blokk": 1,
         "hazai": "Fülöp Ádám",
         "vendeg": "Horváth Zoltán",
-        "eredmeny": "0:2",
-        "h_atlag": 54.1,
-        "v_atlag": 69.8,
+        "eredmeny": "1:2",
+        "h_atlag": 54.8,
+        "v_atlag": 61.1,
         "h_max_kiszallo": 0,
-        "v_max_kiszallo": 112
+        "v_max_kiszallo": 46
       },
       {
         "reszmeccs_sorszam": 4,
@@ -484,54 +484,54 @@
         "hazai": "Bodnár András & Fekete Barbara",
         "vendeg": "Belicza Fanni Mirella & Deák Csongor",
         "eredmeny": "0:2",
-        "h_atlag": 55.8,
-        "v_atlag": 61.1,
+        "h_atlag": 63.7,
+        "v_atlag": 61,
         "h_max_kiszallo": 0,
-        "v_max_kiszallo": 70
+        "v_max_kiszallo": 85
       },
       {
         "reszmeccs_sorszam": 5,
         "blokk": 2,
         "hazai": "Fekete Barbara",
         "vendeg": "Horváth Zoltán",
-        "eredmeny": "0:2",
-        "h_atlag": 60.8,
-        "v_atlag": 66.7,
-        "h_max_kiszallo": 50,
-        "v_max_kiszallo": 40
+        "eredmeny": "1:2",
+        "h_atlag": 56.9,
+        "v_atlag": 76,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 65
       },
       {
         "reszmeccs_sorszam": 6,
         "blokk": 2,
         "hazai": "Fülöp Ádám",
         "vendeg": "Deák Csongor",
-        "eredmeny": "1:2",
-        "h_atlag": 71.6,
-        "v_atlag": 68.7,
-        "h_max_kiszallo": 0,
-        "v_max_kiszallo": 115
+        "eredmeny": "2:1",
+        "h_atlag": 63.6,
+        "v_atlag": 56.1,
+        "h_max_kiszallo": 41,
+        "v_max_kiszallo": 0
       },
       {
         "reszmeccs_sorszam": 7,
         "blokk": 2,
         "hazai": "Bodnár András",
         "vendeg": "Belicza Fanni Mirella",
-        "eredmeny": "1:2",
-        "h_atlag": 61.8,
-        "v_atlag": 66.9,
-        "h_max_kiszallo": 76,
-        "v_max_kiszallo": 83
+        "eredmeny": "2:0",
+        "h_atlag": 68.8,
+        "v_atlag": 71.9,
+        "h_max_kiszallo": 60,
+        "v_max_kiszallo": 0
       },
       {
         "reszmeccs_sorszam": 8,
         "blokk": 2,
         "hazai": "Fekete Barbara & Fülöp Ádám",
         "vendeg": "Deák Csongor & Horváth Zoltán",
-        "eredmeny": "0:2",
-        "h_atlag": 58.5,
-        "v_atlag": 60.4,
-        "h_max_kiszallo": 0,
-        "v_max_kiszallo": 105
+        "eredmeny": "1:2",
+        "h_atlag": 67.1,
+        "v_atlag": 55.7,
+        "h_max_kiszallo": 70,
+        "v_max_kiszallo": 45
       },
       {
         "reszmeccs_sorszam": 9,
@@ -539,32 +539,32 @@
         "hazai": "Bodnár András",
         "vendeg": "Horváth Zoltán",
         "eredmeny": "0:2",
-        "h_atlag": 74.7,
-        "v_atlag": 60.2,
-        "h_max_kiszallo": 32,
-        "v_max_kiszallo": 104
+        "h_atlag": 63.7,
+        "v_atlag": 75.9,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 106
       },
       {
         "reszmeccs_sorszam": 10,
         "blokk": 3,
         "hazai": "Fülöp Ádám",
         "vendeg": "Belicza Fanni Mirella",
-        "eredmeny": "1:2",
-        "h_atlag": 65.7,
-        "v_atlag": 54.5,
+        "eredmeny": "0:2",
+        "h_atlag": 62.4,
+        "v_atlag": 62.5,
         "h_max_kiszallo": 0,
-        "v_max_kiszallo": 111
+        "v_max_kiszallo": 73
       },
       {
         "reszmeccs_sorszam": 11,
         "blokk": 3,
         "hazai": "Fekete Barbara",
         "vendeg": "Deák Csongor",
-        "eredmeny": "1:2",
-        "h_atlag": 63,
-        "v_atlag": 64.5,
-        "h_max_kiszallo": 0,
-        "v_max_kiszallo": 57
+        "eredmeny": "2:1",
+        "h_atlag": 70.6,
+        "v_atlag": 57.9,
+        "h_max_kiszallo": 54,
+        "v_max_kiszallo": 0
       },
       {
         "reszmeccs_sorszam": 12,
@@ -572,10 +572,10 @@
         "hazai": "Bodnár András & Fülöp Ádám",
         "vendeg": "Belicza Fanni Mirella & Horváth Zoltán",
         "eredmeny": "0:2",
-        "h_atlag": 63.3,
-        "v_atlag": 55.9,
+        "h_atlag": 73.7,
+        "v_atlag": 67.8,
         "h_max_kiszallo": 0,
-        "v_max_kiszallo": 106
+        "v_max_kiszallo": 47
       }
     ],
     "statisztikak": [
@@ -583,19 +583,19 @@
         "nev": "Bodnár András",
         "csapat": "K&H",
         "d_170": 0,
-        "d_140": 0,
-        "do_100": 0,
-        "co_70": 1,
-        "extra_pont": 1
+        "d_140": 1,
+        "do_100": 1,
+        "co_70": 0,
+        "extra_pont": 3
       },
       {
         "nev": "Belicza Fanni Mirella",
         "csapat": "UNICREDIT",
         "d_170": 0,
         "d_140": 1,
-        "do_100": 2,
+        "do_100": 0,
         "co_70": 2,
-        "extra_pont": 7
+        "extra_pont": 3
       },
       {
         "nev": "Fekete Barbara",
@@ -603,39 +603,39 @@
         "d_170": 0,
         "d_140": 1,
         "do_100": 0,
-        "co_70": 0,
-        "extra_pont": 1
+        "co_70": 1,
+        "extra_pont": 2
       },
       {
         "nev": "Deák Csongor",
         "csapat": "UNICREDIT",
         "d_170": 0,
         "d_140": 2,
-        "do_100": 2,
+        "do_100": 0,
         "co_70": 1,
-        "extra_pont": 7
+        "extra_pont": 3
       },
       {
         "nev": "Fülöp Ádám",
         "csapat": "K&H",
         "d_170": 0,
-        "d_140": 1,
+        "d_140": 0,
         "do_100": 0,
         "co_70": 0,
-        "extra_pont": 1
+        "extra_pont": 0
       },
       {
         "nev": "Horváth Zoltán",
         "csapat": "UNICREDIT",
         "d_170": 0,
-        "d_140": 2,
-        "do_100": 4,
+        "d_140": 1,
+        "do_100": 1,
         "co_70": 0,
-        "extra_pont": 10
+        "extra_pont": 3
       }
     ],
-    "papir_vegeredmeny": "2:10",
-    "osszes_leg": "8:20",
+    "papir_vegeredmeny": "5:7",
+    "osszes_leg": "13:16",
     "reszmeccsek_szama": 12
   },
   {
