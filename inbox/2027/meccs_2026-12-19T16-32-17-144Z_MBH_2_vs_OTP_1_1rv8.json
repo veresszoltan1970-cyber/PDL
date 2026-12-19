@@ -1,0 +1,206 @@
+{
+  "forras": "web_scorer_501_merged_12",
+  "datum": "2027-01-15",
+  "szakasz": "alapszakasz",
+  "ag": null,
+  "fordulo": "2. Forduló",
+  "forduloNev": "2. Forduló",
+  "tipus": "alapszakasz",
+  "hazai_csapat": "MBH 2",
+  "vendeg_csapat": "OTP 1",
+  "papir_vegeredmeny": "6:6",
+  "osszes_leg": "15:12",
+  "reszmeccsek_szama": 12,
+  "meccsek": [
+    {
+      "reszmeccs_sorszam": 1,
+      "blokk": 1,
+      "hazai": "Khotricza Tamás",
+      "vendeg": "Asztalán Teréz",
+      "eredmeny": "1:2",
+      "h_atlag": 64.6,
+      "v_atlag": 73.6,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 41
+    },
+    {
+      "reszmeccs_sorszam": 2,
+      "blokk": 1,
+      "hazai": "Kissné Kovács Ildikó",
+      "vendeg": "Bakondi Milán",
+      "eredmeny": "2:0",
+      "h_atlag": 64.3,
+      "v_atlag": 55.4,
+      "h_max_kiszallo": 60,
+      "v_max_kiszallo": 69
+    },
+    {
+      "reszmeccs_sorszam": 3,
+      "blokk": 1,
+      "hazai": "Szász Tamás",
+      "vendeg": "Kovács Erzsébet",
+      "eredmeny": "1:2",
+      "h_atlag": 69.9,
+      "v_atlag": 57.7,
+      "h_max_kiszallo": 37,
+      "v_max_kiszallo": 111
+    },
+    {
+      "reszmeccs_sorszam": 4,
+      "blokk": 1,
+      "hazai": "Khotricza Tamás & Kissné Kovács Ildikó",
+      "vendeg": "Asztalán Teréz & Bakondi Milán",
+      "eredmeny": "0:2",
+      "h_atlag": 70.1,
+      "v_atlag": 73.2,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 110
+    },
+    {
+      "reszmeccs_sorszam": 5,
+      "blokk": 2,
+      "hazai": "Kissné Kovács Ildikó",
+      "vendeg": "Kovács Erzsébet",
+      "eredmeny": "2:0",
+      "h_atlag": 70.5,
+      "v_atlag": 73.6,
+      "h_max_kiszallo": 67,
+      "v_max_kiszallo": 51
+    },
+    {
+      "reszmeccs_sorszam": 6,
+      "blokk": 2,
+      "hazai": "Szász Tamás",
+      "vendeg": "Bakondi Milán",
+      "eredmeny": "2:0",
+      "h_atlag": 54.1,
+      "v_atlag": 71.7,
+      "h_max_kiszallo": 47,
+      "v_max_kiszallo": 44
+    },
+    {
+      "reszmeccs_sorszam": 7,
+      "blokk": 2,
+      "hazai": "Khotricza Tamás",
+      "vendeg": "Asztalán Teréz",
+      "eredmeny": "2:0",
+      "h_atlag": 64.8,
+      "v_atlag": 64.5,
+      "h_max_kiszallo": 59,
+      "v_max_kiszallo": 52
+    },
+    {
+      "reszmeccs_sorszam": 8,
+      "blokk": 2,
+      "hazai": "Kissné Kovács Ildikó & Szász Tamás",
+      "vendeg": "Bakondi Milán & Kovács Erzsébet",
+      "eredmeny": "0:2",
+      "h_atlag": 67.1,
+      "v_atlag": 66.7,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 104
+    },
+    {
+      "reszmeccs_sorszam": 9,
+      "blokk": 3,
+      "hazai": "Khotricza Tamás",
+      "vendeg": "Kovács Erzsébet",
+      "eredmeny": "1:2",
+      "h_atlag": 59.3,
+      "v_atlag": 66.6,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 76
+    },
+    {
+      "reszmeccs_sorszam": 10,
+      "blokk": 3,
+      "hazai": "Szász Tamás",
+      "vendeg": "Asztalán Teréz",
+      "eredmeny": "0:2",
+      "h_atlag": 64.8,
+      "v_atlag": 67.2,
+      "h_max_kiszallo": 62,
+      "v_max_kiszallo": 66
+    },
+    {
+      "reszmeccs_sorszam": 11,
+      "blokk": 3,
+      "hazai": "Kissné Kovács Ildikó",
+      "vendeg": "Bakondi Milán",
+      "eredmeny": "2:0",
+      "h_atlag": 54.8,
+      "v_atlag": 71.5,
+      "h_max_kiszallo": 92,
+      "v_max_kiszallo": 62
+    },
+    {
+      "reszmeccs_sorszam": 12,
+      "blokk": 3,
+      "hazai": "Khotricza Tamás & Szász Tamás",
+      "vendeg": "Asztalán Teréz & Kovács Erzsébet",
+      "eredmeny": "2:0",
+      "h_atlag": 60.8,
+      "v_atlag": 57.2,
+      "h_max_kiszallo": 109,
+      "v_max_kiszallo": 0
+    }
+  ],
+  "statisztikak": [
+    {
+      "nev": "Khotricza Tamás",
+      "csapat": "MBH 2",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 1,
+      "co_70": 0,
+      "extra_pont": 2
+    },
+    {
+      "nev": "Asztalán Teréz",
+      "csapat": "OTP 1",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 1,
+      "co_70": 0,
+      "extra_pont": 3
+    },
+    {
+      "nev": "Kissné Kovács Ildikó",
+      "csapat": "MBH 2",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 0,
+      "co_70": 1,
+      "extra_pont": 1
+    },
+    {
+      "nev": "Bakondi Milán",
+      "csapat": "OTP 1",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 2,
+      "co_70": 0,
+      "extra_pont": 5
+    },
+    {
+      "nev": "Szász Tamás",
+      "csapat": "MBH 2",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 1,
+      "co_70": 0,
+      "extra_pont": 3
+    },
+    {
+      "nev": "Kovács Erzsébet",
+      "csapat": "OTP 1",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 2,
+      "co_70": 1,
+      "extra_pont": 5
+    }
+  ],
+  "nem_nevezett_jatekosok": [],
+  "figyelmeztetesek": []
+}
