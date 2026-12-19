@@ -1,0 +1,206 @@
+{
+  "forras": "web_scorer_501_merged_12",
+  "datum": "2027-01-15",
+  "szakasz": "alapszakasz",
+  "ag": null,
+  "fordulo": "2. Forduló",
+  "forduloNev": "2. Forduló",
+  "tipus": "alapszakasz",
+  "hazai_csapat": "RAIFFEISEN",
+  "vendeg_csapat": "UNICREDIT",
+  "papir_vegeredmeny": "6:6",
+  "osszes_leg": "14:15",
+  "reszmeccsek_szama": 12,
+  "meccsek": [
+    {
+      "reszmeccs_sorszam": 1,
+      "blokk": 1,
+      "hazai": "Balázs Tünde",
+      "vendeg": "Belicza Fanni Mirella",
+      "eredmeny": "2:0",
+      "h_atlag": 60.1,
+      "v_atlag": 54,
+      "h_max_kiszallo": 114,
+      "v_max_kiszallo": 59
+    },
+    {
+      "reszmeccs_sorszam": 2,
+      "blokk": 1,
+      "hazai": "Kelemen Tamás",
+      "vendeg": "Deák Csongor",
+      "eredmeny": "0:2",
+      "h_atlag": 66,
+      "v_atlag": 54.3,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 86
+    },
+    {
+      "reszmeccs_sorszam": 3,
+      "blokk": 1,
+      "hazai": "Kertész Krisztina",
+      "vendeg": "Horváth Zoltán",
+      "eredmeny": "0:2",
+      "h_atlag": 63.9,
+      "v_atlag": 66.9,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 111
+    },
+    {
+      "reszmeccs_sorszam": 4,
+      "blokk": 1,
+      "hazai": "Balázs Tünde & Kelemen Tamás",
+      "vendeg": "Belicza Fanni Mirella & Deák Csongor",
+      "eredmeny": "2:0",
+      "h_atlag": 71.9,
+      "v_atlag": 70.1,
+      "h_max_kiszallo": 117,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 5,
+      "blokk": 2,
+      "hazai": "Kelemen Tamás",
+      "vendeg": "Horváth Zoltán",
+      "eredmeny": "0:2",
+      "h_atlag": 62,
+      "v_atlag": 72.7,
+      "h_max_kiszallo": 76,
+      "v_max_kiszallo": 91
+    },
+    {
+      "reszmeccs_sorszam": 6,
+      "blokk": 2,
+      "hazai": "Kertész Krisztina",
+      "vendeg": "Deák Csongor",
+      "eredmeny": "2:0",
+      "h_atlag": 75.1,
+      "v_atlag": 56.7,
+      "h_max_kiszallo": 82,
+      "v_max_kiszallo": 53
+    },
+    {
+      "reszmeccs_sorszam": 7,
+      "blokk": 2,
+      "hazai": "Balázs Tünde",
+      "vendeg": "Belicza Fanni Mirella",
+      "eredmeny": "2:1",
+      "h_atlag": 60.3,
+      "v_atlag": 61.1,
+      "h_max_kiszallo": 88,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 8,
+      "blokk": 2,
+      "hazai": "Kelemen Tamás & Kertész Krisztina",
+      "vendeg": "Deák Csongor & Horváth Zoltán",
+      "eredmeny": "0:2",
+      "h_atlag": 63.7,
+      "v_atlag": 60.7,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 49
+    },
+    {
+      "reszmeccs_sorszam": 9,
+      "blokk": 3,
+      "hazai": "Balázs Tünde",
+      "vendeg": "Horváth Zoltán",
+      "eredmeny": "1:2",
+      "h_atlag": 73.9,
+      "v_atlag": 58.7,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 60
+    },
+    {
+      "reszmeccs_sorszam": 10,
+      "blokk": 3,
+      "hazai": "Kertész Krisztina",
+      "vendeg": "Belicza Fanni Mirella",
+      "eredmeny": "1:2",
+      "h_atlag": 75.2,
+      "v_atlag": 75.7,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 116
+    },
+    {
+      "reszmeccs_sorszam": 11,
+      "blokk": 3,
+      "hazai": "Kelemen Tamás",
+      "vendeg": "Deák Csongor",
+      "eredmeny": "2:1",
+      "h_atlag": 60.2,
+      "v_atlag": 62.3,
+      "h_max_kiszallo": 85,
+      "v_max_kiszallo": 71
+    },
+    {
+      "reszmeccs_sorszam": 12,
+      "blokk": 3,
+      "hazai": "Balázs Tünde & Kertész Krisztina",
+      "vendeg": "Belicza Fanni Mirella & Horváth Zoltán",
+      "eredmeny": "2:1",
+      "h_atlag": 54.2,
+      "v_atlag": 65.1,
+      "h_max_kiszallo": 40,
+      "v_max_kiszallo": 0
+    }
+  ],
+  "statisztikak": [
+    {
+      "nev": "Balázs Tünde",
+      "csapat": "RAIFFEISEN",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 2,
+      "co_70": 1,
+      "extra_pont": 6
+    },
+    {
+      "nev": "Belicza Fanni Mirella",
+      "csapat": "UNICREDIT",
+      "d_170": 1,
+      "d_140": 2,
+      "do_100": 1,
+      "co_70": 0,
+      "extra_pont": 6
+    },
+    {
+      "nev": "Kelemen Tamás",
+      "csapat": "RAIFFEISEN",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 1,
+      "co_70": 1,
+      "extra_pont": 3
+    },
+    {
+      "nev": "Deák Csongor",
+      "csapat": "UNICREDIT",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 0,
+      "co_70": 1,
+      "extra_pont": 2
+    },
+    {
+      "nev": "Kertész Krisztina",
+      "csapat": "RAIFFEISEN",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 0,
+      "co_70": 1,
+      "extra_pont": 1
+    },
+    {
+      "nev": "Horváth Zoltán",
+      "csapat": "UNICREDIT",
+      "d_170": 1,
+      "d_140": 1,
+      "do_100": 1,
+      "co_70": 1,
+      "extra_pont": 6
+    }
+  ],
+  "nem_nevezett_jatekosok": [],
+  "figyelmeztetesek": []
+}
