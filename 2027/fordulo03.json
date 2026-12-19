@@ -1018,5 +1018,209 @@
     "papir_vegeredmeny": "11:1",
     "osszes_leg": "22:4",
     "reszmeccsek_szama": 12
+  },
+  {
+    "forras": "github_inbox_merged",
+    "datum": "2027-01-15",
+    "szakasz": "alapszakasz",
+    "ag": null,
+    "fordulo": 3,
+    "forduloNev": "3. Forduló",
+    "tipus": "alapszakasz",
+    "hazai_csapat": "OTP 2",
+    "vendeg_csapat": "MFB",
+    "meccsek": [
+      {
+        "reszmeccs_sorszam": 1,
+        "blokk": 1,
+        "hazai": "Bárdos Boglárka",
+        "vendeg": "Albrecht Balázs",
+        "eredmeny": "2:0",
+        "h_atlag": 68.8,
+        "v_atlag": 61.7,
+        "h_max_kiszallo": 114,
+        "v_max_kiszallo": 72
+      },
+      {
+        "reszmeccs_sorszam": 2,
+        "blokk": 1,
+        "hazai": "Benkő Lajos",
+        "vendeg": "Csala Nagy Ildikó",
+        "eredmeny": "2:1",
+        "h_atlag": 60.9,
+        "v_atlag": 54.3,
+        "h_max_kiszallo": 84,
+        "v_max_kiszallo": 60
+      },
+      {
+        "reszmeccs_sorszam": 3,
+        "blokk": 1,
+        "hazai": "Csák Márton",
+        "vendeg": "Dolhai Zsolt",
+        "eredmeny": "2:0",
+        "h_atlag": 54.7,
+        "v_atlag": 55.3,
+        "h_max_kiszallo": 89,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 4,
+        "blokk": 1,
+        "hazai": "Bárdos Boglárka & Benkő Lajos",
+        "vendeg": "Albrecht Balázs & Csala Nagy Ildikó",
+        "eredmeny": "2:0",
+        "h_atlag": 69.9,
+        "v_atlag": 72.8,
+        "h_max_kiszallo": 81,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 5,
+        "blokk": 2,
+        "hazai": "Benkő Lajos",
+        "vendeg": "Dolhai Zsolt",
+        "eredmeny": "2:0",
+        "h_atlag": 71.2,
+        "v_atlag": 67.7,
+        "h_max_kiszallo": 49,
+        "v_max_kiszallo": 58
+      },
+      {
+        "reszmeccs_sorszam": 6,
+        "blokk": 2,
+        "hazai": "Csák Márton",
+        "vendeg": "Csala Nagy Ildikó",
+        "eredmeny": "2:0",
+        "h_atlag": 70.5,
+        "v_atlag": 60.6,
+        "h_max_kiszallo": 84,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 7,
+        "blokk": 2,
+        "hazai": "Bárdos Boglárka",
+        "vendeg": "Albrecht Balázs",
+        "eredmeny": "0:2",
+        "h_atlag": 59.6,
+        "v_atlag": 62.7,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 111
+      },
+      {
+        "reszmeccs_sorszam": 8,
+        "blokk": 2,
+        "hazai": "Benkő Lajos & Csák Márton",
+        "vendeg": "Csala Nagy Ildikó & Dolhai Zsolt",
+        "eredmeny": "2:0",
+        "h_atlag": 55.3,
+        "v_atlag": 58.9,
+        "h_max_kiszallo": 89,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 9,
+        "blokk": 3,
+        "hazai": "Bárdos Boglárka",
+        "vendeg": "Dolhai Zsolt",
+        "eredmeny": "2:0",
+        "h_atlag": 66.3,
+        "v_atlag": 54.4,
+        "h_max_kiszallo": 73,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 10,
+        "blokk": 3,
+        "hazai": "Csák Márton",
+        "vendeg": "Albrecht Balázs",
+        "eredmeny": "2:0",
+        "h_atlag": 72.8,
+        "v_atlag": 63.5,
+        "h_max_kiszallo": 48,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 11,
+        "blokk": 3,
+        "hazai": "Benkő Lajos",
+        "vendeg": "Csala Nagy Ildikó",
+        "eredmeny": "2:1",
+        "h_atlag": 68.8,
+        "v_atlag": 65.6,
+        "h_max_kiszallo": 52,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 12,
+        "blokk": 3,
+        "hazai": "Bárdos Boglárka & Csák Márton",
+        "vendeg": "Albrecht Balázs & Dolhai Zsolt",
+        "eredmeny": "2:0",
+        "h_atlag": 71.7,
+        "v_atlag": 72.7,
+        "h_max_kiszallo": 65,
+        "v_max_kiszallo": 59
+      }
+    ],
+    "statisztikak": [
+      {
+        "nev": "Bárdos Boglárka",
+        "csapat": "OTP 2",
+        "d_170": 0,
+        "d_140": 0,
+        "do_100": 1,
+        "co_70": 2,
+        "extra_pont": 4
+      },
+      {
+        "nev": "Albrecht Balázs",
+        "csapat": "MFB",
+        "d_170": 0,
+        "d_140": 1,
+        "do_100": 1,
+        "co_70": 0,
+        "extra_pont": 3
+      },
+      {
+        "nev": "Benkő Lajos",
+        "csapat": "OTP 2",
+        "d_170": 0,
+        "d_140": 0,
+        "do_100": 0,
+        "co_70": 3,
+        "extra_pont": 3
+      },
+      {
+        "nev": "Csala Nagy Ildikó",
+        "csapat": "MFB",
+        "d_170": 0,
+        "d_140": 2,
+        "do_100": 0,
+        "co_70": 0,
+        "extra_pont": 2
+      },
+      {
+        "nev": "Csák Márton",
+        "csapat": "OTP 2",
+        "d_170": 1,
+        "d_140": 0,
+        "do_100": 0,
+        "co_70": 3,
+        "extra_pont": 5
+      },
+      {
+        "nev": "Dolhai Zsolt",
+        "csapat": "MFB",
+        "d_170": 0,
+        "d_140": 2,
+        "do_100": 0,
+        "co_70": 0,
+        "extra_pont": 2
+      }
+    ],
+    "papir_vegeredmeny": "11:1",
+    "osszes_leg": "22:4",
+    "reszmeccsek_szama": 12
   }
 ]
