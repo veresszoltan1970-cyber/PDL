@@ -1,0 +1,49 @@
+[
+  {
+    "forras": "github_inbox_merged",
+    "datum": "2027-01-15",
+    "szakasz": "alapszakasz",
+    "ag": null,
+    "fordulo": 5,
+    "forduloNev": "5. Forduló",
+    "tipus": "alapszakasz",
+    "hazai_csapat": "OTP 1",
+    "vendeg_csapat": "MNB SK 2",
+    "meccsek": [
+      {
+        "reszmeccs_sorszam": 1,
+        "blokk": 1,
+        "hazai": "Veress Zoltán",
+        "vendeg": "Nagy Csaba",
+        "eredmeny": "2:0",
+        "h_atlag": 130.7,
+        "v_atlag": 85.86,
+        "h_max_kiszallo": 127,
+        "v_max_kiszallo": 0
+      }
+    ],
+    "statisztikak": [
+      {
+        "nev": "Veress Zoltán",
+        "csapat": "OTP 1",
+        "d_170": 2,
+        "d_140": 1,
+        "do_100": 2,
+        "co_70": 0,
+        "extra_pont": 9
+      },
+      {
+        "nev": "Nagy Csaba",
+        "csapat": "MNB SK 2",
+        "d_170": 0,
+        "d_140": 2,
+        "do_100": 0,
+        "co_70": 0,
+        "extra_pont": 2
+      }
+    ],
+    "papir_vegeredmeny": "1:0",
+    "osszes_leg": "2:0",
+    "reszmeccsek_szama": 1
+  }
+]
