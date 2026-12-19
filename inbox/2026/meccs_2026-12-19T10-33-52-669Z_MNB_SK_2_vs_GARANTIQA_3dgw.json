@@ -1,0 +1,49 @@
+{
+  "forras": "web_scorer_501_merged_12",
+  "datum": "2026-12-19",
+  "szakasz": "alapszakasz",
+  "ag": null,
+  "fordulo": "4. Forduló",
+  "forduloNev": "4. Forduló",
+  "tipus": "alapszakasz",
+  "hazai_csapat": "MNB SK 2",
+  "vendeg_csapat": "GARANTIQA",
+  "papir_vegeredmeny": "0:1",
+  "osszes_leg": "0:2",
+  "reszmeccsek_szama": 1,
+  "meccsek": [
+    {
+      "reszmeccs_sorszam": 1,
+      "blokk": 1,
+      "hazai": "Gyarmati Adrienne",
+      "vendeg": "Kummer Ildikó",
+      "eredmeny": "0:2",
+      "h_atlag": 5,
+      "v_atlag": 5,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 0
+    }
+  ],
+  "statisztikak": [
+    {
+      "nev": "Gyarmati Adrienne",
+      "csapat": "MNB SK 2",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 0
+    },
+    {
+      "nev": "Kummer Ildikó",
+      "csapat": "GARANTIQA",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 0
+    }
+  ],
+  "nem_nevezett_jatekosok": [],
+  "figyelmeztetesek": []
+}
