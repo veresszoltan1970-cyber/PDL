@@ -1,0 +1,204 @@
+{
+  "forras": "web_scorer_501_merged_12",
+  "datum": "2027-01-15",
+  "szakasz": "alapszakasz",
+  "ag": null,
+  "fordulo": "6. Forduló",
+  "forduloNev": "6. Forduló",
+  "tipus": "alapszakasz",
+  "hazai_csapat": "ERSTE",
+  "vendeg_csapat": "OTP 2",
+  "papir_vegeredmeny": "11:1",
+  "osszes_leg": "22:5",
+  "reszmeccsek_szama": 12,
+  "meccsek": [
+    {
+      "reszmeccs_sorszam": 1,
+      "blokk": 1,
+      "hazai": "Beregszászi Brigitta",
+      "vendeg": "Bárdos Boglárka",
+      "eredmeny": "2:0",
+      "h_atlag": 72,
+      "v_atlag": 63.3,
+      "h_max_kiszallo": 44,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 2,
+      "blokk": 1,
+      "hazai": "Bruzsik Nikolett Triniti",
+      "vendeg": "Benkő Lajos",
+      "eredmeny": "0:2",
+      "h_atlag": 68.1,
+      "v_atlag": 61.4,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 120
+    },
+    {
+      "reszmeccs_sorszam": 3,
+      "blokk": 1,
+      "hazai": "Csík Balázs",
+      "vendeg": "Csák Márton",
+      "eredmeny": "2:0",
+      "h_atlag": 54.2,
+      "v_atlag": 68,
+      "h_max_kiszallo": 88,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 4,
+      "blokk": 1,
+      "hazai": "Beregszászi Brigitta & Bruzsik Nikolett Triniti",
+      "vendeg": "Bárdos Boglárka & Benkő Lajos",
+      "eredmeny": "2:1",
+      "h_atlag": 65.6,
+      "v_atlag": 68.3,
+      "h_max_kiszallo": 94,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 5,
+      "blokk": 2,
+      "hazai": "Bruzsik Nikolett Triniti",
+      "vendeg": "Csák Márton",
+      "eredmeny": "2:0",
+      "h_atlag": 56.6,
+      "v_atlag": 71,
+      "h_max_kiszallo": 84,
+      "v_max_kiszallo": 34
+    },
+    {
+      "reszmeccs_sorszam": 6,
+      "blokk": 2,
+      "hazai": "Csík Balázs",
+      "vendeg": "Benkő Lajos",
+      "eredmeny": "2:1",
+      "h_atlag": 60.5,
+      "v_atlag": 73.8,
+      "h_max_kiszallo": 67,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 7,
+      "blokk": 2,
+      "hazai": "Beregszászi Brigitta",
+      "vendeg": "Bárdos Boglárka",
+      "eredmeny": "2:0",
+      "h_atlag": 58.9,
+      "v_atlag": 73.4,
+      "h_max_kiszallo": 89,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 8,
+      "blokk": 2,
+      "hazai": "Bruzsik Nikolett Triniti & Csík Balázs",
+      "vendeg": "Benkő Lajos & Csák Márton",
+      "eredmeny": "2:0",
+      "h_atlag": 67.6,
+      "v_atlag": 69.2,
+      "h_max_kiszallo": 115,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 9,
+      "blokk": 3,
+      "hazai": "Beregszászi Brigitta",
+      "vendeg": "Csák Márton",
+      "eredmeny": "2:0",
+      "h_atlag": 60.5,
+      "v_atlag": 66.4,
+      "h_max_kiszallo": 83,
+      "v_max_kiszallo": 36
+    },
+    {
+      "reszmeccs_sorszam": 10,
+      "blokk": 3,
+      "hazai": "Csík Balázs",
+      "vendeg": "Bárdos Boglárka",
+      "eredmeny": "2:0",
+      "h_atlag": 68.2,
+      "v_atlag": 65.9,
+      "h_max_kiszallo": 97,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 11,
+      "blokk": 3,
+      "hazai": "Bruzsik Nikolett Triniti",
+      "vendeg": "Benkő Lajos",
+      "eredmeny": "2:0",
+      "h_atlag": 57.8,
+      "v_atlag": 75.6,
+      "h_max_kiszallo": 55,
+      "v_max_kiszallo": 51
+    },
+    {
+      "reszmeccs_sorszam": 12,
+      "blokk": 3,
+      "hazai": "Beregszászi Brigitta & Csík Balázs",
+      "vendeg": "Bárdos Boglárka & Csák Márton",
+      "eredmeny": "2:1",
+      "h_atlag": 74.1,
+      "v_atlag": 69.5,
+      "h_max_kiszallo": 87,
+      "v_max_kiszallo": 65
+    }
+  ],
+  "statisztikak": [
+    {
+      "nev": "Beregszászi Brigitta",
+      "csapat": "ERSTE",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 0,
+      "co_70": 4,
+      "extra_pont": 4
+    },
+    {
+      "nev": "Bárdos Boglárka",
+      "csapat": "OTP 2",
+      "d_170": 0,
+      "d_140": 3,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 3
+    },
+    {
+      "nev": "Bruzsik Nikolett Triniti",
+      "csapat": "ERSTE",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 1,
+      "co_70": 2,
+      "extra_pont": 5
+    },
+    {
+      "nev": "Benkő Lajos",
+      "csapat": "OTP 2",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 1,
+      "co_70": 0,
+      "extra_pont": 3
+    },
+    {
+      "nev": "Csík Balázs",
+      "csapat": "ERSTE",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 1,
+      "co_70": 3,
+      "extra_pont": 7
+    },
+    {
+      "nev": "Csák Márton",
+      "csapat": "OTP 2",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 0
+    }
+  ]
+}
