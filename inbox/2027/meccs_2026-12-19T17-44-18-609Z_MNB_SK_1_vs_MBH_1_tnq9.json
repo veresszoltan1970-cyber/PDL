@@ -1,0 +1,206 @@
+{
+  "forras": "web_scorer_501_merged_12",
+  "datum": "2027-01-15",
+  "szakasz": "alapszakasz",
+  "ag": null,
+  "fordulo": "6. Forduló",
+  "forduloNev": "6. Forduló",
+  "tipus": "alapszakasz",
+  "hazai_csapat": "MNB SK 1",
+  "vendeg_csapat": "MBH 1",
+  "papir_vegeredmeny": "9:3",
+  "osszes_leg": "20:14",
+  "reszmeccsek_szama": 12,
+  "meccsek": [
+    {
+      "reszmeccs_sorszam": 1,
+      "blokk": 1,
+      "hazai": "Csjernyik István",
+      "vendeg": "Csibor László",
+      "eredmeny": "2:1",
+      "h_atlag": 75.1,
+      "v_atlag": 65.8,
+      "h_max_kiszallo": 87,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 2,
+      "blokk": 1,
+      "hazai": "Katona József",
+      "vendeg": "Kamarás Róbert",
+      "eredmeny": "1:2",
+      "h_atlag": 70.7,
+      "v_atlag": 72,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 72
+    },
+    {
+      "reszmeccs_sorszam": 3,
+      "blokk": 1,
+      "hazai": "Nágel Balázs",
+      "vendeg": "Kovács Dániel",
+      "eredmeny": "2:1",
+      "h_atlag": 60.8,
+      "v_atlag": 72.5,
+      "h_max_kiszallo": 81,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 4,
+      "blokk": 1,
+      "hazai": "Csjernyik István & Katona József",
+      "vendeg": "Csibor László & Kamarás Róbert",
+      "eredmeny": "2:1",
+      "h_atlag": 54.3,
+      "v_atlag": 66,
+      "h_max_kiszallo": 102,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 5,
+      "blokk": 2,
+      "hazai": "Katona József",
+      "vendeg": "Kovács Dániel",
+      "eredmeny": "2:1",
+      "h_atlag": 60.8,
+      "v_atlag": 56.1,
+      "h_max_kiszallo": 50,
+      "v_max_kiszallo": 46
+    },
+    {
+      "reszmeccs_sorszam": 6,
+      "blokk": 2,
+      "hazai": "Nágel Balázs",
+      "vendeg": "Kamarás Róbert",
+      "eredmeny": "0:2",
+      "h_atlag": 54.7,
+      "v_atlag": 69.4,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 76
+    },
+    {
+      "reszmeccs_sorszam": 7,
+      "blokk": 2,
+      "hazai": "Csjernyik István",
+      "vendeg": "Csibor László",
+      "eredmeny": "1:2",
+      "h_atlag": 63.7,
+      "v_atlag": 66.4,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 110
+    },
+    {
+      "reszmeccs_sorszam": 8,
+      "blokk": 2,
+      "hazai": "Katona József & Nágel Balázs",
+      "vendeg": "Kamarás Róbert & Kovács Dániel",
+      "eredmeny": "2:1",
+      "h_atlag": 68.4,
+      "v_atlag": 72.7,
+      "h_max_kiszallo": 111,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 9,
+      "blokk": 3,
+      "hazai": "Csjernyik István",
+      "vendeg": "Kovács Dániel",
+      "eredmeny": "2:1",
+      "h_atlag": 57.2,
+      "v_atlag": 56.2,
+      "h_max_kiszallo": 54,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 10,
+      "blokk": 3,
+      "hazai": "Nágel Balázs",
+      "vendeg": "Csibor László",
+      "eredmeny": "2:1",
+      "h_atlag": 60.7,
+      "v_atlag": 59.2,
+      "h_max_kiszallo": 58,
+      "v_max_kiszallo": 32
+    },
+    {
+      "reszmeccs_sorszam": 11,
+      "blokk": 3,
+      "hazai": "Katona József",
+      "vendeg": "Kamarás Róbert",
+      "eredmeny": "2:1",
+      "h_atlag": 66.4,
+      "v_atlag": 69.5,
+      "h_max_kiszallo": 114,
+      "v_max_kiszallo": 33
+    },
+    {
+      "reszmeccs_sorszam": 12,
+      "blokk": 3,
+      "hazai": "Csjernyik István & Nágel Balázs",
+      "vendeg": "Csibor László & Kovács Dániel",
+      "eredmeny": "2:0",
+      "h_atlag": 68.4,
+      "v_atlag": 60.1,
+      "h_max_kiszallo": 50,
+      "v_max_kiszallo": 72
+    }
+  ],
+  "statisztikak": [
+    {
+      "nev": "Csjernyik István",
+      "csapat": "MNB SK 1",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 1,
+      "co_70": 1,
+      "extra_pont": 5
+    },
+    {
+      "nev": "Csibor László",
+      "csapat": "MBH 1",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 1,
+      "co_70": 0,
+      "extra_pont": 2
+    },
+    {
+      "nev": "Katona József",
+      "csapat": "MNB SK 1",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 3,
+      "co_70": 0,
+      "extra_pont": 6
+    },
+    {
+      "nev": "Kamarás Róbert",
+      "csapat": "MBH 1",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 0,
+      "co_70": 2,
+      "extra_pont": 4
+    },
+    {
+      "nev": "Nágel Balázs",
+      "csapat": "MNB SK 1",
+      "d_170": 0,
+      "d_140": 3,
+      "do_100": 1,
+      "co_70": 1,
+      "extra_pont": 6
+    },
+    {
+      "nev": "Kovács Dániel",
+      "csapat": "MBH 1",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 0
+    }
+  ],
+  "nem_nevezett_jatekosok": [],
+  "figyelmeztetesek": []
+}
