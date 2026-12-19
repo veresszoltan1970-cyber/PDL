@@ -814,5 +814,209 @@
     "papir_vegeredmeny": "2:10",
     "osszes_leg": "7:20",
     "reszmeccsek_szama": 12
+  },
+  {
+    "forras": "github_inbox_merged",
+    "datum": "2027-01-15",
+    "szakasz": "alapszakasz",
+    "ag": null,
+    "fordulo": 11,
+    "forduloNev": "11. Forduló",
+    "tipus": "alapszakasz",
+    "hazai_csapat": "MNB SK 1",
+    "vendeg_csapat": "MBH 2",
+    "meccsek": [
+      {
+        "reszmeccs_sorszam": 1,
+        "blokk": 1,
+        "hazai": "Csjernyik István",
+        "vendeg": "Khotricza Tamás",
+        "eredmeny": "2:0",
+        "h_atlag": 61.6,
+        "v_atlag": 68.9,
+        "h_max_kiszallo": 87,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 2,
+        "blokk": 1,
+        "hazai": "Katona József",
+        "vendeg": "Kissné Kovács Ildikó",
+        "eredmeny": "1:2",
+        "h_atlag": 69.9,
+        "v_atlag": 69,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 108
+      },
+      {
+        "reszmeccs_sorszam": 3,
+        "blokk": 1,
+        "hazai": "Nágel Balázs",
+        "vendeg": "Szász Tamás",
+        "eredmeny": "0:2",
+        "h_atlag": 59.1,
+        "v_atlag": 71.2,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 61
+      },
+      {
+        "reszmeccs_sorszam": 4,
+        "blokk": 1,
+        "hazai": "Csjernyik István & Katona József",
+        "vendeg": "Khotricza Tamás & Kissné Kovács Ildikó",
+        "eredmeny": "2:0",
+        "h_atlag": 65.6,
+        "v_atlag": 71.9,
+        "h_max_kiszallo": 95,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 5,
+        "blokk": 2,
+        "hazai": "Katona József",
+        "vendeg": "Szász Tamás",
+        "eredmeny": "2:0",
+        "h_atlag": 72.2,
+        "v_atlag": 68,
+        "h_max_kiszallo": 110,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 6,
+        "blokk": 2,
+        "hazai": "Nágel Balázs",
+        "vendeg": "Kissné Kovács Ildikó",
+        "eredmeny": "2:0",
+        "h_atlag": 68.7,
+        "v_atlag": 56.2,
+        "h_max_kiszallo": 92,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 7,
+        "blokk": 2,
+        "hazai": "Csjernyik István",
+        "vendeg": "Khotricza Tamás",
+        "eredmeny": "0:2",
+        "h_atlag": 73.6,
+        "v_atlag": 69.5,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 102
+      },
+      {
+        "reszmeccs_sorszam": 8,
+        "blokk": 2,
+        "hazai": "Katona József & Nágel Balázs",
+        "vendeg": "Kissné Kovács Ildikó & Szász Tamás",
+        "eredmeny": "0:2",
+        "h_atlag": 54.3,
+        "v_atlag": 54,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 82
+      },
+      {
+        "reszmeccs_sorszam": 9,
+        "blokk": 3,
+        "hazai": "Csjernyik István",
+        "vendeg": "Szász Tamás",
+        "eredmeny": "2:1",
+        "h_atlag": 74.3,
+        "v_atlag": 75.3,
+        "h_max_kiszallo": 54,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 10,
+        "blokk": 3,
+        "hazai": "Nágel Balázs",
+        "vendeg": "Khotricza Tamás",
+        "eredmeny": "2:1",
+        "h_atlag": 57.1,
+        "v_atlag": 73.2,
+        "h_max_kiszallo": 65,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 11,
+        "blokk": 3,
+        "hazai": "Katona József",
+        "vendeg": "Kissné Kovács Ildikó",
+        "eredmeny": "2:0",
+        "h_atlag": 61.6,
+        "v_atlag": 71.6,
+        "h_max_kiszallo": 101,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 12,
+        "blokk": 3,
+        "hazai": "Csjernyik István & Nágel Balázs",
+        "vendeg": "Khotricza Tamás & Szász Tamás",
+        "eredmeny": "2:1",
+        "h_atlag": 58.9,
+        "v_atlag": 64.3,
+        "h_max_kiszallo": 106,
+        "v_max_kiszallo": 0
+      }
+    ],
+    "statisztikak": [
+      {
+        "nev": "Csjernyik István",
+        "csapat": "MNB SK 1",
+        "d_170": 0,
+        "d_140": 0,
+        "do_100": 1,
+        "co_70": 2,
+        "extra_pont": 4
+      },
+      {
+        "nev": "Khotricza Tamás",
+        "csapat": "MBH 2",
+        "d_170": 0,
+        "d_140": 0,
+        "do_100": 1,
+        "co_70": 0,
+        "extra_pont": 2
+      },
+      {
+        "nev": "Katona József",
+        "csapat": "MNB SK 1",
+        "d_170": 0,
+        "d_140": 2,
+        "do_100": 2,
+        "co_70": 1,
+        "extra_pont": 7
+      },
+      {
+        "nev": "Kissné Kovács Ildikó",
+        "csapat": "MBH 2",
+        "d_170": 0,
+        "d_140": 2,
+        "do_100": 1,
+        "co_70": 1,
+        "extra_pont": 5
+      },
+      {
+        "nev": "Nágel Balázs",
+        "csapat": "MNB SK 1",
+        "d_170": 1,
+        "d_140": 1,
+        "do_100": 1,
+        "co_70": 1,
+        "extra_pont": 6
+      },
+      {
+        "nev": "Szász Tamás",
+        "csapat": "MBH 2",
+        "d_170": 0,
+        "d_140": 1,
+        "do_100": 0,
+        "co_70": 1,
+        "extra_pont": 2
+      }
+    ],
+    "papir_vegeredmeny": "8:4",
+    "osszes_leg": "17:11",
+    "reszmeccsek_szama": 12
   }
 ]
