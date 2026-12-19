@@ -1,0 +1,204 @@
+{
+  "forras": "web_scorer_501_merged_12",
+  "datum": "2027-01-15",
+  "szakasz": "alapszakasz",
+  "ag": null,
+  "fordulo": "9. Forduló",
+  "forduloNev": "9. Forduló",
+  "tipus": "alapszakasz",
+  "hazai_csapat": "OTP 2",
+  "vendeg_csapat": "K&H",
+  "papir_vegeredmeny": "0:12",
+  "osszes_leg": "3:24",
+  "reszmeccsek_szama": 12,
+  "meccsek": [
+    {
+      "reszmeccs_sorszam": 1,
+      "blokk": 1,
+      "hazai": "Bárdos Boglárka",
+      "vendeg": "Bodnár András",
+      "eredmeny": "1:2",
+      "h_atlag": 70.9,
+      "v_atlag": 71.9,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 44
+    },
+    {
+      "reszmeccs_sorszam": 2,
+      "blokk": 1,
+      "hazai": "Benkő Lajos",
+      "vendeg": "Fekete Barbara",
+      "eredmeny": "0:2",
+      "h_atlag": 69.9,
+      "v_atlag": 60.7,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 115
+    },
+    {
+      "reszmeccs_sorszam": 3,
+      "blokk": 1,
+      "hazai": "Csák Márton",
+      "vendeg": "Fülöp Ádám",
+      "eredmeny": "1:2",
+      "h_atlag": 67.7,
+      "v_atlag": 74.9,
+      "h_max_kiszallo": 49,
+      "v_max_kiszallo": 119
+    },
+    {
+      "reszmeccs_sorszam": 4,
+      "blokk": 1,
+      "hazai": "Bárdos Boglárka & Benkő Lajos",
+      "vendeg": "Bodnár András & Fekete Barbara",
+      "eredmeny": "0:2",
+      "h_atlag": 56.5,
+      "v_atlag": 62,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 114
+    },
+    {
+      "reszmeccs_sorszam": 5,
+      "blokk": 2,
+      "hazai": "Benkő Lajos",
+      "vendeg": "Fülöp Ádám",
+      "eredmeny": "0:2",
+      "h_atlag": 69,
+      "v_atlag": 65.2,
+      "h_max_kiszallo": 65,
+      "v_max_kiszallo": 64
+    },
+    {
+      "reszmeccs_sorszam": 6,
+      "blokk": 2,
+      "hazai": "Csák Márton",
+      "vendeg": "Fekete Barbara",
+      "eredmeny": "0:2",
+      "h_atlag": 59.5,
+      "v_atlag": 72.8,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 47
+    },
+    {
+      "reszmeccs_sorszam": 7,
+      "blokk": 2,
+      "hazai": "Bárdos Boglárka",
+      "vendeg": "Bodnár András",
+      "eredmeny": "0:2",
+      "h_atlag": 60.3,
+      "v_atlag": 65.8,
+      "h_max_kiszallo": 70,
+      "v_max_kiszallo": 106
+    },
+    {
+      "reszmeccs_sorszam": 8,
+      "blokk": 2,
+      "hazai": "Benkő Lajos & Csák Márton",
+      "vendeg": "Fekete Barbara & Fülöp Ádám",
+      "eredmeny": "1:2",
+      "h_atlag": 58.6,
+      "v_atlag": 59,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 98
+    },
+    {
+      "reszmeccs_sorszam": 9,
+      "blokk": 3,
+      "hazai": "Bárdos Boglárka",
+      "vendeg": "Fülöp Ádám",
+      "eredmeny": "0:2",
+      "h_atlag": 63.7,
+      "v_atlag": 64.5,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 77
+    },
+    {
+      "reszmeccs_sorszam": 10,
+      "blokk": 3,
+      "hazai": "Csák Márton",
+      "vendeg": "Bodnár András",
+      "eredmeny": "0:2",
+      "h_atlag": 63.2,
+      "v_atlag": 59.3,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 114
+    },
+    {
+      "reszmeccs_sorszam": 11,
+      "blokk": 3,
+      "hazai": "Benkő Lajos",
+      "vendeg": "Fekete Barbara",
+      "eredmeny": "0:2",
+      "h_atlag": 66.1,
+      "v_atlag": 61.6,
+      "h_max_kiszallo": 34,
+      "v_max_kiszallo": 108
+    },
+    {
+      "reszmeccs_sorszam": 12,
+      "blokk": 3,
+      "hazai": "Bárdos Boglárka & Csák Márton",
+      "vendeg": "Bodnár András & Fülöp Ádám",
+      "eredmeny": "0:2",
+      "h_atlag": 71.2,
+      "v_atlag": 73.8,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 110
+    }
+  ],
+  "statisztikak": [
+    {
+      "nev": "Bárdos Boglárka",
+      "csapat": "OTP 2",
+      "d_170": 0,
+      "d_140": 4,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 4
+    },
+    {
+      "nev": "Bodnár András",
+      "csapat": "K&H",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 4,
+      "co_70": 0,
+      "extra_pont": 9
+    },
+    {
+      "nev": "Benkő Lajos",
+      "csapat": "OTP 2",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 2
+    },
+    {
+      "nev": "Fekete Barbara",
+      "csapat": "K&H",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 3,
+      "co_70": 1,
+      "extra_pont": 9
+    },
+    {
+      "nev": "Csák Márton",
+      "csapat": "OTP 2",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 1
+    },
+    {
+      "nev": "Fülöp Ádám",
+      "csapat": "K&H",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 2,
+      "co_70": 2,
+      "extra_pont": 8
+    }
+  ]
+}
