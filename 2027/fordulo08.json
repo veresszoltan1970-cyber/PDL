@@ -623,6 +623,17 @@
     "vendeg_csapat": "OTP 2",
     "meccsek": [
       {
+        "reszmeccs_sorszam": 2,
+        "blokk": 1,
+        "hazai": "Szabó Gergely",
+        "vendeg": "Réthelyi Attila",
+        "eredmeny": "0:2",
+        "h_atlag": 105.38,
+        "v_atlag": 111.33,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 136
+      },
+      {
         "reszmeccs_sorszam": 4,
         "blokk": 1,
         "hazai": "Szajkó Bálint & Szabó Gergely",
@@ -648,10 +659,10 @@
         "nev": "Szabó Gergely",
         "csapat": "RAIFFEISEN",
         "d_170": 0,
-        "d_140": 0,
+        "d_140": 6,
         "do_100": 0,
         "co_70": 0,
-        "extra_pont": 0
+        "extra_pont": 6
       },
       {
         "nev": "Kozlok Krisztián",
@@ -666,14 +677,14 @@
         "nev": "Réthelyi Attila",
         "csapat": "OTP 2",
         "d_170": 0,
-        "d_140": 0,
-        "do_100": 0,
-        "co_70": 0,
-        "extra_pont": 0
+        "d_140": 5,
+        "do_100": 1,
+        "co_70": 1,
+        "extra_pont": 8
       }
     ],
-    "papir_vegeredmeny": "0:1",
-    "osszes_leg": "1:2",
-    "reszmeccsek_szama": 1
+    "papir_vegeredmeny": "0:2",
+    "osszes_leg": "1:4",
+    "reszmeccsek_szama": 2
   }
 ]
