@@ -1,0 +1,204 @@
+{
+  "forras": "web_scorer_501_merged_12",
+  "datum": "2027-01-15",
+  "szakasz": "alapszakasz",
+  "ag": null,
+  "fordulo": "3. Forduló",
+  "forduloNev": "3. Forduló",
+  "tipus": "alapszakasz",
+  "hazai_csapat": "MBH 2",
+  "vendeg_csapat": "GARANTIQA",
+  "papir_vegeredmeny": "3:9",
+  "osszes_leg": "8:19",
+  "reszmeccsek_szama": 12,
+  "meccsek": [
+    {
+      "reszmeccs_sorszam": 1,
+      "blokk": 1,
+      "hazai": "Khotricza Tamás",
+      "vendeg": "Beregi Gabriella",
+      "eredmeny": "1:2",
+      "h_atlag": 69.5,
+      "v_atlag": 70.2,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 111
+    },
+    {
+      "reszmeccs_sorszam": 2,
+      "blokk": 1,
+      "hazai": "Kissné Kovács Ildikó",
+      "vendeg": "Énekes Andrea",
+      "eredmeny": "1:2",
+      "h_atlag": 61.5,
+      "v_atlag": 67.7,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 116
+    },
+    {
+      "reszmeccs_sorszam": 3,
+      "blokk": 1,
+      "hazai": "Szász Tamás",
+      "vendeg": "Janisch Ádám",
+      "eredmeny": "0:2",
+      "h_atlag": 57.7,
+      "v_atlag": 72.9,
+      "h_max_kiszallo": 34,
+      "v_max_kiszallo": 98
+    },
+    {
+      "reszmeccs_sorszam": 4,
+      "blokk": 1,
+      "hazai": "Khotricza Tamás & Kissné Kovács Ildikó",
+      "vendeg": "Beregi Gabriella & Énekes Andrea",
+      "eredmeny": "0:2",
+      "h_atlag": 59,
+      "v_atlag": 65.5,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 73
+    },
+    {
+      "reszmeccs_sorszam": 5,
+      "blokk": 2,
+      "hazai": "Kissné Kovács Ildikó",
+      "vendeg": "Janisch Ádám",
+      "eredmeny": "0:2",
+      "h_atlag": 60.5,
+      "v_atlag": 63.7,
+      "h_max_kiszallo": 63,
+      "v_max_kiszallo": 40
+    },
+    {
+      "reszmeccs_sorszam": 6,
+      "blokk": 2,
+      "hazai": "Szász Tamás",
+      "vendeg": "Énekes Andrea",
+      "eredmeny": "2:1",
+      "h_atlag": 69.3,
+      "v_atlag": 64.3,
+      "h_max_kiszallo": 66,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 7,
+      "blokk": 2,
+      "hazai": "Khotricza Tamás",
+      "vendeg": "Beregi Gabriella",
+      "eredmeny": "0:2",
+      "h_atlag": 70.7,
+      "v_atlag": 54.1,
+      "h_max_kiszallo": 61,
+      "v_max_kiszallo": 55
+    },
+    {
+      "reszmeccs_sorszam": 8,
+      "blokk": 2,
+      "hazai": "Kissné Kovács Ildikó & Szász Tamás",
+      "vendeg": "Énekes Andrea & Janisch Ádám",
+      "eredmeny": "0:2",
+      "h_atlag": 70.7,
+      "v_atlag": 72.7,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 71
+    },
+    {
+      "reszmeccs_sorszam": 9,
+      "blokk": 3,
+      "hazai": "Khotricza Tamás",
+      "vendeg": "Janisch Ádám",
+      "eredmeny": "0:2",
+      "h_atlag": 71.1,
+      "v_atlag": 64.1,
+      "h_max_kiszallo": 57,
+      "v_max_kiszallo": 98
+    },
+    {
+      "reszmeccs_sorszam": 10,
+      "blokk": 3,
+      "hazai": "Szász Tamás",
+      "vendeg": "Beregi Gabriella",
+      "eredmeny": "0:2",
+      "h_atlag": 70,
+      "v_atlag": 63.4,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 97
+    },
+    {
+      "reszmeccs_sorszam": 11,
+      "blokk": 3,
+      "hazai": "Kissné Kovács Ildikó",
+      "vendeg": "Énekes Andrea",
+      "eredmeny": "2:0",
+      "h_atlag": 73,
+      "v_atlag": 72.7,
+      "h_max_kiszallo": 102,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 12,
+      "blokk": 3,
+      "hazai": "Khotricza Tamás & Szász Tamás",
+      "vendeg": "Beregi Gabriella & Janisch Ádám",
+      "eredmeny": "2:0",
+      "h_atlag": 62,
+      "v_atlag": 61.9,
+      "h_max_kiszallo": 59,
+      "v_max_kiszallo": 46
+    }
+  ],
+  "statisztikak": [
+    {
+      "nev": "Khotricza Tamás",
+      "csapat": "MBH 2",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 1
+    },
+    {
+      "nev": "Beregi Gabriella",
+      "csapat": "GARANTIQA",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 1,
+      "co_70": 2,
+      "extra_pont": 5
+    },
+    {
+      "nev": "Kissné Kovács Ildikó",
+      "csapat": "MBH 2",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 1,
+      "co_70": 0,
+      "extra_pont": 3
+    },
+    {
+      "nev": "Énekes Andrea",
+      "csapat": "GARANTIQA",
+      "d_170": 0,
+      "d_140": 3,
+      "do_100": 1,
+      "co_70": 2,
+      "extra_pont": 7
+    },
+    {
+      "nev": "Szász Tamás",
+      "csapat": "MBH 2",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 2
+    },
+    {
+      "nev": "Janisch Ádám",
+      "csapat": "GARANTIQA",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 0,
+      "co_70": 3,
+      "extra_pont": 3
+    }
+  ]
+}
