@@ -1,0 +1,204 @@
+{
+  "forras": "web_scorer_501_merged_12",
+  "datum": "2027-01-15",
+  "szakasz": "alapszakasz",
+  "ag": null,
+  "fordulo": "1. Forduló",
+  "forduloNev": "1. Forduló",
+  "tipus": "alapszakasz",
+  "hazai_csapat": "MBH 1",
+  "vendeg_csapat": "MBH 2",
+  "papir_vegeredmeny": "12:0",
+  "osszes_leg": "24:5",
+  "reszmeccsek_szama": 12,
+  "meccsek": [
+    {
+      "reszmeccs_sorszam": 1,
+      "blokk": 1,
+      "hazai": "Csibor László",
+      "vendeg": "Khotricza Tamás",
+      "eredmeny": "2:1",
+      "h_atlag": 70.1,
+      "v_atlag": 73.2,
+      "h_max_kiszallo": 104,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 2,
+      "blokk": 1,
+      "hazai": "Kamarás Róbert",
+      "vendeg": "Kissné Kovács Ildikó",
+      "eredmeny": "2:0",
+      "h_atlag": 72.3,
+      "v_atlag": 70.2,
+      "h_max_kiszallo": 85,
+      "v_max_kiszallo": 58
+    },
+    {
+      "reszmeccs_sorszam": 3,
+      "blokk": 1,
+      "hazai": "Kovács Dániel",
+      "vendeg": "Szász Tamás",
+      "eredmeny": "2:1",
+      "h_atlag": 68.3,
+      "v_atlag": 55,
+      "h_max_kiszallo": 52,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 4,
+      "blokk": 1,
+      "hazai": "Csibor László & Kamarás Róbert",
+      "vendeg": "Khotricza Tamás & Kissné Kovács Ildikó",
+      "eredmeny": "2:0",
+      "h_atlag": 63,
+      "v_atlag": 69.4,
+      "h_max_kiszallo": 79,
+      "v_max_kiszallo": 56
+    },
+    {
+      "reszmeccs_sorszam": 5,
+      "blokk": 2,
+      "hazai": "Kamarás Róbert",
+      "vendeg": "Szász Tamás",
+      "eredmeny": "2:1",
+      "h_atlag": 66.5,
+      "v_atlag": 60.5,
+      "h_max_kiszallo": 100,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 6,
+      "blokk": 2,
+      "hazai": "Kovács Dániel",
+      "vendeg": "Kissné Kovács Ildikó",
+      "eredmeny": "2:0",
+      "h_atlag": 68.3,
+      "v_atlag": 61.9,
+      "h_max_kiszallo": 77,
+      "v_max_kiszallo": 35
+    },
+    {
+      "reszmeccs_sorszam": 7,
+      "blokk": 2,
+      "hazai": "Csibor László",
+      "vendeg": "Khotricza Tamás",
+      "eredmeny": "2:0",
+      "h_atlag": 71,
+      "v_atlag": 59.1,
+      "h_max_kiszallo": 90,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 8,
+      "blokk": 2,
+      "hazai": "Kamarás Róbert & Kovács Dániel",
+      "vendeg": "Kissné Kovács Ildikó & Szász Tamás",
+      "eredmeny": "2:1",
+      "h_atlag": 70.3,
+      "v_atlag": 73.6,
+      "h_max_kiszallo": 47,
+      "v_max_kiszallo": 72
+    },
+    {
+      "reszmeccs_sorszam": 9,
+      "blokk": 3,
+      "hazai": "Csibor László",
+      "vendeg": "Szász Tamás",
+      "eredmeny": "2:0",
+      "h_atlag": 74.2,
+      "v_atlag": 62.2,
+      "h_max_kiszallo": 88,
+      "v_max_kiszallo": 60
+    },
+    {
+      "reszmeccs_sorszam": 10,
+      "blokk": 3,
+      "hazai": "Kovács Dániel",
+      "vendeg": "Khotricza Tamás",
+      "eredmeny": "2:0",
+      "h_atlag": 61.3,
+      "v_atlag": 72.6,
+      "h_max_kiszallo": 72,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 11,
+      "blokk": 3,
+      "hazai": "Kamarás Róbert",
+      "vendeg": "Kissné Kovács Ildikó",
+      "eredmeny": "2:0",
+      "h_atlag": 72.5,
+      "v_atlag": 75.4,
+      "h_max_kiszallo": 66,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 12,
+      "blokk": 3,
+      "hazai": "Csibor László & Kovács Dániel",
+      "vendeg": "Khotricza Tamás & Szász Tamás",
+      "eredmeny": "2:1",
+      "h_atlag": 61.8,
+      "v_atlag": 60.9,
+      "h_max_kiszallo": 104,
+      "v_max_kiszallo": 0
+    }
+  ],
+  "statisztikak": [
+    {
+      "nev": "Csibor László",
+      "csapat": "MBH 1",
+      "d_170": 1,
+      "d_140": 3,
+      "do_100": 2,
+      "co_70": 3,
+      "extra_pont": 12
+    },
+    {
+      "nev": "Khotricza Tamás",
+      "csapat": "MBH 2",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 2
+    },
+    {
+      "nev": "Kamarás Róbert",
+      "csapat": "MBH 1",
+      "d_170": 1,
+      "d_140": 1,
+      "do_100": 1,
+      "co_70": 2,
+      "extra_pont": 7
+    },
+    {
+      "nev": "Kissné Kovács Ildikó",
+      "csapat": "MBH 2",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 2
+    },
+    {
+      "nev": "Kovács Dániel",
+      "csapat": "MBH 1",
+      "d_170": 0,
+      "d_140": 3,
+      "do_100": 1,
+      "co_70": 2,
+      "extra_pont": 7
+    },
+    {
+      "nev": "Szász Tamás",
+      "csapat": "MBH 2",
+      "d_170": 0,
+      "d_140": 3,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 3
+    }
+  ]
+}
