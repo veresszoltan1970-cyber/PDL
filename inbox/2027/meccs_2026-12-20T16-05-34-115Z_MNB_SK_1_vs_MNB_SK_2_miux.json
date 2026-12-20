@@ -1,0 +1,204 @@
+{
+  "forras": "web_scorer_501_merged_12",
+  "datum": "2027-01-15",
+  "szakasz": "alapszakasz",
+  "ag": null,
+  "fordulo": "1. Forduló",
+  "forduloNev": "1. Forduló",
+  "tipus": "alapszakasz",
+  "hazai_csapat": "MNB SK 1",
+  "vendeg_csapat": "MNB SK 2",
+  "papir_vegeredmeny": "6:6",
+  "osszes_leg": "15:15",
+  "reszmeccsek_szama": 12,
+  "meccsek": [
+    {
+      "reszmeccs_sorszam": 1,
+      "blokk": 1,
+      "hazai": "Csjernyik István",
+      "vendeg": "Gyarmati Adrienne",
+      "eredmeny": "0:2",
+      "h_atlag": 56.4,
+      "v_atlag": 63.1,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 66
+    },
+    {
+      "reszmeccs_sorszam": 2,
+      "blokk": 1,
+      "hazai": "Katona József",
+      "vendeg": "Kovács Gergő",
+      "eredmeny": "2:0",
+      "h_atlag": 70.3,
+      "v_atlag": 60,
+      "h_max_kiszallo": 76,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 3,
+      "blokk": 1,
+      "hazai": "Nágel Balázs",
+      "vendeg": "Nagy Csaba",
+      "eredmeny": "1:2",
+      "h_atlag": 54.9,
+      "v_atlag": 58.8,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 118
+    },
+    {
+      "reszmeccs_sorszam": 4,
+      "blokk": 1,
+      "hazai": "Csjernyik István & Katona József",
+      "vendeg": "Gyarmati Adrienne & Kovács Gergő",
+      "eredmeny": "1:2",
+      "h_atlag": 67,
+      "v_atlag": 63.3,
+      "h_max_kiszallo": 33,
+      "v_max_kiszallo": 75
+    },
+    {
+      "reszmeccs_sorszam": 5,
+      "blokk": 2,
+      "hazai": "Katona József",
+      "vendeg": "Nagy Csaba",
+      "eredmeny": "1:2",
+      "h_atlag": 55.3,
+      "v_atlag": 71.5,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 65
+    },
+    {
+      "reszmeccs_sorszam": 6,
+      "blokk": 2,
+      "hazai": "Nágel Balázs",
+      "vendeg": "Kovács Gergő",
+      "eredmeny": "0:2",
+      "h_atlag": 60.7,
+      "v_atlag": 60.2,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 112
+    },
+    {
+      "reszmeccs_sorszam": 7,
+      "blokk": 2,
+      "hazai": "Csjernyik István",
+      "vendeg": "Gyarmati Adrienne",
+      "eredmeny": "2:0",
+      "h_atlag": 69.2,
+      "v_atlag": 57,
+      "h_max_kiszallo": 58,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 8,
+      "blokk": 2,
+      "hazai": "Katona József & Nágel Balázs",
+      "vendeg": "Kovács Gergő & Nagy Csaba",
+      "eredmeny": "2:1",
+      "h_atlag": 72.3,
+      "v_atlag": 57.6,
+      "h_max_kiszallo": 67,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 9,
+      "blokk": 3,
+      "hazai": "Csjernyik István",
+      "vendeg": "Nagy Csaba",
+      "eredmeny": "2:1",
+      "h_atlag": 60.6,
+      "v_atlag": 75.9,
+      "h_max_kiszallo": 70,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 10,
+      "blokk": 3,
+      "hazai": "Nágel Balázs",
+      "vendeg": "Gyarmati Adrienne",
+      "eredmeny": "0:2",
+      "h_atlag": 55,
+      "v_atlag": 55,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 106
+    },
+    {
+      "reszmeccs_sorszam": 11,
+      "blokk": 3,
+      "hazai": "Katona József",
+      "vendeg": "Kovács Gergő",
+      "eredmeny": "2:1",
+      "h_atlag": 55.5,
+      "v_atlag": 68,
+      "h_max_kiszallo": 69,
+      "v_max_kiszallo": 35
+    },
+    {
+      "reszmeccs_sorszam": 12,
+      "blokk": 3,
+      "hazai": "Csjernyik István & Nágel Balázs",
+      "vendeg": "Gyarmati Adrienne & Nagy Csaba",
+      "eredmeny": "2:0",
+      "h_atlag": 71.7,
+      "v_atlag": 61.3,
+      "h_max_kiszallo": 65,
+      "v_max_kiszallo": 0
+    }
+  ],
+  "statisztikak": [
+    {
+      "nev": "Csjernyik István",
+      "csapat": "MNB SK 1",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 0,
+      "co_70": 1,
+      "extra_pont": 3
+    },
+    {
+      "nev": "Gyarmati Adrienne",
+      "csapat": "MNB SK 2",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 1,
+      "co_70": 1,
+      "extra_pont": 4
+    },
+    {
+      "nev": "Katona József",
+      "csapat": "MNB SK 1",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 0,
+      "co_70": 1,
+      "extra_pont": 3
+    },
+    {
+      "nev": "Kovács Gergő",
+      "csapat": "MNB SK 2",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 1,
+      "co_70": 1,
+      "extra_pont": 4
+    },
+    {
+      "nev": "Nágel Balázs",
+      "csapat": "MNB SK 1",
+      "d_170": 0,
+      "d_140": 4,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 4
+    },
+    {
+      "nev": "Nagy Csaba",
+      "csapat": "MNB SK 2",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 1,
+      "co_70": 0,
+      "extra_pont": 2
+    }
+  ]
+}
