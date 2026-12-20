@@ -1,0 +1,204 @@
+{
+  "forras": "web_scorer_501_merged_12",
+  "datum": "2027-01-15",
+  "szakasz": "rajatszas",
+  "ag": "also",
+  "fordulo": "Rájátszás - 5. Forduló (Alsóház)",
+  "forduloNev": "Rájátszás - 5. Forduló (Alsóház) (Alsó ág)",
+  "tipus": "rajatszas_also",
+  "hazai_csapat": "GARANTIQA",
+  "vendeg_csapat": "K&H",
+  "papir_vegeredmeny": "11:1",
+  "osszes_leg": "22:4",
+  "reszmeccsek_szama": 12,
+  "meccsek": [
+    {
+      "reszmeccs_sorszam": 1,
+      "blokk": 1,
+      "hazai": "Beregi Gabriella",
+      "vendeg": "Bodnár András",
+      "eredmeny": "2:0",
+      "h_atlag": 54.2,
+      "v_atlag": 60.1,
+      "h_max_kiszallo": 51,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 2,
+      "blokk": 1,
+      "hazai": "Énekes Andrea",
+      "vendeg": "Fekete Barbara",
+      "eredmeny": "2:0",
+      "h_atlag": 65.8,
+      "v_atlag": 70.9,
+      "h_max_kiszallo": 100,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 3,
+      "blokk": 1,
+      "hazai": "Janisch Ádám",
+      "vendeg": "Fülöp Ádám",
+      "eredmeny": "2:0",
+      "h_atlag": 75.8,
+      "v_atlag": 55.4,
+      "h_max_kiszallo": 100,
+      "v_max_kiszallo": 54
+    },
+    {
+      "reszmeccs_sorszam": 4,
+      "blokk": 1,
+      "hazai": "Beregi Gabriella & Énekes Andrea",
+      "vendeg": "Bodnár András & Fekete Barbara",
+      "eredmeny": "2:0",
+      "h_atlag": 63.1,
+      "v_atlag": 74.6,
+      "h_max_kiszallo": 67,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 5,
+      "blokk": 2,
+      "hazai": "Énekes Andrea",
+      "vendeg": "Fülöp Ádám",
+      "eredmeny": "2:0",
+      "h_atlag": 63.4,
+      "v_atlag": 65.5,
+      "h_max_kiszallo": 88,
+      "v_max_kiszallo": 42
+    },
+    {
+      "reszmeccs_sorszam": 6,
+      "blokk": 2,
+      "hazai": "Janisch Ádám",
+      "vendeg": "Fekete Barbara",
+      "eredmeny": "2:0",
+      "h_atlag": 67.8,
+      "v_atlag": 70.1,
+      "h_max_kiszallo": 69,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 7,
+      "blokk": 2,
+      "hazai": "Beregi Gabriella",
+      "vendeg": "Bodnár András",
+      "eredmeny": "2:0",
+      "h_atlag": 65.4,
+      "v_atlag": 74.3,
+      "h_max_kiszallo": 45,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 8,
+      "blokk": 2,
+      "hazai": "Énekes Andrea & Janisch Ádám",
+      "vendeg": "Fekete Barbara & Fülöp Ádám",
+      "eredmeny": "2:1",
+      "h_atlag": 65.1,
+      "v_atlag": 73.2,
+      "h_max_kiszallo": 81,
+      "v_max_kiszallo": 73
+    },
+    {
+      "reszmeccs_sorszam": 9,
+      "blokk": 3,
+      "hazai": "Beregi Gabriella",
+      "vendeg": "Fülöp Ádám",
+      "eredmeny": "0:2",
+      "h_atlag": 60.2,
+      "v_atlag": 54,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 72
+    },
+    {
+      "reszmeccs_sorszam": 10,
+      "blokk": 3,
+      "hazai": "Janisch Ádám",
+      "vendeg": "Bodnár András",
+      "eredmeny": "2:0",
+      "h_atlag": 69.3,
+      "v_atlag": 66.7,
+      "h_max_kiszallo": 101,
+      "v_max_kiszallo": 51
+    },
+    {
+      "reszmeccs_sorszam": 11,
+      "blokk": 3,
+      "hazai": "Énekes Andrea",
+      "vendeg": "Fekete Barbara",
+      "eredmeny": "2:1",
+      "h_atlag": 75.3,
+      "v_atlag": 57.5,
+      "h_max_kiszallo": 70,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 12,
+      "blokk": 3,
+      "hazai": "Beregi Gabriella & Janisch Ádám",
+      "vendeg": "Bodnár András & Fülöp Ádám",
+      "eredmeny": "2:0",
+      "h_atlag": 61.6,
+      "v_atlag": 69.9,
+      "h_max_kiszallo": 50,
+      "v_max_kiszallo": 0
+    }
+  ],
+  "statisztikak": [
+    {
+      "nev": "Beregi Gabriella",
+      "csapat": "GARANTIQA",
+      "d_170": 1,
+      "d_140": 2,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 4
+    },
+    {
+      "nev": "Bodnár András",
+      "csapat": "K&H",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 2
+    },
+    {
+      "nev": "Énekes Andrea",
+      "csapat": "GARANTIQA",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 1,
+      "co_70": 3,
+      "extra_pont": 6
+    },
+    {
+      "nev": "Fekete Barbara",
+      "csapat": "K&H",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 2
+    },
+    {
+      "nev": "Janisch Ádám",
+      "csapat": "GARANTIQA",
+      "d_170": 1,
+      "d_140": 2,
+      "do_100": 2,
+      "co_70": 1,
+      "extra_pont": 9
+    },
+    {
+      "nev": "Fülöp Ádám",
+      "csapat": "K&H",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 0,
+      "co_70": 1,
+      "extra_pont": 3
+    }
+  ]
+}
