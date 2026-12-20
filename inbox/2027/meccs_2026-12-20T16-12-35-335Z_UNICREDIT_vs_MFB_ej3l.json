@@ -1,0 +1,204 @@
+{
+  "forras": "web_scorer_501_merged_12",
+  "datum": "2027-01-15",
+  "szakasz": "alapszakasz",
+  "ag": null,
+  "fordulo": "10. Forduló",
+  "forduloNev": "10. Forduló",
+  "tipus": "alapszakasz",
+  "hazai_csapat": "UNICREDIT",
+  "vendeg_csapat": "MFB",
+  "papir_vegeredmeny": "11:1",
+  "osszes_leg": "22:3",
+  "reszmeccsek_szama": 12,
+  "meccsek": [
+    {
+      "reszmeccs_sorszam": 1,
+      "blokk": 1,
+      "hazai": "Belicza Fanni Mirella",
+      "vendeg": "Albrecht Balázs",
+      "eredmeny": "2:1",
+      "h_atlag": 75.5,
+      "v_atlag": 67.5,
+      "h_max_kiszallo": 93,
+      "v_max_kiszallo": 35
+    },
+    {
+      "reszmeccs_sorszam": 2,
+      "blokk": 1,
+      "hazai": "Deák Csongor",
+      "vendeg": "Csala Nagy Ildikó",
+      "eredmeny": "2:0",
+      "h_atlag": 63.1,
+      "v_atlag": 55.8,
+      "h_max_kiszallo": 62,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 3,
+      "blokk": 1,
+      "hazai": "Horváth Zoltán",
+      "vendeg": "Dolhai Zsolt",
+      "eredmeny": "2:0",
+      "h_atlag": 67.5,
+      "v_atlag": 64,
+      "h_max_kiszallo": 44,
+      "v_max_kiszallo": 54
+    },
+    {
+      "reszmeccs_sorszam": 4,
+      "blokk": 1,
+      "hazai": "Belicza Fanni Mirella & Deák Csongor",
+      "vendeg": "Albrecht Balázs & Csala Nagy Ildikó",
+      "eredmeny": "2:0",
+      "h_atlag": 65.3,
+      "v_atlag": 56.5,
+      "h_max_kiszallo": 65,
+      "v_max_kiszallo": 43
+    },
+    {
+      "reszmeccs_sorszam": 5,
+      "blokk": 2,
+      "hazai": "Deák Csongor",
+      "vendeg": "Dolhai Zsolt",
+      "eredmeny": "2:0",
+      "h_atlag": 55.2,
+      "v_atlag": 62.3,
+      "h_max_kiszallo": 94,
+      "v_max_kiszallo": 52
+    },
+    {
+      "reszmeccs_sorszam": 6,
+      "blokk": 2,
+      "hazai": "Horváth Zoltán",
+      "vendeg": "Csala Nagy Ildikó",
+      "eredmeny": "0:2",
+      "h_atlag": 55.2,
+      "v_atlag": 63.5,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 66
+    },
+    {
+      "reszmeccs_sorszam": 7,
+      "blokk": 2,
+      "hazai": "Belicza Fanni Mirella",
+      "vendeg": "Albrecht Balázs",
+      "eredmeny": "2:0",
+      "h_atlag": 66.1,
+      "v_atlag": 59.9,
+      "h_max_kiszallo": 96,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 8,
+      "blokk": 2,
+      "hazai": "Deák Csongor & Horváth Zoltán",
+      "vendeg": "Csala Nagy Ildikó & Dolhai Zsolt",
+      "eredmeny": "2:0",
+      "h_atlag": 67,
+      "v_atlag": 56.4,
+      "h_max_kiszallo": 84,
+      "v_max_kiszallo": 44
+    },
+    {
+      "reszmeccs_sorszam": 9,
+      "blokk": 3,
+      "hazai": "Belicza Fanni Mirella",
+      "vendeg": "Dolhai Zsolt",
+      "eredmeny": "2:0",
+      "h_atlag": 71.8,
+      "v_atlag": 68.4,
+      "h_max_kiszallo": 115,
+      "v_max_kiszallo": 71
+    },
+    {
+      "reszmeccs_sorszam": 10,
+      "blokk": 3,
+      "hazai": "Horváth Zoltán",
+      "vendeg": "Albrecht Balázs",
+      "eredmeny": "2:0",
+      "h_atlag": 67.5,
+      "v_atlag": 72,
+      "h_max_kiszallo": 54,
+      "v_max_kiszallo": 35
+    },
+    {
+      "reszmeccs_sorszam": 11,
+      "blokk": 3,
+      "hazai": "Deák Csongor",
+      "vendeg": "Csala Nagy Ildikó",
+      "eredmeny": "2:0",
+      "h_atlag": 55.8,
+      "v_atlag": 57.8,
+      "h_max_kiszallo": 104,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 12,
+      "blokk": 3,
+      "hazai": "Belicza Fanni Mirella & Horváth Zoltán",
+      "vendeg": "Albrecht Balázs & Dolhai Zsolt",
+      "eredmeny": "2:0",
+      "h_atlag": 72.9,
+      "v_atlag": 60.8,
+      "h_max_kiszallo": 76,
+      "v_max_kiszallo": 0
+    }
+  ],
+  "statisztikak": [
+    {
+      "nev": "Belicza Fanni Mirella",
+      "csapat": "UNICREDIT",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 1,
+      "co_70": 3,
+      "extra_pont": 7
+    },
+    {
+      "nev": "Albrecht Balázs",
+      "csapat": "MFB",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 2
+    },
+    {
+      "nev": "Deák Csongor",
+      "csapat": "UNICREDIT",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 1,
+      "co_70": 2,
+      "extra_pont": 4
+    },
+    {
+      "nev": "Csala Nagy Ildikó",
+      "csapat": "MFB",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 0
+    },
+    {
+      "nev": "Horváth Zoltán",
+      "csapat": "UNICREDIT",
+      "d_170": 0,
+      "d_140": 3,
+      "do_100": 0,
+      "co_70": 2,
+      "extra_pont": 5
+    },
+    {
+      "nev": "Dolhai Zsolt",
+      "csapat": "MFB",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 2
+    }
+  ]
+}
