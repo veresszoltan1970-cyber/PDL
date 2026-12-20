@@ -1,0 +1,204 @@
+{
+  "forras": "web_scorer_501_merged_12",
+  "datum": "2027-01-15",
+  "szakasz": "alapszakasz",
+  "ag": null,
+  "fordulo": "5. Forduló",
+  "forduloNev": "5. Forduló",
+  "tipus": "alapszakasz",
+  "hazai_csapat": "OTP 1",
+  "vendeg_csapat": "MNB SK 2",
+  "papir_vegeredmeny": "9:3",
+  "osszes_leg": "19:7",
+  "reszmeccsek_szama": 12,
+  "meccsek": [
+    {
+      "reszmeccs_sorszam": 1,
+      "blokk": 1,
+      "hazai": "Asztalán Teréz",
+      "vendeg": "Gyarmati Adrienne",
+      "eredmeny": "2:0",
+      "h_atlag": 54.7,
+      "v_atlag": 54.5,
+      "h_max_kiszallo": 76,
+      "v_max_kiszallo": 72
+    },
+    {
+      "reszmeccs_sorszam": 2,
+      "blokk": 1,
+      "hazai": "Bakondi Milán",
+      "vendeg": "Kovács Gergő",
+      "eredmeny": "2:0",
+      "h_atlag": 75.5,
+      "v_atlag": 72.8,
+      "h_max_kiszallo": 50,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 3,
+      "blokk": 1,
+      "hazai": "Kovács Erzsébet",
+      "vendeg": "Nagy Csaba",
+      "eredmeny": "0:2",
+      "h_atlag": 59,
+      "v_atlag": 73,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 56
+    },
+    {
+      "reszmeccs_sorszam": 4,
+      "blokk": 1,
+      "hazai": "Asztalán Teréz & Bakondi Milán",
+      "vendeg": "Gyarmati Adrienne & Kovács Gergő",
+      "eredmeny": "2:0",
+      "h_atlag": 73.8,
+      "v_atlag": 60.8,
+      "h_max_kiszallo": 105,
+      "v_max_kiszallo": 33
+    },
+    {
+      "reszmeccs_sorszam": 5,
+      "blokk": 2,
+      "hazai": "Bakondi Milán",
+      "vendeg": "Nagy Csaba",
+      "eredmeny": "2:0",
+      "h_atlag": 70.4,
+      "v_atlag": 57.9,
+      "h_max_kiszallo": 74,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 6,
+      "blokk": 2,
+      "hazai": "Kovács Erzsébet",
+      "vendeg": "Kovács Gergő",
+      "eredmeny": "2:0",
+      "h_atlag": 61,
+      "v_atlag": 61.1,
+      "h_max_kiszallo": 66,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 7,
+      "blokk": 2,
+      "hazai": "Asztalán Teréz",
+      "vendeg": "Gyarmati Adrienne",
+      "eredmeny": "2:1",
+      "h_atlag": 64.9,
+      "v_atlag": 61,
+      "h_max_kiszallo": 44,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 8,
+      "blokk": 2,
+      "hazai": "Bakondi Milán & Kovács Erzsébet",
+      "vendeg": "Kovács Gergő & Nagy Csaba",
+      "eredmeny": "0:2",
+      "h_atlag": 63.8,
+      "v_atlag": 55.9,
+      "h_max_kiszallo": 45,
+      "v_max_kiszallo": 98
+    },
+    {
+      "reszmeccs_sorszam": 9,
+      "blokk": 3,
+      "hazai": "Asztalán Teréz",
+      "vendeg": "Nagy Csaba",
+      "eredmeny": "2:0",
+      "h_atlag": 70,
+      "v_atlag": 64.6,
+      "h_max_kiszallo": 101,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 10,
+      "blokk": 3,
+      "hazai": "Kovács Erzsébet",
+      "vendeg": "Gyarmati Adrienne",
+      "eredmeny": "2:0",
+      "h_atlag": 56,
+      "v_atlag": 61.6,
+      "h_max_kiszallo": 115,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 11,
+      "blokk": 3,
+      "hazai": "Bakondi Milán",
+      "vendeg": "Kovács Gergő",
+      "eredmeny": "2:0",
+      "h_atlag": 73.1,
+      "v_atlag": 65.2,
+      "h_max_kiszallo": 99,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 12,
+      "blokk": 3,
+      "hazai": "Asztalán Teréz & Kovács Erzsébet",
+      "vendeg": "Gyarmati Adrienne & Nagy Csaba",
+      "eredmeny": "1:2",
+      "h_atlag": 54.6,
+      "v_atlag": 59.8,
+      "h_max_kiszallo": 73,
+      "v_max_kiszallo": 65
+    }
+  ],
+  "statisztikak": [
+    {
+      "nev": "Asztalán Teréz",
+      "csapat": "OTP 1",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 2,
+      "co_70": 1,
+      "extra_pont": 6
+    },
+    {
+      "nev": "Gyarmati Adrienne",
+      "csapat": "MNB SK 2",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 1
+    },
+    {
+      "nev": "Bakondi Milán",
+      "csapat": "OTP 1",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 1,
+      "co_70": 2,
+      "extra_pont": 5
+    },
+    {
+      "nev": "Kovács Gergő",
+      "csapat": "MNB SK 2",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 0,
+      "co_70": 1,
+      "extra_pont": 3
+    },
+    {
+      "nev": "Kovács Erzsébet",
+      "csapat": "OTP 1",
+      "d_170": 1,
+      "d_140": 1,
+      "do_100": 1,
+      "co_70": 0,
+      "extra_pont": 5
+    },
+    {
+      "nev": "Nagy Csaba",
+      "csapat": "MNB SK 2",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 0,
+      "co_70": 1,
+      "extra_pont": 1
+    }
+  ]
+}
