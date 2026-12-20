@@ -1,0 +1,204 @@
+{
+  "forras": "web_scorer_501_merged_12",
+  "datum": "2027-01-15",
+  "szakasz": "alapszakasz",
+  "ag": null,
+  "fordulo": "10. Forduló",
+  "forduloNev": "10. Forduló",
+  "tipus": "alapszakasz",
+  "hazai_csapat": "ERSTE",
+  "vendeg_csapat": "MNB SK 2",
+  "papir_vegeredmeny": "9:3",
+  "osszes_leg": "19:10",
+  "reszmeccsek_szama": 12,
+  "meccsek": [
+    {
+      "reszmeccs_sorszam": 1,
+      "blokk": 1,
+      "hazai": "Beregszászi Brigitta",
+      "vendeg": "Gyarmati Adrienne",
+      "eredmeny": "0:2",
+      "h_atlag": 64.1,
+      "v_atlag": 65.1,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 99
+    },
+    {
+      "reszmeccs_sorszam": 2,
+      "blokk": 1,
+      "hazai": "Bruzsik Nikolett Triniti",
+      "vendeg": "Kovács Gergő",
+      "eredmeny": "2:1",
+      "h_atlag": 65.3,
+      "v_atlag": 69.5,
+      "h_max_kiszallo": 82,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 3,
+      "blokk": 1,
+      "hazai": "Csík Balázs",
+      "vendeg": "Nagy Csaba",
+      "eredmeny": "0:2",
+      "h_atlag": 73.8,
+      "v_atlag": 68.5,
+      "h_max_kiszallo": 70,
+      "v_max_kiszallo": 108
+    },
+    {
+      "reszmeccs_sorszam": 4,
+      "blokk": 1,
+      "hazai": "Beregszászi Brigitta & Bruzsik Nikolett Triniti",
+      "vendeg": "Gyarmati Adrienne & Kovács Gergő",
+      "eredmeny": "2:0",
+      "h_atlag": 65.8,
+      "v_atlag": 63.7,
+      "h_max_kiszallo": 75,
+      "v_max_kiszallo": 35
+    },
+    {
+      "reszmeccs_sorszam": 5,
+      "blokk": 2,
+      "hazai": "Bruzsik Nikolett Triniti",
+      "vendeg": "Nagy Csaba",
+      "eredmeny": "2:0",
+      "h_atlag": 70.3,
+      "v_atlag": 58.3,
+      "h_max_kiszallo": 106,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 6,
+      "blokk": 2,
+      "hazai": "Csík Balázs",
+      "vendeg": "Kovács Gergő",
+      "eredmeny": "1:2",
+      "h_atlag": 70.7,
+      "v_atlag": 61.2,
+      "h_max_kiszallo": 61,
+      "v_max_kiszallo": 117
+    },
+    {
+      "reszmeccs_sorszam": 7,
+      "blokk": 2,
+      "hazai": "Beregszászi Brigitta",
+      "vendeg": "Gyarmati Adrienne",
+      "eredmeny": "2:1",
+      "h_atlag": 62,
+      "v_atlag": 62.7,
+      "h_max_kiszallo": 97,
+      "v_max_kiszallo": 33
+    },
+    {
+      "reszmeccs_sorszam": 8,
+      "blokk": 2,
+      "hazai": "Bruzsik Nikolett Triniti & Csík Balázs",
+      "vendeg": "Kovács Gergő & Nagy Csaba",
+      "eredmeny": "2:1",
+      "h_atlag": 55.8,
+      "v_atlag": 60.8,
+      "h_max_kiszallo": 119,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 9,
+      "blokk": 3,
+      "hazai": "Beregszászi Brigitta",
+      "vendeg": "Nagy Csaba",
+      "eredmeny": "2:0",
+      "h_atlag": 73.9,
+      "v_atlag": 69.7,
+      "h_max_kiszallo": 119,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 10,
+      "blokk": 3,
+      "hazai": "Csík Balázs",
+      "vendeg": "Gyarmati Adrienne",
+      "eredmeny": "2:0",
+      "h_atlag": 62,
+      "v_atlag": 70.1,
+      "h_max_kiszallo": 96,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 11,
+      "blokk": 3,
+      "hazai": "Bruzsik Nikolett Triniti",
+      "vendeg": "Kovács Gergő",
+      "eredmeny": "2:1",
+      "h_atlag": 61.8,
+      "v_atlag": 70.9,
+      "h_max_kiszallo": 80,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 12,
+      "blokk": 3,
+      "hazai": "Beregszászi Brigitta & Csík Balázs",
+      "vendeg": "Gyarmati Adrienne & Nagy Csaba",
+      "eredmeny": "2:0",
+      "h_atlag": 54.2,
+      "v_atlag": 66.6,
+      "h_max_kiszallo": 59,
+      "v_max_kiszallo": 0
+    }
+  ],
+  "statisztikak": [
+    {
+      "nev": "Beregszászi Brigitta",
+      "csapat": "ERSTE",
+      "d_170": 1,
+      "d_140": 0,
+      "do_100": 1,
+      "co_70": 2,
+      "extra_pont": 6
+    },
+    {
+      "nev": "Gyarmati Adrienne",
+      "csapat": "MNB SK 2",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 0,
+      "co_70": 1,
+      "extra_pont": 1
+    },
+    {
+      "nev": "Bruzsik Nikolett Triniti",
+      "csapat": "ERSTE",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 2,
+      "co_70": 3,
+      "extra_pont": 8
+    },
+    {
+      "nev": "Kovács Gergő",
+      "csapat": "MNB SK 2",
+      "d_170": 1,
+      "d_140": 1,
+      "do_100": 1,
+      "co_70": 0,
+      "extra_pont": 5
+    },
+    {
+      "nev": "Csík Balázs",
+      "csapat": "ERSTE",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 1,
+      "co_70": 1,
+      "extra_pont": 3
+    },
+    {
+      "nev": "Nagy Csaba",
+      "csapat": "MNB SK 2",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 1,
+      "co_70": 0,
+      "extra_pont": 3
+    }
+  ]
+}
