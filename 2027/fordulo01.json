@@ -244,6 +244,17 @@
         "v_atlag": 125.25,
         "h_max_kiszallo": 0,
         "v_max_kiszallo": 123
+      },
+      {
+        "reszmeccs_sorszam": 3,
+        "blokk": 1,
+        "hazai": "Kovács Dániel",
+        "vendeg": "Szász Tamás",
+        "eredmeny": "2:1",
+        "h_atlag": 65.66,
+        "v_atlag": 63.05,
+        "h_max_kiszallo": 110,
+        "v_max_kiszallo": 164
       }
     ],
     "statisztikak": [
@@ -300,10 +311,28 @@
         "do_100": 1,
         "co_70": 1,
         "extra_pont": 8
+      },
+      {
+        "nev": "Kovács Dániel",
+        "csapat": "MBH 1",
+        "d_170": 1,
+        "d_140": 1,
+        "do_100": 1,
+        "co_70": 0,
+        "extra_pont": 5
+      },
+      {
+        "nev": "Szász Tamás",
+        "csapat": "MBH 2",
+        "d_170": 1,
+        "d_140": 1,
+        "do_100": 1,
+        "co_70": 0,
+        "extra_pont": 5
       }
     ],
-    "papir_vegeredmeny": "1:1",
-    "osszes_leg": "2:2",
-    "reszmeccsek_szama": 2
+    "papir_vegeredmeny": "2:1",
+    "osszes_leg": "4:3",
+    "reszmeccsek_szama": 3
   }
 ]
