@@ -1,0 +1,204 @@
+{
+  "forras": "web_scorer_501_merged_12",
+  "datum": "2027-01-15",
+  "szakasz": "rajatszas",
+  "ag": "also",
+  "fordulo": "Rájátszás - 5. Forduló (Alsóház)",
+  "forduloNev": "Rájátszás - 5. Forduló (Alsóház) (Alsó ág)",
+  "tipus": "rajatszas_also",
+  "hazai_csapat": "COFIDIS",
+  "vendeg_csapat": "ERSTE",
+  "papir_vegeredmeny": "2:10",
+  "osszes_leg": "7:21",
+  "reszmeccsek_szama": 12,
+  "meccsek": [
+    {
+      "reszmeccs_sorszam": 1,
+      "blokk": 1,
+      "hazai": "Abai Sándor",
+      "vendeg": "Beregszászi Brigitta",
+      "eredmeny": "2:0",
+      "h_atlag": 56.7,
+      "v_atlag": 58,
+      "h_max_kiszallo": 65,
+      "v_max_kiszallo": 62
+    },
+    {
+      "reszmeccs_sorszam": 2,
+      "blokk": 1,
+      "hazai": "Bányainé Kocsis Mariann",
+      "vendeg": "Bruzsik Nikolett Triniti",
+      "eredmeny": "0:2",
+      "h_atlag": 71.5,
+      "v_atlag": 60.6,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 71
+    },
+    {
+      "reszmeccs_sorszam": 3,
+      "blokk": 1,
+      "hazai": "Baranyai Nagy Erzsébet",
+      "vendeg": "Csík Balázs",
+      "eredmeny": "0:2",
+      "h_atlag": 65.9,
+      "v_atlag": 69,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 43
+    },
+    {
+      "reszmeccs_sorszam": 4,
+      "blokk": 1,
+      "hazai": "Abai Sándor & Bányainé Kocsis Mariann",
+      "vendeg": "Beregszászi Brigitta & Bruzsik Nikolett Triniti",
+      "eredmeny": "0:2",
+      "h_atlag": 62.7,
+      "v_atlag": 73,
+      "h_max_kiszallo": 41,
+      "v_max_kiszallo": 109
+    },
+    {
+      "reszmeccs_sorszam": 5,
+      "blokk": 2,
+      "hazai": "Bányainé Kocsis Mariann",
+      "vendeg": "Csík Balázs",
+      "eredmeny": "1:2",
+      "h_atlag": 55.3,
+      "v_atlag": 64.2,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 51
+    },
+    {
+      "reszmeccs_sorszam": 6,
+      "blokk": 2,
+      "hazai": "Baranyai Nagy Erzsébet",
+      "vendeg": "Bruzsik Nikolett Triniti",
+      "eredmeny": "0:2",
+      "h_atlag": 55.6,
+      "v_atlag": 62,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 43
+    },
+    {
+      "reszmeccs_sorszam": 7,
+      "blokk": 2,
+      "hazai": "Abai Sándor",
+      "vendeg": "Beregszászi Brigitta",
+      "eredmeny": "0:2",
+      "h_atlag": 68.8,
+      "v_atlag": 56.1,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 97
+    },
+    {
+      "reszmeccs_sorszam": 8,
+      "blokk": 2,
+      "hazai": "Bányainé Kocsis Mariann & Baranyai Nagy Erzsébet",
+      "vendeg": "Bruzsik Nikolett Triniti & Csík Balázs",
+      "eredmeny": "1:2",
+      "h_atlag": 70.4,
+      "v_atlag": 65.3,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 77
+    },
+    {
+      "reszmeccs_sorszam": 9,
+      "blokk": 3,
+      "hazai": "Abai Sándor",
+      "vendeg": "Csík Balázs",
+      "eredmeny": "0:2",
+      "h_atlag": 68.2,
+      "v_atlag": 55.6,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 77
+    },
+    {
+      "reszmeccs_sorszam": 10,
+      "blokk": 3,
+      "hazai": "Baranyai Nagy Erzsébet",
+      "vendeg": "Beregszászi Brigitta",
+      "eredmeny": "1:2",
+      "h_atlag": 62.4,
+      "v_atlag": 66.5,
+      "h_max_kiszallo": 62,
+      "v_max_kiszallo": 91
+    },
+    {
+      "reszmeccs_sorszam": 11,
+      "blokk": 3,
+      "hazai": "Bányainé Kocsis Mariann",
+      "vendeg": "Bruzsik Nikolett Triniti",
+      "eredmeny": "2:1",
+      "h_atlag": 63.5,
+      "v_atlag": 56,
+      "h_max_kiszallo": 107,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 12,
+      "blokk": 3,
+      "hazai": "Abai Sándor & Baranyai Nagy Erzsébet",
+      "vendeg": "Beregszászi Brigitta & Csík Balázs",
+      "eredmeny": "0:2",
+      "h_atlag": 54,
+      "v_atlag": 54.6,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 74
+    }
+  ],
+  "statisztikak": [
+    {
+      "nev": "Abai Sándor",
+      "csapat": "COFIDIS",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 2
+    },
+    {
+      "nev": "Beregszászi Brigitta",
+      "csapat": "ERSTE",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 1,
+      "co_70": 3,
+      "extra_pont": 7
+    },
+    {
+      "nev": "Bányainé Kocsis Mariann",
+      "csapat": "COFIDIS",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 1,
+      "co_70": 0,
+      "extra_pont": 3
+    },
+    {
+      "nev": "Bruzsik Nikolett Triniti",
+      "csapat": "ERSTE",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 1,
+      "co_70": 2,
+      "extra_pont": 5
+    },
+    {
+      "nev": "Baranyai Nagy Erzsébet",
+      "csapat": "COFIDIS",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 2
+    },
+    {
+      "nev": "Csík Balázs",
+      "csapat": "ERSTE",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 0,
+      "co_70": 3,
+      "extra_pont": 3
+    }
+  ]
+}
