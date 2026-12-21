@@ -1,0 +1,204 @@
+{
+  "forras": "web_scorer_501_merged_12",
+  "datum": "2027-01-15",
+  "szakasz": "alapszakasz",
+  "ag": null,
+  "fordulo": "1. Forduló",
+  "forduloNev": "1. Forduló",
+  "tipus": "alapszakasz",
+  "hazai_csapat": "K&H",
+  "vendeg_csapat": "RAIFFEISEN",
+  "papir_vegeredmeny": "4:8",
+  "osszes_leg": "10:20",
+  "reszmeccsek_szama": 12,
+  "meccsek": [
+    {
+      "reszmeccs_sorszam": 1,
+      "blokk": 1,
+      "hazai": "Bodnár András",
+      "vendeg": "Balázs Tünde",
+      "eredmeny": "0:2",
+      "h_atlag": 61.4,
+      "v_atlag": 69.9,
+      "h_max_kiszallo": 48,
+      "v_max_kiszallo": 69
+    },
+    {
+      "reszmeccs_sorszam": 2,
+      "blokk": 1,
+      "hazai": "Fekete Barbara",
+      "vendeg": "Kelemen Tamás",
+      "eredmeny": "2:1",
+      "h_atlag": 70.6,
+      "v_atlag": 58.4,
+      "h_max_kiszallo": 104,
+      "v_max_kiszallo": 43
+    },
+    {
+      "reszmeccs_sorszam": 3,
+      "blokk": 1,
+      "hazai": "Fülöp Ádám",
+      "vendeg": "Kertész Krisztina",
+      "eredmeny": "1:2",
+      "h_atlag": 67.3,
+      "v_atlag": 63.5,
+      "h_max_kiszallo": 73,
+      "v_max_kiszallo": 83
+    },
+    {
+      "reszmeccs_sorszam": 4,
+      "blokk": 1,
+      "hazai": "Bodnár András & Fekete Barbara",
+      "vendeg": "Balázs Tünde & Kelemen Tamás",
+      "eredmeny": "0:2",
+      "h_atlag": 72,
+      "v_atlag": 69.7,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 84
+    },
+    {
+      "reszmeccs_sorszam": 5,
+      "blokk": 2,
+      "hazai": "Fekete Barbara",
+      "vendeg": "Kertész Krisztina",
+      "eredmeny": "2:1",
+      "h_atlag": 61.7,
+      "v_atlag": 65.8,
+      "h_max_kiszallo": 79,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 6,
+      "blokk": 2,
+      "hazai": "Fülöp Ádám",
+      "vendeg": "Kelemen Tamás",
+      "eredmeny": "0:2",
+      "h_atlag": 63.8,
+      "v_atlag": 59.1,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 85
+    },
+    {
+      "reszmeccs_sorszam": 7,
+      "blokk": 2,
+      "hazai": "Bodnár András",
+      "vendeg": "Balázs Tünde",
+      "eredmeny": "0:2",
+      "h_atlag": 62.6,
+      "v_atlag": 60.9,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 114
+    },
+    {
+      "reszmeccs_sorszam": 8,
+      "blokk": 2,
+      "hazai": "Fekete Barbara & Fülöp Ádám",
+      "vendeg": "Kelemen Tamás & Kertész Krisztina",
+      "eredmeny": "2:1",
+      "h_atlag": 71.3,
+      "v_atlag": 75.9,
+      "h_max_kiszallo": 63,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 9,
+      "blokk": 3,
+      "hazai": "Bodnár András",
+      "vendeg": "Kertész Krisztina",
+      "eredmeny": "0:2",
+      "h_atlag": 75.5,
+      "v_atlag": 57.2,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 66
+    },
+    {
+      "reszmeccs_sorszam": 10,
+      "blokk": 3,
+      "hazai": "Fülöp Ádám",
+      "vendeg": "Balázs Tünde",
+      "eredmeny": "2:1",
+      "h_atlag": 67.6,
+      "v_atlag": 54.6,
+      "h_max_kiszallo": 74,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 11,
+      "blokk": 3,
+      "hazai": "Fekete Barbara",
+      "vendeg": "Kelemen Tamás",
+      "eredmeny": "1:2",
+      "h_atlag": 58.4,
+      "v_atlag": 54.9,
+      "h_max_kiszallo": 46,
+      "v_max_kiszallo": 114
+    },
+    {
+      "reszmeccs_sorszam": 12,
+      "blokk": 3,
+      "hazai": "Bodnár András & Fülöp Ádám",
+      "vendeg": "Balázs Tünde & Kertész Krisztina",
+      "eredmeny": "0:2",
+      "h_atlag": 71.3,
+      "v_atlag": 62.2,
+      "h_max_kiszallo": 40,
+      "v_max_kiszallo": 49
+    }
+  ],
+  "statisztikak": [
+    {
+      "nev": "Bodnár András",
+      "csapat": "K&H",
+      "d_170": 0,
+      "d_140": 4,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 4
+    },
+    {
+      "nev": "Balázs Tünde",
+      "csapat": "RAIFFEISEN",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 1,
+      "co_70": 1,
+      "extra_pont": 4
+    },
+    {
+      "nev": "Fekete Barbara",
+      "csapat": "K&H",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 1,
+      "co_70": 1,
+      "extra_pont": 5
+    },
+    {
+      "nev": "Kelemen Tamás",
+      "csapat": "RAIFFEISEN",
+      "d_170": 0,
+      "d_140": 3,
+      "do_100": 1,
+      "co_70": 2,
+      "extra_pont": 7
+    },
+    {
+      "nev": "Fülöp Ádám",
+      "csapat": "K&H",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 0,
+      "co_70": 1,
+      "extra_pont": 3
+    },
+    {
+      "nev": "Kertész Krisztina",
+      "csapat": "RAIFFEISEN",
+      "d_170": 1,
+      "d_140": 2,
+      "do_100": 0,
+      "co_70": 1,
+      "extra_pont": 5
+    }
+  ]
+}
