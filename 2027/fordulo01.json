@@ -442,5 +442,52 @@
     "papir_vegeredmeny": "9:3",
     "osszes_leg": "19:11",
     "reszmeccsek_szama": 12
+  },
+  {
+    "forras": "github_inbox_merged",
+    "datum": "2027-01-15",
+    "szakasz": "alapszakasz",
+    "ag": null,
+    "fordulo": 1,
+    "forduloNev": "1. Forduló",
+    "tipus": "alapszakasz",
+    "hazai_csapat": "MNB SK 1",
+    "vendeg_csapat": "MNB SK 2",
+    "meccsek": [
+      {
+        "reszmeccs_sorszam": 1,
+        "blokk": 1,
+        "hazai": "Csjernyik István",
+        "vendeg": "Gyarmati Adrienne",
+        "eredmeny": "2:0",
+        "h_atlag": 150.3,
+        "v_atlag": 6,
+        "h_max_kiszallo": 141,
+        "v_max_kiszallo": 0
+      }
+    ],
+    "statisztikak": [
+      {
+        "nev": "Csjernyik István",
+        "csapat": "MNB SK 1",
+        "d_170": 2,
+        "d_140": 4,
+        "do_100": 1,
+        "co_70": 1,
+        "extra_pont": 11
+      },
+      {
+        "nev": "Gyarmati Adrienne",
+        "csapat": "MNB SK 2",
+        "d_170": 0,
+        "d_140": 0,
+        "do_100": 0,
+        "co_70": 0,
+        "extra_pont": 0
+      }
+    ],
+    "papir_vegeredmeny": "1:0",
+    "osszes_leg": "2:0",
+    "reszmeccsek_szama": 1
   }
 ]
