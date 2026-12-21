@@ -1,0 +1,204 @@
+{
+  "forras": "web_scorer_501_merged_12",
+  "datum": "2027-01-15",
+  "szakasz": "alapszakasz",
+  "ag": null,
+  "fordulo": "5. Forduló",
+  "forduloNev": "5. Forduló",
+  "tipus": "alapszakasz",
+  "hazai_csapat": "MFB",
+  "vendeg_csapat": "ERSTE",
+  "papir_vegeredmeny": "6:6",
+  "osszes_leg": "16:13",
+  "reszmeccsek_szama": 12,
+  "meccsek": [
+    {
+      "reszmeccs_sorszam": 1,
+      "blokk": 1,
+      "hazai": "Albrecht Balázs",
+      "vendeg": "Beregszászi Brigitta",
+      "eredmeny": "0:2",
+      "h_atlag": 74.2,
+      "v_atlag": 57,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 118
+    },
+    {
+      "reszmeccs_sorszam": 2,
+      "blokk": 1,
+      "hazai": "Csala Nagy Ildikó",
+      "vendeg": "Bruzsik Nikolett Triniti",
+      "eredmeny": "1:2",
+      "h_atlag": 59.6,
+      "v_atlag": 69.9,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 112
+    },
+    {
+      "reszmeccs_sorszam": 3,
+      "blokk": 1,
+      "hazai": "Dolhai Zsolt",
+      "vendeg": "Csík Balázs",
+      "eredmeny": "2:1",
+      "h_atlag": 73.6,
+      "v_atlag": 64.5,
+      "h_max_kiszallo": 119,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 4,
+      "blokk": 1,
+      "hazai": "Albrecht Balázs & Csala Nagy Ildikó",
+      "vendeg": "Beregszászi Brigitta & Bruzsik Nikolett Triniti",
+      "eredmeny": "1:2",
+      "h_atlag": 58.1,
+      "v_atlag": 61.7,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 119
+    },
+    {
+      "reszmeccs_sorszam": 5,
+      "blokk": 2,
+      "hazai": "Csala Nagy Ildikó",
+      "vendeg": "Csík Balázs",
+      "eredmeny": "2:0",
+      "h_atlag": 69.1,
+      "v_atlag": 74.5,
+      "h_max_kiszallo": 97,
+      "v_max_kiszallo": 74
+    },
+    {
+      "reszmeccs_sorszam": 6,
+      "blokk": 2,
+      "hazai": "Dolhai Zsolt",
+      "vendeg": "Bruzsik Nikolett Triniti",
+      "eredmeny": "2:0",
+      "h_atlag": 64,
+      "v_atlag": 60.3,
+      "h_max_kiszallo": 82,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 7,
+      "blokk": 2,
+      "hazai": "Albrecht Balázs",
+      "vendeg": "Beregszászi Brigitta",
+      "eredmeny": "0:2",
+      "h_atlag": 71.5,
+      "v_atlag": 61.4,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 71
+    },
+    {
+      "reszmeccs_sorszam": 8,
+      "blokk": 2,
+      "hazai": "Csala Nagy Ildikó & Dolhai Zsolt",
+      "vendeg": "Bruzsik Nikolett Triniti & Csík Balázs",
+      "eredmeny": "2:0",
+      "h_atlag": 66.6,
+      "v_atlag": 75,
+      "h_max_kiszallo": 41,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 9,
+      "blokk": 3,
+      "hazai": "Albrecht Balázs",
+      "vendeg": "Csík Balázs",
+      "eredmeny": "1:2",
+      "h_atlag": 71.7,
+      "v_atlag": 62.8,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 84
+    },
+    {
+      "reszmeccs_sorszam": 10,
+      "blokk": 3,
+      "hazai": "Dolhai Zsolt",
+      "vendeg": "Beregszászi Brigitta",
+      "eredmeny": "2:0",
+      "h_atlag": 56.3,
+      "v_atlag": 68.4,
+      "h_max_kiszallo": 99,
+      "v_max_kiszallo": 38
+    },
+    {
+      "reszmeccs_sorszam": 11,
+      "blokk": 3,
+      "hazai": "Csala Nagy Ildikó",
+      "vendeg": "Bruzsik Nikolett Triniti",
+      "eredmeny": "2:0",
+      "h_atlag": 55.1,
+      "v_atlag": 61.4,
+      "h_max_kiszallo": 113,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 12,
+      "blokk": 3,
+      "hazai": "Albrecht Balázs & Dolhai Zsolt",
+      "vendeg": "Beregszászi Brigitta & Csík Balázs",
+      "eredmeny": "1:2",
+      "h_atlag": 63,
+      "v_atlag": 62.2,
+      "h_max_kiszallo": 44,
+      "v_max_kiszallo": 76
+    }
+  ],
+  "statisztikak": [
+    {
+      "nev": "Albrecht Balázs",
+      "csapat": "MFB",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 2
+    },
+    {
+      "nev": "Beregszászi Brigitta",
+      "csapat": "ERSTE",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 2,
+      "co_70": 2,
+      "extra_pont": 6
+    },
+    {
+      "nev": "Csala Nagy Ildikó",
+      "csapat": "MFB",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 1,
+      "co_70": 1,
+      "extra_pont": 4
+    },
+    {
+      "nev": "Bruzsik Nikolett Triniti",
+      "csapat": "ERSTE",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 2,
+      "co_70": 0,
+      "extra_pont": 4
+    },
+    {
+      "nev": "Dolhai Zsolt",
+      "csapat": "MFB",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 1,
+      "co_70": 2,
+      "extra_pont": 4
+    },
+    {
+      "nev": "Csík Balázs",
+      "csapat": "ERSTE",
+      "d_170": 1,
+      "d_140": 2,
+      "do_100": 0,
+      "co_70": 2,
+      "extra_pont": 6
+    }
+  ]
+}
