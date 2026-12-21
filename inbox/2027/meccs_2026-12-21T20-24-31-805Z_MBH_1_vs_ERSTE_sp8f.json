@@ -1,0 +1,204 @@
+{
+  "forras": "web_scorer_501_merged_12",
+  "datum": "2027-01-15",
+  "szakasz": "alapszakasz",
+  "ag": null,
+  "fordulo": "3. Forduló",
+  "forduloNev": "3. Forduló",
+  "tipus": "alapszakasz",
+  "hazai_csapat": "MBH 1",
+  "vendeg_csapat": "ERSTE",
+  "papir_vegeredmeny": "10:2",
+  "osszes_leg": "21:9",
+  "reszmeccsek_szama": 12,
+  "meccsek": [
+    {
+      "reszmeccs_sorszam": 1,
+      "blokk": 1,
+      "hazai": "Csibor László",
+      "vendeg": "Beregszászi Brigitta",
+      "eredmeny": "2:0",
+      "h_atlag": 75.7,
+      "v_atlag": 73.2,
+      "h_max_kiszallo": 63,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 2,
+      "blokk": 1,
+      "hazai": "Kamarás Róbert",
+      "vendeg": "Bruzsik Nikolett Triniti",
+      "eredmeny": "2:1",
+      "h_atlag": 66.5,
+      "v_atlag": 60.8,
+      "h_max_kiszallo": 109,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 3,
+      "blokk": 1,
+      "hazai": "Kovács Dániel",
+      "vendeg": "Csík Balázs",
+      "eredmeny": "2:0",
+      "h_atlag": 54.7,
+      "v_atlag": 74.1,
+      "h_max_kiszallo": 45,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 4,
+      "blokk": 1,
+      "hazai": "Csibor László & Kamarás Róbert",
+      "vendeg": "Beregszászi Brigitta & Bruzsik Nikolett Triniti",
+      "eredmeny": "2:1",
+      "h_atlag": 72.7,
+      "v_atlag": 57.6,
+      "h_max_kiszallo": 55,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 5,
+      "blokk": 2,
+      "hazai": "Kamarás Róbert",
+      "vendeg": "Csík Balázs",
+      "eredmeny": "2:1",
+      "h_atlag": 62,
+      "v_atlag": 74.3,
+      "h_max_kiszallo": 95,
+      "v_max_kiszallo": 39
+    },
+    {
+      "reszmeccs_sorszam": 6,
+      "blokk": 2,
+      "hazai": "Kovács Dániel",
+      "vendeg": "Bruzsik Nikolett Triniti",
+      "eredmeny": "2:0",
+      "h_atlag": 57.2,
+      "v_atlag": 67.7,
+      "h_max_kiszallo": 78,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 7,
+      "blokk": 2,
+      "hazai": "Csibor László",
+      "vendeg": "Beregszászi Brigitta",
+      "eredmeny": "2:0",
+      "h_atlag": 74,
+      "v_atlag": 56.1,
+      "h_max_kiszallo": 118,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 8,
+      "blokk": 2,
+      "hazai": "Kamarás Róbert & Kovács Dániel",
+      "vendeg": "Bruzsik Nikolett Triniti & Csík Balázs",
+      "eredmeny": "1:2",
+      "h_atlag": 54.6,
+      "v_atlag": 64.8,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 93
+    },
+    {
+      "reszmeccs_sorszam": 9,
+      "blokk": 3,
+      "hazai": "Csibor László",
+      "vendeg": "Csík Balázs",
+      "eredmeny": "2:0",
+      "h_atlag": 65.7,
+      "v_atlag": 69.6,
+      "h_max_kiszallo": 91,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 10,
+      "blokk": 3,
+      "hazai": "Kovács Dániel",
+      "vendeg": "Beregszászi Brigitta",
+      "eredmeny": "2:1",
+      "h_atlag": 70.1,
+      "v_atlag": 56.7,
+      "h_max_kiszallo": 81,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 11,
+      "blokk": 3,
+      "hazai": "Kamarás Róbert",
+      "vendeg": "Bruzsik Nikolett Triniti",
+      "eredmeny": "2:1",
+      "h_atlag": 72.8,
+      "v_atlag": 63.5,
+      "h_max_kiszallo": 120,
+      "v_max_kiszallo": 36
+    },
+    {
+      "reszmeccs_sorszam": 12,
+      "blokk": 3,
+      "hazai": "Csibor László & Kovács Dániel",
+      "vendeg": "Beregszászi Brigitta & Csík Balázs",
+      "eredmeny": "0:2",
+      "h_atlag": 58.8,
+      "v_atlag": 74.4,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 41
+    }
+  ],
+  "statisztikak": [
+    {
+      "nev": "Csibor László",
+      "csapat": "MBH 1",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 1,
+      "co_70": 1,
+      "extra_pont": 5
+    },
+    {
+      "nev": "Beregszászi Brigitta",
+      "csapat": "ERSTE",
+      "d_170": 0,
+      "d_140": 3,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 3
+    },
+    {
+      "nev": "Kamarás Róbert",
+      "csapat": "MBH 1",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 2,
+      "co_70": 1,
+      "extra_pont": 7
+    },
+    {
+      "nev": "Bruzsik Nikolett Triniti",
+      "csapat": "ERSTE",
+      "d_170": 0,
+      "d_140": 4,
+      "do_100": 0,
+      "co_70": 1,
+      "extra_pont": 5
+    },
+    {
+      "nev": "Kovács Dániel",
+      "csapat": "MBH 1",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 0,
+      "co_70": 2,
+      "extra_pont": 3
+    },
+    {
+      "nev": "Csík Balázs",
+      "csapat": "ERSTE",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 0,
+      "co_70": 1,
+      "extra_pont": 3
+    }
+  ]
+}
