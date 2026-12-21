@@ -1,0 +1,204 @@
+{
+  "forras": "web_scorer_501_merged_12",
+  "datum": "2027-01-15",
+  "szakasz": "alapszakasz",
+  "ag": null,
+  "fordulo": "9. Forduló",
+  "forduloNev": "9. Forduló",
+  "tipus": "alapszakasz",
+  "hazai_csapat": "OTP 1",
+  "vendeg_csapat": "UNICREDIT",
+  "papir_vegeredmeny": "5:7",
+  "osszes_leg": "14:16",
+  "reszmeccsek_szama": 12,
+  "meccsek": [
+    {
+      "reszmeccs_sorszam": 1,
+      "blokk": 1,
+      "hazai": "Ááááotp1teszt",
+      "vendeg": "Belicza Fanni Mirella",
+      "eredmeny": "0:2",
+      "h_atlag": 56.2,
+      "v_atlag": 65.7,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 80
+    },
+    {
+      "reszmeccs_sorszam": 2,
+      "blokk": 1,
+      "hazai": "Asztalán Teréz",
+      "vendeg": "Deák Csongor",
+      "eredmeny": "0:2",
+      "h_atlag": 55.4,
+      "v_atlag": 59.4,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 52
+    },
+    {
+      "reszmeccs_sorszam": 3,
+      "blokk": 1,
+      "hazai": "Bakondi Milán",
+      "vendeg": "Horváth Zoltán",
+      "eredmeny": "0:2",
+      "h_atlag": 68.1,
+      "v_atlag": 66.4,
+      "h_max_kiszallo": 36,
+      "v_max_kiszallo": 84
+    },
+    {
+      "reszmeccs_sorszam": 4,
+      "blokk": 1,
+      "hazai": "Ááááotp1teszt & Asztalán Teréz",
+      "vendeg": "Belicza Fanni Mirella & Deák Csongor",
+      "eredmeny": "1:2",
+      "h_atlag": 67,
+      "v_atlag": 54.2,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 109
+    },
+    {
+      "reszmeccs_sorszam": 5,
+      "blokk": 2,
+      "hazai": "Asztalán Teréz",
+      "vendeg": "Horváth Zoltán",
+      "eredmeny": "2:0",
+      "h_atlag": 55.1,
+      "v_atlag": 60.5,
+      "h_max_kiszallo": 41,
+      "v_max_kiszallo": 33
+    },
+    {
+      "reszmeccs_sorszam": 6,
+      "blokk": 2,
+      "hazai": "Bakondi Milán",
+      "vendeg": "Deák Csongor",
+      "eredmeny": "1:2",
+      "h_atlag": 72,
+      "v_atlag": 60.4,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 112
+    },
+    {
+      "reszmeccs_sorszam": 7,
+      "blokk": 2,
+      "hazai": "Ááááotp1teszt",
+      "vendeg": "Belicza Fanni Mirella",
+      "eredmeny": "1:2",
+      "h_atlag": 72.6,
+      "v_atlag": 72.7,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 78
+    },
+    {
+      "reszmeccs_sorszam": 8,
+      "blokk": 2,
+      "hazai": "Asztalán Teréz & Bakondi Milán",
+      "vendeg": "Deák Csongor & Horváth Zoltán",
+      "eredmeny": "2:0",
+      "h_atlag": 65.1,
+      "v_atlag": 64.2,
+      "h_max_kiszallo": 103,
+      "v_max_kiszallo": 60
+    },
+    {
+      "reszmeccs_sorszam": 9,
+      "blokk": 3,
+      "hazai": "Ááááotp1teszt",
+      "vendeg": "Horváth Zoltán",
+      "eredmeny": "2:1",
+      "h_atlag": 69.3,
+      "v_atlag": 66.7,
+      "h_max_kiszallo": 56,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 10,
+      "blokk": 3,
+      "hazai": "Bakondi Milán",
+      "vendeg": "Belicza Fanni Mirella",
+      "eredmeny": "2:0",
+      "h_atlag": 67.9,
+      "v_atlag": 74.5,
+      "h_max_kiszallo": 43,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 11,
+      "blokk": 3,
+      "hazai": "Asztalán Teréz",
+      "vendeg": "Deák Csongor",
+      "eredmeny": "1:2",
+      "h_atlag": 66.8,
+      "v_atlag": 63.5,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 69
+    },
+    {
+      "reszmeccs_sorszam": 12,
+      "blokk": 3,
+      "hazai": "Ááááotp1teszt & Bakondi Milán",
+      "vendeg": "Belicza Fanni Mirella & Horváth Zoltán",
+      "eredmeny": "2:1",
+      "h_atlag": 75.5,
+      "v_atlag": 69.9,
+      "h_max_kiszallo": 79,
+      "v_max_kiszallo": 0
+    }
+  ],
+  "statisztikak": [
+    {
+      "nev": "Ááááotp1teszt",
+      "csapat": "OTP 1",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 0,
+      "co_70": 1,
+      "extra_pont": 3
+    },
+    {
+      "nev": "Belicza Fanni Mirella",
+      "csapat": "UNICREDIT",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 1,
+      "co_70": 2,
+      "extra_pont": 6
+    },
+    {
+      "nev": "Asztalán Teréz",
+      "csapat": "OTP 1",
+      "d_170": 0,
+      "d_140": 3,
+      "do_100": 1,
+      "co_70": 0,
+      "extra_pont": 5
+    },
+    {
+      "nev": "Deák Csongor",
+      "csapat": "UNICREDIT",
+      "d_170": 1,
+      "d_140": 0,
+      "do_100": 2,
+      "co_70": 0,
+      "extra_pont": 6
+    },
+    {
+      "nev": "Bakondi Milán",
+      "csapat": "OTP 1",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 1,
+      "co_70": 1,
+      "extra_pont": 3
+    },
+    {
+      "nev": "Horváth Zoltán",
+      "csapat": "UNICREDIT",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 0,
+      "co_70": 1,
+      "extra_pont": 1
+    }
+  ]
+}
