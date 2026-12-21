@@ -1,0 +1,1226 @@
+[
+  {
+    "forras": "github_inbox_merged",
+    "datum": "2027-01-15",
+    "szakasz": "alapszakasz",
+    "ag": null,
+    "fordulo": 5,
+    "forduloNev": "5. Forduló",
+    "tipus": "alapszakasz",
+    "hazai_csapat": "MFB",
+    "vendeg_csapat": "ERSTE",
+    "meccsek": [
+      {
+        "reszmeccs_sorszam": 1,
+        "blokk": 1,
+        "hazai": "Albrecht Balázs",
+        "vendeg": "Beregszászi Brigitta",
+        "eredmeny": "0:2",
+        "h_atlag": 74.2,
+        "v_atlag": 57,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 118
+      },
+      {
+        "reszmeccs_sorszam": 2,
+        "blokk": 1,
+        "hazai": "Csala Nagy Ildikó",
+        "vendeg": "Bruzsik Nikolett Triniti",
+        "eredmeny": "1:2",
+        "h_atlag": 59.6,
+        "v_atlag": 69.9,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 112
+      },
+      {
+        "reszmeccs_sorszam": 3,
+        "blokk": 1,
+        "hazai": "Dolhai Zsolt",
+        "vendeg": "Csík Balázs",
+        "eredmeny": "2:1",
+        "h_atlag": 73.6,
+        "v_atlag": 64.5,
+        "h_max_kiszallo": 119,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 4,
+        "blokk": 1,
+        "hazai": "Albrecht Balázs & Csala Nagy Ildikó",
+        "vendeg": "Beregszászi Brigitta & Bruzsik Nikolett Triniti",
+        "eredmeny": "1:2",
+        "h_atlag": 58.1,
+        "v_atlag": 61.7,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 119
+      },
+      {
+        "reszmeccs_sorszam": 5,
+        "blokk": 2,
+        "hazai": "Csala Nagy Ildikó",
+        "vendeg": "Csík Balázs",
+        "eredmeny": "2:0",
+        "h_atlag": 69.1,
+        "v_atlag": 74.5,
+        "h_max_kiszallo": 97,
+        "v_max_kiszallo": 74
+      },
+      {
+        "reszmeccs_sorszam": 6,
+        "blokk": 2,
+        "hazai": "Dolhai Zsolt",
+        "vendeg": "Bruzsik Nikolett Triniti",
+        "eredmeny": "2:0",
+        "h_atlag": 64,
+        "v_atlag": 60.3,
+        "h_max_kiszallo": 82,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 7,
+        "blokk": 2,
+        "hazai": "Albrecht Balázs",
+        "vendeg": "Beregszászi Brigitta",
+        "eredmeny": "0:2",
+        "h_atlag": 71.5,
+        "v_atlag": 61.4,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 71
+      },
+      {
+        "reszmeccs_sorszam": 8,
+        "blokk": 2,
+        "hazai": "Csala Nagy Ildikó & Dolhai Zsolt",
+        "vendeg": "Bruzsik Nikolett Triniti & Csík Balázs",
+        "eredmeny": "2:0",
+        "h_atlag": 66.6,
+        "v_atlag": 75,
+        "h_max_kiszallo": 41,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 9,
+        "blokk": 3,
+        "hazai": "Albrecht Balázs",
+        "vendeg": "Csík Balázs",
+        "eredmeny": "1:2",
+        "h_atlag": 71.7,
+        "v_atlag": 62.8,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 84
+      },
+      {
+        "reszmeccs_sorszam": 10,
+        "blokk": 3,
+        "hazai": "Dolhai Zsolt",
+        "vendeg": "Beregszászi Brigitta",
+        "eredmeny": "2:0",
+        "h_atlag": 56.3,
+        "v_atlag": 68.4,
+        "h_max_kiszallo": 99,
+        "v_max_kiszallo": 38
+      },
+      {
+        "reszmeccs_sorszam": 11,
+        "blokk": 3,
+        "hazai": "Csala Nagy Ildikó",
+        "vendeg": "Bruzsik Nikolett Triniti",
+        "eredmeny": "2:0",
+        "h_atlag": 55.1,
+        "v_atlag": 61.4,
+        "h_max_kiszallo": 113,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 12,
+        "blokk": 3,
+        "hazai": "Albrecht Balázs & Dolhai Zsolt",
+        "vendeg": "Beregszászi Brigitta & Csík Balázs",
+        "eredmeny": "1:2",
+        "h_atlag": 63,
+        "v_atlag": 62.2,
+        "h_max_kiszallo": 44,
+        "v_max_kiszallo": 76
+      }
+    ],
+    "statisztikak": [
+      {
+        "nev": "Albrecht Balázs",
+        "csapat": "MFB",
+        "d_170": 0,
+        "d_140": 2,
+        "do_100": 0,
+        "co_70": 0,
+        "extra_pont": 2
+      },
+      {
+        "nev": "Beregszászi Brigitta",
+        "csapat": "ERSTE",
+        "d_170": 0,
+        "d_140": 0,
+        "do_100": 2,
+        "co_70": 2,
+        "extra_pont": 6
+      },
+      {
+        "nev": "Csala Nagy Ildikó",
+        "csapat": "MFB",
+        "d_170": 0,
+        "d_140": 1,
+        "do_100": 1,
+        "co_70": 1,
+        "extra_pont": 4
+      },
+      {
+        "nev": "Bruzsik Nikolett Triniti",
+        "csapat": "ERSTE",
+        "d_170": 0,
+        "d_140": 0,
+        "do_100": 2,
+        "co_70": 0,
+        "extra_pont": 4
+      },
+      {
+        "nev": "Dolhai Zsolt",
+        "csapat": "MFB",
+        "d_170": 0,
+        "d_140": 0,
+        "do_100": 1,
+        "co_70": 2,
+        "extra_pont": 4
+      },
+      {
+        "nev": "Csík Balázs",
+        "csapat": "ERSTE",
+        "d_170": 1,
+        "d_140": 2,
+        "do_100": 0,
+        "co_70": 2,
+        "extra_pont": 6
+      }
+    ],
+    "papir_vegeredmeny": "6:6",
+    "osszes_leg": "16:13",
+    "reszmeccsek_szama": 12
+  },
+  {
+    "forras": "github_inbox_merged",
+    "datum": "2027-01-15",
+    "szakasz": "alapszakasz",
+    "ag": null,
+    "fordulo": 5,
+    "forduloNev": "5. Forduló",
+    "tipus": "alapszakasz",
+    "hazai_csapat": "OTP 1",
+    "vendeg_csapat": "MNB SK 2",
+    "meccsek": [
+      {
+        "reszmeccs_sorszam": 1,
+        "blokk": 1,
+        "hazai": "Asztalán Teréz",
+        "vendeg": "Gyarmati Adrienne",
+        "eredmeny": "0:2",
+        "h_atlag": 59.5,
+        "v_atlag": 73.3,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 81
+      },
+      {
+        "reszmeccs_sorszam": 2,
+        "blokk": 1,
+        "hazai": "Bakondi Milán",
+        "vendeg": "Kovács Gergő",
+        "eredmeny": "1:2",
+        "h_atlag": 65.2,
+        "v_atlag": 58,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 113
+      },
+      {
+        "reszmeccs_sorszam": 3,
+        "blokk": 1,
+        "hazai": "Kovács Erzsébet",
+        "vendeg": "Nagy Csaba",
+        "eredmeny": "0:2",
+        "h_atlag": 56.4,
+        "v_atlag": 67.4,
+        "h_max_kiszallo": 42,
+        "v_max_kiszallo": 111
+      },
+      {
+        "reszmeccs_sorszam": 4,
+        "blokk": 1,
+        "hazai": "Asztalán Teréz & Bakondi Milán",
+        "vendeg": "Gyarmati Adrienne & Kovács Gergő",
+        "eredmeny": "1:2",
+        "h_atlag": 62.4,
+        "v_atlag": 63.6,
+        "h_max_kiszallo": 55,
+        "v_max_kiszallo": 77
+      },
+      {
+        "reszmeccs_sorszam": 5,
+        "blokk": 2,
+        "hazai": "Bakondi Milán",
+        "vendeg": "Nagy Csaba",
+        "eredmeny": "0:2",
+        "h_atlag": 56.4,
+        "v_atlag": 65.9,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 73
+      },
+      {
+        "reszmeccs_sorszam": 6,
+        "blokk": 2,
+        "hazai": "Kovács Erzsébet",
+        "vendeg": "Kovács Gergő",
+        "eredmeny": "0:2",
+        "h_atlag": 65,
+        "v_atlag": 70.9,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 117
+      },
+      {
+        "reszmeccs_sorszam": 7,
+        "blokk": 2,
+        "hazai": "Asztalán Teréz",
+        "vendeg": "Gyarmati Adrienne",
+        "eredmeny": "1:2",
+        "h_atlag": 71.6,
+        "v_atlag": 56.2,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 110
+      },
+      {
+        "reszmeccs_sorszam": 8,
+        "blokk": 2,
+        "hazai": "Bakondi Milán & Kovács Erzsébet",
+        "vendeg": "Kovács Gergő & Nagy Csaba",
+        "eredmeny": "2:0",
+        "h_atlag": 76,
+        "v_atlag": 68.3,
+        "h_max_kiszallo": 99,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 9,
+        "blokk": 3,
+        "hazai": "Asztalán Teréz",
+        "vendeg": "Nagy Csaba",
+        "eredmeny": "0:2",
+        "h_atlag": 65.6,
+        "v_atlag": 71.5,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 118
+      },
+      {
+        "reszmeccs_sorszam": 10,
+        "blokk": 3,
+        "hazai": "Kovács Erzsébet",
+        "vendeg": "Gyarmati Adrienne",
+        "eredmeny": "0:2",
+        "h_atlag": 69.8,
+        "v_atlag": 62.2,
+        "h_max_kiszallo": 67,
+        "v_max_kiszallo": 72
+      },
+      {
+        "reszmeccs_sorszam": 11,
+        "blokk": 3,
+        "hazai": "Bakondi Milán",
+        "vendeg": "Kovács Gergő",
+        "eredmeny": "0:2",
+        "h_atlag": 72.5,
+        "v_atlag": 75.2,
+        "h_max_kiszallo": 71,
+        "v_max_kiszallo": 69
+      },
+      {
+        "reszmeccs_sorszam": 12,
+        "blokk": 3,
+        "hazai": "Asztalán Teréz & Kovács Erzsébet",
+        "vendeg": "Gyarmati Adrienne & Nagy Csaba",
+        "eredmeny": "0:2",
+        "h_atlag": 67.8,
+        "v_atlag": 54.2,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 115
+      }
+    ],
+    "statisztikak": [
+      {
+        "nev": "Asztalán Teréz",
+        "csapat": "OTP 1",
+        "d_170": 0,
+        "d_140": 2,
+        "do_100": 0,
+        "co_70": 0,
+        "extra_pont": 2
+      },
+      {
+        "nev": "Gyarmati Adrienne",
+        "csapat": "MNB SK 2",
+        "d_170": 0,
+        "d_140": 2,
+        "do_100": 2,
+        "co_70": 3,
+        "extra_pont": 9
+      },
+      {
+        "nev": "Bakondi Milán",
+        "csapat": "OTP 1",
+        "d_170": 0,
+        "d_140": 0,
+        "do_100": 0,
+        "co_70": 1,
+        "extra_pont": 1
+      },
+      {
+        "nev": "Kovács Gergő",
+        "csapat": "MNB SK 2",
+        "d_170": 0,
+        "d_140": 1,
+        "do_100": 2,
+        "co_70": 1,
+        "extra_pont": 6
+      },
+      {
+        "nev": "Kovács Erzsébet",
+        "csapat": "OTP 1",
+        "d_170": 0,
+        "d_140": 2,
+        "do_100": 0,
+        "co_70": 1,
+        "extra_pont": 3
+      },
+      {
+        "nev": "Nagy Csaba",
+        "csapat": "MNB SK 2",
+        "d_170": 1,
+        "d_140": 1,
+        "do_100": 3,
+        "co_70": 1,
+        "extra_pont": 10
+      }
+    ],
+    "papir_vegeredmeny": "1:11",
+    "osszes_leg": "5:22",
+    "reszmeccsek_szama": 12
+  },
+  {
+    "forras": "github_inbox_merged",
+    "datum": "2027-01-15",
+    "szakasz": "alapszakasz",
+    "ag": null,
+    "fordulo": 5,
+    "forduloNev": "5. Forduló",
+    "tipus": "alapszakasz",
+    "hazai_csapat": "GARANTIQA",
+    "vendeg_csapat": "RAIFFEISEN",
+    "meccsek": [
+      {
+        "reszmeccs_sorszam": 1,
+        "blokk": 1,
+        "hazai": "Beregi Gabriella",
+        "vendeg": "Balázs Tünde",
+        "eredmeny": "2:0",
+        "h_atlag": 62.4,
+        "v_atlag": 61.2,
+        "h_max_kiszallo": 112,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 2,
+        "blokk": 1,
+        "hazai": "Énekes Andrea",
+        "vendeg": "Kelemen Tamás",
+        "eredmeny": "0:2",
+        "h_atlag": 64.5,
+        "v_atlag": 67.7,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 77
+      },
+      {
+        "reszmeccs_sorszam": 3,
+        "blokk": 1,
+        "hazai": "Janisch Ádám",
+        "vendeg": "Kertész Krisztina",
+        "eredmeny": "0:2",
+        "h_atlag": 62.9,
+        "v_atlag": 60.7,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 75
+      },
+      {
+        "reszmeccs_sorszam": 4,
+        "blokk": 1,
+        "hazai": "Beregi Gabriella & Énekes Andrea",
+        "vendeg": "Balázs Tünde & Kelemen Tamás",
+        "eredmeny": "0:2",
+        "h_atlag": 66.2,
+        "v_atlag": 75.7,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 86
+      },
+      {
+        "reszmeccs_sorszam": 5,
+        "blokk": 2,
+        "hazai": "Énekes Andrea",
+        "vendeg": "Kertész Krisztina",
+        "eredmeny": "0:2",
+        "h_atlag": 60.2,
+        "v_atlag": 57.9,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 118
+      },
+      {
+        "reszmeccs_sorszam": 6,
+        "blokk": 2,
+        "hazai": "Janisch Ádám",
+        "vendeg": "Kelemen Tamás",
+        "eredmeny": "0:2",
+        "h_atlag": 60.1,
+        "v_atlag": 61.6,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 65
+      },
+      {
+        "reszmeccs_sorszam": 7,
+        "blokk": 2,
+        "hazai": "Beregi Gabriella",
+        "vendeg": "Balázs Tünde",
+        "eredmeny": "0:2",
+        "h_atlag": 63.3,
+        "v_atlag": 70.5,
+        "h_max_kiszallo": 63,
+        "v_max_kiszallo": 74
+      },
+      {
+        "reszmeccs_sorszam": 8,
+        "blokk": 2,
+        "hazai": "Énekes Andrea & Janisch Ádám",
+        "vendeg": "Kelemen Tamás & Kertész Krisztina",
+        "eredmeny": "1:2",
+        "h_atlag": 69.8,
+        "v_atlag": 59.4,
+        "h_max_kiszallo": 67,
+        "v_max_kiszallo": 106
+      },
+      {
+        "reszmeccs_sorszam": 9,
+        "blokk": 3,
+        "hazai": "Beregi Gabriella",
+        "vendeg": "Kertész Krisztina",
+        "eredmeny": "0:2",
+        "h_atlag": 60.9,
+        "v_atlag": 75.5,
+        "h_max_kiszallo": 72,
+        "v_max_kiszallo": 71
+      },
+      {
+        "reszmeccs_sorszam": 10,
+        "blokk": 3,
+        "hazai": "Janisch Ádám",
+        "vendeg": "Balázs Tünde",
+        "eredmeny": "0:2",
+        "h_atlag": 68.9,
+        "v_atlag": 55.7,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 101
+      },
+      {
+        "reszmeccs_sorszam": 11,
+        "blokk": 3,
+        "hazai": "Énekes Andrea",
+        "vendeg": "Kelemen Tamás",
+        "eredmeny": "0:2",
+        "h_atlag": 64.1,
+        "v_atlag": 61.1,
+        "h_max_kiszallo": 35,
+        "v_max_kiszallo": 79
+      },
+      {
+        "reszmeccs_sorszam": 12,
+        "blokk": 3,
+        "hazai": "Beregi Gabriella & Janisch Ádám",
+        "vendeg": "Balázs Tünde & Kertész Krisztina",
+        "eredmeny": "0:2",
+        "h_atlag": 58.5,
+        "v_atlag": 66.2,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 103
+      }
+    ],
+    "statisztikak": [
+      {
+        "nev": "Beregi Gabriella",
+        "csapat": "GARANTIQA",
+        "d_170": 0,
+        "d_140": 0,
+        "do_100": 1,
+        "co_70": 0,
+        "extra_pont": 2
+      },
+      {
+        "nev": "Balázs Tünde",
+        "csapat": "RAIFFEISEN",
+        "d_170": 0,
+        "d_140": 0,
+        "do_100": 2,
+        "co_70": 2,
+        "extra_pont": 6
+      },
+      {
+        "nev": "Énekes Andrea",
+        "csapat": "GARANTIQA",
+        "d_170": 0,
+        "d_140": 0,
+        "do_100": 0,
+        "co_70": 0,
+        "extra_pont": 0
+      },
+      {
+        "nev": "Kelemen Tamás",
+        "csapat": "RAIFFEISEN",
+        "d_170": 0,
+        "d_140": 1,
+        "do_100": 1,
+        "co_70": 3,
+        "extra_pont": 6
+      },
+      {
+        "nev": "Janisch Ádám",
+        "csapat": "GARANTIQA",
+        "d_170": 0,
+        "d_140": 1,
+        "do_100": 0,
+        "co_70": 0,
+        "extra_pont": 1
+      },
+      {
+        "nev": "Kertész Krisztina",
+        "csapat": "RAIFFEISEN",
+        "d_170": 0,
+        "d_140": 1,
+        "do_100": 3,
+        "co_70": 2,
+        "extra_pont": 9
+      }
+    ],
+    "papir_vegeredmeny": "1:11",
+    "osszes_leg": "3:22",
+    "reszmeccsek_szama": 12
+  },
+  {
+    "forras": "github_inbox_merged",
+    "datum": "2027-01-15",
+    "szakasz": "alapszakasz",
+    "ag": null,
+    "fordulo": 5,
+    "forduloNev": "5. Forduló",
+    "tipus": "alapszakasz",
+    "hazai_csapat": "K&H",
+    "vendeg_csapat": "MBH 1",
+    "meccsek": [
+      {
+        "reszmeccs_sorszam": 1,
+        "blokk": 1,
+        "hazai": "Bodnár András",
+        "vendeg": "Csibor László",
+        "eredmeny": "2:1",
+        "h_atlag": 63.1,
+        "v_atlag": 62.2,
+        "h_max_kiszallo": 97,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 2,
+        "blokk": 1,
+        "hazai": "Fekete Barbara",
+        "vendeg": "Kamarás Róbert",
+        "eredmeny": "2:1",
+        "h_atlag": 73.2,
+        "v_atlag": 58.6,
+        "h_max_kiszallo": 71,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 3,
+        "blokk": 1,
+        "hazai": "Fülöp Ádám",
+        "vendeg": "Kovács Dániel",
+        "eredmeny": "0:2",
+        "h_atlag": 65.5,
+        "v_atlag": 59.2,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 83
+      },
+      {
+        "reszmeccs_sorszam": 4,
+        "blokk": 1,
+        "hazai": "Bodnár András & Fekete Barbara",
+        "vendeg": "Csibor László & Kamarás Róbert",
+        "eredmeny": "2:1",
+        "h_atlag": 56.1,
+        "v_atlag": 60.1,
+        "h_max_kiszallo": 109,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 5,
+        "blokk": 2,
+        "hazai": "Fekete Barbara",
+        "vendeg": "Kovács Dániel",
+        "eredmeny": "2:0",
+        "h_atlag": 74.8,
+        "v_atlag": 74.7,
+        "h_max_kiszallo": 86,
+        "v_max_kiszallo": 63
+      },
+      {
+        "reszmeccs_sorszam": 6,
+        "blokk": 2,
+        "hazai": "Fülöp Ádám",
+        "vendeg": "Kamarás Róbert",
+        "eredmeny": "2:1",
+        "h_atlag": 55.9,
+        "v_atlag": 66.6,
+        "h_max_kiszallo": 115,
+        "v_max_kiszallo": 66
+      },
+      {
+        "reszmeccs_sorszam": 7,
+        "blokk": 2,
+        "hazai": "Bodnár András",
+        "vendeg": "Csibor László",
+        "eredmeny": "2:1",
+        "h_atlag": 74.7,
+        "v_atlag": 60.1,
+        "h_max_kiszallo": 68,
+        "v_max_kiszallo": 46
+      },
+      {
+        "reszmeccs_sorszam": 8,
+        "blokk": 2,
+        "hazai": "Fekete Barbara & Fülöp Ádám",
+        "vendeg": "Kamarás Róbert & Kovács Dániel",
+        "eredmeny": "0:2",
+        "h_atlag": 68.6,
+        "v_atlag": 67,
+        "h_max_kiszallo": 72,
+        "v_max_kiszallo": 114
+      },
+      {
+        "reszmeccs_sorszam": 9,
+        "blokk": 3,
+        "hazai": "Bodnár András",
+        "vendeg": "Kovács Dániel",
+        "eredmeny": "2:1",
+        "h_atlag": 75.8,
+        "v_atlag": 67.4,
+        "h_max_kiszallo": 55,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 10,
+        "blokk": 3,
+        "hazai": "Fülöp Ádám",
+        "vendeg": "Csibor László",
+        "eredmeny": "2:0",
+        "h_atlag": 60.3,
+        "v_atlag": 54.4,
+        "h_max_kiszallo": 59,
+        "v_max_kiszallo": 58
+      },
+      {
+        "reszmeccs_sorszam": 11,
+        "blokk": 3,
+        "hazai": "Fekete Barbara",
+        "vendeg": "Kamarás Róbert",
+        "eredmeny": "1:2",
+        "h_atlag": 70.4,
+        "v_atlag": 72.9,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 92
+      },
+      {
+        "reszmeccs_sorszam": 12,
+        "blokk": 3,
+        "hazai": "Bodnár András & Fülöp Ádám",
+        "vendeg": "Csibor László & Kovács Dániel",
+        "eredmeny": "2:0",
+        "h_atlag": 74.4,
+        "v_atlag": 73.7,
+        "h_max_kiszallo": 55,
+        "v_max_kiszallo": 0
+      }
+    ],
+    "statisztikak": [
+      {
+        "nev": "Bodnár András",
+        "csapat": "K&H",
+        "d_170": 0,
+        "d_140": 1,
+        "do_100": 1,
+        "co_70": 1,
+        "extra_pont": 4
+      },
+      {
+        "nev": "Csibor László",
+        "csapat": "MBH 1",
+        "d_170": 0,
+        "d_140": 1,
+        "do_100": 0,
+        "co_70": 0,
+        "extra_pont": 1
+      },
+      {
+        "nev": "Fekete Barbara",
+        "csapat": "K&H",
+        "d_170": 1,
+        "d_140": 1,
+        "do_100": 1,
+        "co_70": 2,
+        "extra_pont": 7
+      },
+      {
+        "nev": "Kamarás Róbert",
+        "csapat": "MBH 1",
+        "d_170": 0,
+        "d_140": 3,
+        "do_100": 1,
+        "co_70": 1,
+        "extra_pont": 6
+      },
+      {
+        "nev": "Fülöp Ádám",
+        "csapat": "K&H",
+        "d_170": 0,
+        "d_140": 1,
+        "do_100": 1,
+        "co_70": 0,
+        "extra_pont": 3
+      },
+      {
+        "nev": "Kovács Dániel",
+        "csapat": "MBH 1",
+        "d_170": 0,
+        "d_140": 2,
+        "do_100": 1,
+        "co_70": 1,
+        "extra_pont": 5
+      }
+    ],
+    "papir_vegeredmeny": "9:3",
+    "osszes_leg": "19:12",
+    "reszmeccsek_szama": 12
+  },
+  {
+    "forras": "github_inbox_merged",
+    "datum": "2027-01-15",
+    "szakasz": "alapszakasz",
+    "ag": null,
+    "fordulo": 5,
+    "forduloNev": "5. Forduló",
+    "tipus": "alapszakasz",
+    "hazai_csapat": "MNB SK 1",
+    "vendeg_csapat": "UNICREDIT",
+    "meccsek": [
+      {
+        "reszmeccs_sorszam": 1,
+        "blokk": 1,
+        "hazai": "Csjernyik István",
+        "vendeg": "Belicza Fanni Mirella",
+        "eredmeny": "2:0",
+        "h_atlag": 58.8,
+        "v_atlag": 66,
+        "h_max_kiszallo": 112,
+        "v_max_kiszallo": 44
+      },
+      {
+        "reszmeccs_sorszam": 2,
+        "blokk": 1,
+        "hazai": "Katona József",
+        "vendeg": "Deák Csongor",
+        "eredmeny": "2:1",
+        "h_atlag": 57.2,
+        "v_atlag": 60.7,
+        "h_max_kiszallo": 106,
+        "v_max_kiszallo": 43
+      },
+      {
+        "reszmeccs_sorszam": 3,
+        "blokk": 1,
+        "hazai": "Nágel Balázs",
+        "vendeg": "Horváth Zoltán",
+        "eredmeny": "2:0",
+        "h_atlag": 58.3,
+        "v_atlag": 58.2,
+        "h_max_kiszallo": 91,
+        "v_max_kiszallo": 63
+      },
+      {
+        "reszmeccs_sorszam": 4,
+        "blokk": 1,
+        "hazai": "Csjernyik István & Katona József",
+        "vendeg": "Belicza Fanni Mirella & Deák Csongor",
+        "eredmeny": "1:2",
+        "h_atlag": 55.7,
+        "v_atlag": 66.5,
+        "h_max_kiszallo": 53,
+        "v_max_kiszallo": 82
+      },
+      {
+        "reszmeccs_sorszam": 5,
+        "blokk": 2,
+        "hazai": "Katona József",
+        "vendeg": "Horváth Zoltán",
+        "eredmeny": "2:0",
+        "h_atlag": 54.9,
+        "v_atlag": 74.2,
+        "h_max_kiszallo": 105,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 6,
+        "blokk": 2,
+        "hazai": "Nágel Balázs",
+        "vendeg": "Deák Csongor",
+        "eredmeny": "0:2",
+        "h_atlag": 54.1,
+        "v_atlag": 65.4,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 53
+      },
+      {
+        "reszmeccs_sorszam": 7,
+        "blokk": 2,
+        "hazai": "Csjernyik István",
+        "vendeg": "Belicza Fanni Mirella",
+        "eredmeny": "2:0",
+        "h_atlag": 58.7,
+        "v_atlag": 68.2,
+        "h_max_kiszallo": 45,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 8,
+        "blokk": 2,
+        "hazai": "Katona József & Nágel Balázs",
+        "vendeg": "Deák Csongor & Horváth Zoltán",
+        "eredmeny": "2:0",
+        "h_atlag": 55.7,
+        "v_atlag": 61.4,
+        "h_max_kiszallo": 107,
+        "v_max_kiszallo": 70
+      },
+      {
+        "reszmeccs_sorszam": 9,
+        "blokk": 3,
+        "hazai": "Csjernyik István",
+        "vendeg": "Horváth Zoltán",
+        "eredmeny": "2:0",
+        "h_atlag": 67.5,
+        "v_atlag": 75.8,
+        "h_max_kiszallo": 102,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 10,
+        "blokk": 3,
+        "hazai": "Nágel Balázs",
+        "vendeg": "Belicza Fanni Mirella",
+        "eredmeny": "2:0",
+        "h_atlag": 58,
+        "v_atlag": 59.3,
+        "h_max_kiszallo": 73,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 11,
+        "blokk": 3,
+        "hazai": "Katona József",
+        "vendeg": "Deák Csongor",
+        "eredmeny": "2:0",
+        "h_atlag": 67.3,
+        "v_atlag": 59,
+        "h_max_kiszallo": 44,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 12,
+        "blokk": 3,
+        "hazai": "Csjernyik István & Nágel Balázs",
+        "vendeg": "Belicza Fanni Mirella & Horváth Zoltán",
+        "eredmeny": "2:0",
+        "h_atlag": 58.5,
+        "v_atlag": 66.5,
+        "h_max_kiszallo": 100,
+        "v_max_kiszallo": 0
+      }
+    ],
+    "statisztikak": [
+      {
+        "nev": "Csjernyik István",
+        "csapat": "MNB SK 1",
+        "d_170": 0,
+        "d_140": 1,
+        "do_100": 3,
+        "co_70": 0,
+        "extra_pont": 7
+      },
+      {
+        "nev": "Belicza Fanni Mirella",
+        "csapat": "UNICREDIT",
+        "d_170": 0,
+        "d_140": 2,
+        "do_100": 0,
+        "co_70": 1,
+        "extra_pont": 3
+      },
+      {
+        "nev": "Katona József",
+        "csapat": "MNB SK 1",
+        "d_170": 0,
+        "d_140": 1,
+        "do_100": 3,
+        "co_70": 0,
+        "extra_pont": 7
+      },
+      {
+        "nev": "Deák Csongor",
+        "csapat": "UNICREDIT",
+        "d_170": 0,
+        "d_140": 2,
+        "do_100": 0,
+        "co_70": 1,
+        "extra_pont": 3
+      },
+      {
+        "nev": "Nágel Balázs",
+        "csapat": "MNB SK 1",
+        "d_170": 1,
+        "d_140": 2,
+        "do_100": 2,
+        "co_70": 2,
+        "extra_pont": 10
+      },
+      {
+        "nev": "Horváth Zoltán",
+        "csapat": "UNICREDIT",
+        "d_170": 0,
+        "d_140": 0,
+        "do_100": 0,
+        "co_70": 0,
+        "extra_pont": 0
+      }
+    ],
+    "papir_vegeredmeny": "10:2",
+    "osszes_leg": "21:5",
+    "reszmeccsek_szama": 12
+  },
+  {
+    "forras": "github_inbox_merged",
+    "datum": "2027-01-15",
+    "szakasz": "alapszakasz",
+    "ag": null,
+    "fordulo": 5,
+    "forduloNev": "5. Forduló",
+    "tipus": "alapszakasz",
+    "hazai_csapat": "MBH 2",
+    "vendeg_csapat": "OTP 2",
+    "meccsek": [
+      {
+        "reszmeccs_sorszam": 1,
+        "blokk": 1,
+        "hazai": "Khotricza Tamás",
+        "vendeg": "Bárdos Boglárka",
+        "eredmeny": "0:2",
+        "h_atlag": 70,
+        "v_atlag": 58.5,
+        "h_max_kiszallo": 51,
+        "v_max_kiszallo": 102
+      },
+      {
+        "reszmeccs_sorszam": 2,
+        "blokk": 1,
+        "hazai": "Kissné Kovács Ildikó",
+        "vendeg": "Benkő Lajos",
+        "eredmeny": "0:2",
+        "h_atlag": 71.2,
+        "v_atlag": 70,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 98
+      },
+      {
+        "reszmeccs_sorszam": 3,
+        "blokk": 1,
+        "hazai": "Szász Tamás",
+        "vendeg": "Csák Márton",
+        "eredmeny": "2:1",
+        "h_atlag": 57.8,
+        "v_atlag": 70.7,
+        "h_max_kiszallo": 99,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 4,
+        "blokk": 1,
+        "hazai": "Khotricza Tamás & Kissné Kovács Ildikó",
+        "vendeg": "Bárdos Boglárka & Benkő Lajos",
+        "eredmeny": "1:2",
+        "h_atlag": 68.4,
+        "v_atlag": 59,
+        "h_max_kiszallo": 49,
+        "v_max_kiszallo": 53
+      },
+      {
+        "reszmeccs_sorszam": 5,
+        "blokk": 2,
+        "hazai": "Kissné Kovács Ildikó",
+        "vendeg": "Csák Márton",
+        "eredmeny": "1:2",
+        "h_atlag": 59.9,
+        "v_atlag": 63.1,
+        "h_max_kiszallo": 62,
+        "v_max_kiszallo": 63
+      },
+      {
+        "reszmeccs_sorszam": 6,
+        "blokk": 2,
+        "hazai": "Szász Tamás",
+        "vendeg": "Benkő Lajos",
+        "eredmeny": "2:0",
+        "h_atlag": 62.5,
+        "v_atlag": 58.8,
+        "h_max_kiszallo": 76,
+        "v_max_kiszallo": 39
+      },
+      {
+        "reszmeccs_sorszam": 7,
+        "blokk": 2,
+        "hazai": "Khotricza Tamás",
+        "vendeg": "Bárdos Boglárka",
+        "eredmeny": "1:2",
+        "h_atlag": 72.9,
+        "v_atlag": 73.2,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 115
+      },
+      {
+        "reszmeccs_sorszam": 8,
+        "blokk": 2,
+        "hazai": "Kissné Kovács Ildikó & Szász Tamás",
+        "vendeg": "Benkő Lajos & Csák Márton",
+        "eredmeny": "1:2",
+        "h_atlag": 69.1,
+        "v_atlag": 68.2,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 55
+      },
+      {
+        "reszmeccs_sorszam": 9,
+        "blokk": 3,
+        "hazai": "Khotricza Tamás",
+        "vendeg": "Csák Márton",
+        "eredmeny": "0:2",
+        "h_atlag": 69,
+        "v_atlag": 61.2,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 105
+      },
+      {
+        "reszmeccs_sorszam": 10,
+        "blokk": 3,
+        "hazai": "Szász Tamás",
+        "vendeg": "Bárdos Boglárka",
+        "eredmeny": "1:2",
+        "h_atlag": 56.8,
+        "v_atlag": 71,
+        "h_max_kiszallo": 46,
+        "v_max_kiszallo": 94
+      },
+      {
+        "reszmeccs_sorszam": 11,
+        "blokk": 3,
+        "hazai": "Kissné Kovács Ildikó",
+        "vendeg": "Benkő Lajos",
+        "eredmeny": "0:2",
+        "h_atlag": 66,
+        "v_atlag": 57.3,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 64
+      },
+      {
+        "reszmeccs_sorszam": 12,
+        "blokk": 3,
+        "hazai": "Khotricza Tamás & Szász Tamás",
+        "vendeg": "Bárdos Boglárka & Csák Márton",
+        "eredmeny": "2:0",
+        "h_atlag": 62.4,
+        "v_atlag": 73.5,
+        "h_max_kiszallo": 57,
+        "v_max_kiszallo": 45
+      }
+    ],
+    "statisztikak": [
+      {
+        "nev": "Khotricza Tamás",
+        "csapat": "MBH 2",
+        "d_170": 0,
+        "d_140": 0,
+        "do_100": 0,
+        "co_70": 0,
+        "extra_pont": 0
+      },
+      {
+        "nev": "Bárdos Boglárka",
+        "csapat": "OTP 2",
+        "d_170": 0,
+        "d_140": 3,
+        "do_100": 2,
+        "co_70": 1,
+        "extra_pont": 8
+      },
+      {
+        "nev": "Kissné Kovács Ildikó",
+        "csapat": "MBH 2",
+        "d_170": 0,
+        "d_140": 0,
+        "do_100": 0,
+        "co_70": 0,
+        "extra_pont": 0
+      },
+      {
+        "nev": "Benkő Lajos",
+        "csapat": "OTP 2",
+        "d_170": 0,
+        "d_140": 1,
+        "do_100": 0,
+        "co_70": 1,
+        "extra_pont": 2
+      },
+      {
+        "nev": "Szász Tamás",
+        "csapat": "MBH 2",
+        "d_170": 0,
+        "d_140": 0,
+        "do_100": 0,
+        "co_70": 2,
+        "extra_pont": 2
+      },
+      {
+        "nev": "Csák Márton",
+        "csapat": "OTP 2",
+        "d_170": 0,
+        "d_140": 2,
+        "do_100": 1,
+        "co_70": 0,
+        "extra_pont": 4
+      }
+    ],
+    "papir_vegeredmeny": "3:9",
+    "osszes_leg": "11:19",
+    "reszmeccsek_szama": 12
+  }
+]
