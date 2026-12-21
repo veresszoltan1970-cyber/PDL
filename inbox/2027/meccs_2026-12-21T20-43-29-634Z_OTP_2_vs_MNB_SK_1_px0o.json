@@ -1,0 +1,204 @@
+{
+  "forras": "web_scorer_501_merged_12",
+  "datum": "2027-01-15",
+  "szakasz": "rajatszas",
+  "ag": "felso",
+  "fordulo": "Rájátszás - 2. Forduló (Felsőház)",
+  "forduloNev": "Rájátszás - 2. Forduló (Felsőház) (Felső ág)",
+  "tipus": "rajatszas_felso",
+  "hazai_csapat": "OTP 2",
+  "vendeg_csapat": "MNB SK 1",
+  "papir_vegeredmeny": "8:4",
+  "osszes_leg": "18:12",
+  "reszmeccsek_szama": 12,
+  "meccsek": [
+    {
+      "reszmeccs_sorszam": 1,
+      "blokk": 1,
+      "hazai": "Bárdos Boglárka",
+      "vendeg": "Csjernyik István",
+      "eredmeny": "2:1",
+      "h_atlag": 71.3,
+      "v_atlag": 71,
+      "h_max_kiszallo": 101,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 2,
+      "blokk": 1,
+      "hazai": "Benkő Lajos",
+      "vendeg": "Katona József",
+      "eredmeny": "2:0",
+      "h_atlag": 63.2,
+      "v_atlag": 56,
+      "h_max_kiszallo": 89,
+      "v_max_kiszallo": 56
+    },
+    {
+      "reszmeccs_sorszam": 3,
+      "blokk": 1,
+      "hazai": "Csák Márton",
+      "vendeg": "Nágel Balázs",
+      "eredmeny": "1:2",
+      "h_atlag": 70.5,
+      "v_atlag": 59.3,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 104
+    },
+    {
+      "reszmeccs_sorszam": 4,
+      "blokk": 1,
+      "hazai": "Bárdos Boglárka & Benkő Lajos",
+      "vendeg": "Csjernyik István & Katona József",
+      "eredmeny": "2:0",
+      "h_atlag": 62.8,
+      "v_atlag": 70.1,
+      "h_max_kiszallo": 57,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 5,
+      "blokk": 2,
+      "hazai": "Benkő Lajos",
+      "vendeg": "Nágel Balázs",
+      "eredmeny": "2:1",
+      "h_atlag": 63.8,
+      "v_atlag": 75.2,
+      "h_max_kiszallo": 83,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 6,
+      "blokk": 2,
+      "hazai": "Csák Márton",
+      "vendeg": "Katona József",
+      "eredmeny": "2:0",
+      "h_atlag": 57.5,
+      "v_atlag": 73.3,
+      "h_max_kiszallo": 112,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 7,
+      "blokk": 2,
+      "hazai": "Bárdos Boglárka",
+      "vendeg": "Csjernyik István",
+      "eredmeny": "0:2",
+      "h_atlag": 68.2,
+      "v_atlag": 70.8,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 85
+    },
+    {
+      "reszmeccs_sorszam": 8,
+      "blokk": 2,
+      "hazai": "Benkő Lajos & Csák Márton",
+      "vendeg": "Katona József & Nágel Balázs",
+      "eredmeny": "2:1",
+      "h_atlag": 69.7,
+      "v_atlag": 61,
+      "h_max_kiszallo": 95,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 9,
+      "blokk": 3,
+      "hazai": "Bárdos Boglárka",
+      "vendeg": "Nágel Balázs",
+      "eredmeny": "0:2",
+      "h_atlag": 75,
+      "v_atlag": 62.1,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 83
+    },
+    {
+      "reszmeccs_sorszam": 10,
+      "blokk": 3,
+      "hazai": "Csák Márton",
+      "vendeg": "Csjernyik István",
+      "eredmeny": "2:1",
+      "h_atlag": 59.6,
+      "v_atlag": 72.3,
+      "h_max_kiszallo": 49,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 11,
+      "blokk": 3,
+      "hazai": "Benkő Lajos",
+      "vendeg": "Katona József",
+      "eredmeny": "2:0",
+      "h_atlag": 58.8,
+      "v_atlag": 56.2,
+      "h_max_kiszallo": 66,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 12,
+      "blokk": 3,
+      "hazai": "Bárdos Boglárka & Csák Márton",
+      "vendeg": "Csjernyik István & Nágel Balázs",
+      "eredmeny": "1:2",
+      "h_atlag": 66.6,
+      "v_atlag": 57.2,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 54
+    }
+  ],
+  "statisztikak": [
+    {
+      "nev": "Bárdos Boglárka",
+      "csapat": "OTP 2",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 1,
+      "co_70": 0,
+      "extra_pont": 3
+    },
+    {
+      "nev": "Csjernyik István",
+      "csapat": "MNB SK 1",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 0,
+      "co_70": 1,
+      "extra_pont": 2
+    },
+    {
+      "nev": "Benkő Lajos",
+      "csapat": "OTP 2",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 0,
+      "co_70": 3,
+      "extra_pont": 5
+    },
+    {
+      "nev": "Katona József",
+      "csapat": "MNB SK 1",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 2
+    },
+    {
+      "nev": "Csák Márton",
+      "csapat": "OTP 2",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 1,
+      "co_70": 1,
+      "extra_pont": 4
+    },
+    {
+      "nev": "Nágel Balázs",
+      "csapat": "MNB SK 1",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 1,
+      "co_70": 1,
+      "extra_pont": 5
+    }
+  ]
+}
