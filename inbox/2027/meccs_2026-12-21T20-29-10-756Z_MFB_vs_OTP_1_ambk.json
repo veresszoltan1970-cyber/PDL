@@ -1,0 +1,204 @@
+{
+  "forras": "web_scorer_501_merged_12",
+  "datum": "2027-01-15",
+  "szakasz": "alapszakasz",
+  "ag": null,
+  "fordulo": "13. Forduló",
+  "forduloNev": "13. Forduló",
+  "tipus": "alapszakasz",
+  "hazai_csapat": "MFB",
+  "vendeg_csapat": "OTP 1",
+  "papir_vegeredmeny": "11:1",
+  "osszes_leg": "22:3",
+  "reszmeccsek_szama": 12,
+  "meccsek": [
+    {
+      "reszmeccs_sorszam": 1,
+      "blokk": 1,
+      "hazai": "Albrecht Balázs",
+      "vendeg": "Asztalán Teréz",
+      "eredmeny": "2:0",
+      "h_atlag": 64.3,
+      "v_atlag": 73.6,
+      "h_max_kiszallo": 103,
+      "v_max_kiszallo": 73
+    },
+    {
+      "reszmeccs_sorszam": 2,
+      "blokk": 1,
+      "hazai": "Csala Nagy Ildikó",
+      "vendeg": "Bakondi Milán",
+      "eredmeny": "2:0",
+      "h_atlag": 66.1,
+      "v_atlag": 68.7,
+      "h_max_kiszallo": 119,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 3,
+      "blokk": 1,
+      "hazai": "Dolhai Zsolt",
+      "vendeg": "Kovács Erzsébet",
+      "eredmeny": "2:0",
+      "h_atlag": 70.7,
+      "v_atlag": 75.2,
+      "h_max_kiszallo": 82,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 4,
+      "blokk": 1,
+      "hazai": "Albrecht Balázs & Csala Nagy Ildikó",
+      "vendeg": "Asztalán Teréz & Bakondi Milán",
+      "eredmeny": "0:2",
+      "h_atlag": 58.2,
+      "v_atlag": 66.8,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 111
+    },
+    {
+      "reszmeccs_sorszam": 5,
+      "blokk": 2,
+      "hazai": "Csala Nagy Ildikó",
+      "vendeg": "Kovács Erzsébet",
+      "eredmeny": "2:0",
+      "h_atlag": 54.7,
+      "v_atlag": 65.6,
+      "h_max_kiszallo": 111,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 6,
+      "blokk": 2,
+      "hazai": "Dolhai Zsolt",
+      "vendeg": "Bakondi Milán",
+      "eredmeny": "2:0",
+      "h_atlag": 75.4,
+      "v_atlag": 74.3,
+      "h_max_kiszallo": 107,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 7,
+      "blokk": 2,
+      "hazai": "Albrecht Balázs",
+      "vendeg": "Asztalán Teréz",
+      "eredmeny": "2:1",
+      "h_atlag": 75.2,
+      "v_atlag": 66.9,
+      "h_max_kiszallo": 59,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 8,
+      "blokk": 2,
+      "hazai": "Csala Nagy Ildikó & Dolhai Zsolt",
+      "vendeg": "Bakondi Milán & Kovács Erzsébet",
+      "eredmeny": "2:0",
+      "h_atlag": 60.1,
+      "v_atlag": 58.5,
+      "h_max_kiszallo": 95,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 9,
+      "blokk": 3,
+      "hazai": "Albrecht Balázs",
+      "vendeg": "Kovács Erzsébet",
+      "eredmeny": "2:0",
+      "h_atlag": 66.9,
+      "v_atlag": 55.9,
+      "h_max_kiszallo": 81,
+      "v_max_kiszallo": 56
+    },
+    {
+      "reszmeccs_sorszam": 10,
+      "blokk": 3,
+      "hazai": "Dolhai Zsolt",
+      "vendeg": "Asztalán Teréz",
+      "eredmeny": "2:0",
+      "h_atlag": 69,
+      "v_atlag": 60,
+      "h_max_kiszallo": 113,
+      "v_max_kiszallo": 47
+    },
+    {
+      "reszmeccs_sorszam": 11,
+      "blokk": 3,
+      "hazai": "Csala Nagy Ildikó",
+      "vendeg": "Bakondi Milán",
+      "eredmeny": "2:0",
+      "h_atlag": 74.4,
+      "v_atlag": 72.9,
+      "h_max_kiszallo": 98,
+      "v_max_kiszallo": 34
+    },
+    {
+      "reszmeccs_sorszam": 12,
+      "blokk": 3,
+      "hazai": "Albrecht Balázs & Dolhai Zsolt",
+      "vendeg": "Asztalán Teréz & Kovács Erzsébet",
+      "eredmeny": "2:0",
+      "h_atlag": 56.9,
+      "v_atlag": 56.9,
+      "h_max_kiszallo": 89,
+      "v_max_kiszallo": 69
+    }
+  ],
+  "statisztikak": [
+    {
+      "nev": "Albrecht Balázs",
+      "csapat": "MFB",
+      "d_170": 1,
+      "d_140": 2,
+      "do_100": 1,
+      "co_70": 2,
+      "extra_pont": 8
+    },
+    {
+      "nev": "Asztalán Teréz",
+      "csapat": "OTP 1",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 1,
+      "co_70": 0,
+      "extra_pont": 2
+    },
+    {
+      "nev": "Csala Nagy Ildikó",
+      "csapat": "MFB",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 2,
+      "co_70": 2,
+      "extra_pont": 8
+    },
+    {
+      "nev": "Bakondi Milán",
+      "csapat": "OTP 1",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 1,
+      "co_70": 0,
+      "extra_pont": 3
+    },
+    {
+      "nev": "Dolhai Zsolt",
+      "csapat": "MFB",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 2,
+      "co_70": 3,
+      "extra_pont": 7
+    },
+    {
+      "nev": "Kovács Erzsébet",
+      "csapat": "OTP 1",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 1
+    }
+  ]
+}
