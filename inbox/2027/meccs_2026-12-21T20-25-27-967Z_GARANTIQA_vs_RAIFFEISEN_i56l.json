@@ -1,0 +1,204 @@
+{
+  "forras": "web_scorer_501_merged_12",
+  "datum": "2027-01-15",
+  "szakasz": "alapszakasz",
+  "ag": null,
+  "fordulo": "5. Forduló",
+  "forduloNev": "5. Forduló",
+  "tipus": "alapszakasz",
+  "hazai_csapat": "GARANTIQA",
+  "vendeg_csapat": "RAIFFEISEN",
+  "papir_vegeredmeny": "1:11",
+  "osszes_leg": "3:22",
+  "reszmeccsek_szama": 12,
+  "meccsek": [
+    {
+      "reszmeccs_sorszam": 1,
+      "blokk": 1,
+      "hazai": "Beregi Gabriella",
+      "vendeg": "Balázs Tünde",
+      "eredmeny": "2:0",
+      "h_atlag": 62.4,
+      "v_atlag": 61.2,
+      "h_max_kiszallo": 112,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 2,
+      "blokk": 1,
+      "hazai": "Énekes Andrea",
+      "vendeg": "Kelemen Tamás",
+      "eredmeny": "0:2",
+      "h_atlag": 64.5,
+      "v_atlag": 67.7,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 77
+    },
+    {
+      "reszmeccs_sorszam": 3,
+      "blokk": 1,
+      "hazai": "Janisch Ádám",
+      "vendeg": "Kertész Krisztina",
+      "eredmeny": "0:2",
+      "h_atlag": 62.9,
+      "v_atlag": 60.7,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 75
+    },
+    {
+      "reszmeccs_sorszam": 4,
+      "blokk": 1,
+      "hazai": "Beregi Gabriella & Énekes Andrea",
+      "vendeg": "Balázs Tünde & Kelemen Tamás",
+      "eredmeny": "0:2",
+      "h_atlag": 66.2,
+      "v_atlag": 75.7,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 86
+    },
+    {
+      "reszmeccs_sorszam": 5,
+      "blokk": 2,
+      "hazai": "Énekes Andrea",
+      "vendeg": "Kertész Krisztina",
+      "eredmeny": "0:2",
+      "h_atlag": 60.2,
+      "v_atlag": 57.9,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 118
+    },
+    {
+      "reszmeccs_sorszam": 6,
+      "blokk": 2,
+      "hazai": "Janisch Ádám",
+      "vendeg": "Kelemen Tamás",
+      "eredmeny": "0:2",
+      "h_atlag": 60.1,
+      "v_atlag": 61.6,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 65
+    },
+    {
+      "reszmeccs_sorszam": 7,
+      "blokk": 2,
+      "hazai": "Beregi Gabriella",
+      "vendeg": "Balázs Tünde",
+      "eredmeny": "0:2",
+      "h_atlag": 63.3,
+      "v_atlag": 70.5,
+      "h_max_kiszallo": 63,
+      "v_max_kiszallo": 74
+    },
+    {
+      "reszmeccs_sorszam": 8,
+      "blokk": 2,
+      "hazai": "Énekes Andrea & Janisch Ádám",
+      "vendeg": "Kelemen Tamás & Kertész Krisztina",
+      "eredmeny": "1:2",
+      "h_atlag": 69.8,
+      "v_atlag": 59.4,
+      "h_max_kiszallo": 67,
+      "v_max_kiszallo": 106
+    },
+    {
+      "reszmeccs_sorszam": 9,
+      "blokk": 3,
+      "hazai": "Beregi Gabriella",
+      "vendeg": "Kertész Krisztina",
+      "eredmeny": "0:2",
+      "h_atlag": 60.9,
+      "v_atlag": 75.5,
+      "h_max_kiszallo": 72,
+      "v_max_kiszallo": 71
+    },
+    {
+      "reszmeccs_sorszam": 10,
+      "blokk": 3,
+      "hazai": "Janisch Ádám",
+      "vendeg": "Balázs Tünde",
+      "eredmeny": "0:2",
+      "h_atlag": 68.9,
+      "v_atlag": 55.7,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 101
+    },
+    {
+      "reszmeccs_sorszam": 11,
+      "blokk": 3,
+      "hazai": "Énekes Andrea",
+      "vendeg": "Kelemen Tamás",
+      "eredmeny": "0:2",
+      "h_atlag": 64.1,
+      "v_atlag": 61.1,
+      "h_max_kiszallo": 35,
+      "v_max_kiszallo": 79
+    },
+    {
+      "reszmeccs_sorszam": 12,
+      "blokk": 3,
+      "hazai": "Beregi Gabriella & Janisch Ádám",
+      "vendeg": "Balázs Tünde & Kertész Krisztina",
+      "eredmeny": "0:2",
+      "h_atlag": 58.5,
+      "v_atlag": 66.2,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 103
+    }
+  ],
+  "statisztikak": [
+    {
+      "nev": "Beregi Gabriella",
+      "csapat": "GARANTIQA",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 1,
+      "co_70": 0,
+      "extra_pont": 2
+    },
+    {
+      "nev": "Balázs Tünde",
+      "csapat": "RAIFFEISEN",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 2,
+      "co_70": 2,
+      "extra_pont": 6
+    },
+    {
+      "nev": "Énekes Andrea",
+      "csapat": "GARANTIQA",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 0
+    },
+    {
+      "nev": "Kelemen Tamás",
+      "csapat": "RAIFFEISEN",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 1,
+      "co_70": 3,
+      "extra_pont": 6
+    },
+    {
+      "nev": "Janisch Ádám",
+      "csapat": "GARANTIQA",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 1
+    },
+    {
+      "nev": "Kertész Krisztina",
+      "csapat": "RAIFFEISEN",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 3,
+      "co_70": 2,
+      "extra_pont": 9
+    }
+  ]
+}
