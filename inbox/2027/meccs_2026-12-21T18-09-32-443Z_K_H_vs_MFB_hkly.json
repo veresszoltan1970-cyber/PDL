@@ -1,0 +1,204 @@
+{
+  "forras": "web_scorer_501_merged_12",
+  "datum": "2027-01-15",
+  "szakasz": "alapszakasz",
+  "ag": null,
+  "fordulo": "8. Forduló",
+  "forduloNev": "8. Forduló",
+  "tipus": "alapszakasz",
+  "hazai_csapat": "K&H",
+  "vendeg_csapat": "MFB",
+  "papir_vegeredmeny": "2:10",
+  "osszes_leg": "7:21",
+  "reszmeccsek_szama": 12,
+  "meccsek": [
+    {
+      "reszmeccs_sorszam": 1,
+      "blokk": 1,
+      "hazai": "Bodnár András",
+      "vendeg": "Albrecht Balázs",
+      "eredmeny": "1:2",
+      "h_atlag": 60.2,
+      "v_atlag": 73.5,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 46
+    },
+    {
+      "reszmeccs_sorszam": 2,
+      "blokk": 1,
+      "hazai": "Fekete Barbara",
+      "vendeg": "Csala Nagy Ildikó",
+      "eredmeny": "0:2",
+      "h_atlag": 75.9,
+      "v_atlag": 67.7,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 106
+    },
+    {
+      "reszmeccs_sorszam": 3,
+      "blokk": 1,
+      "hazai": "Fülöp Ádám",
+      "vendeg": "Dolhai Zsolt",
+      "eredmeny": "1:2",
+      "h_atlag": 72.4,
+      "v_atlag": 73.9,
+      "h_max_kiszallo": 34,
+      "v_max_kiszallo": 97
+    },
+    {
+      "reszmeccs_sorszam": 4,
+      "blokk": 1,
+      "hazai": "Bodnár András & Fekete Barbara",
+      "vendeg": "Albrecht Balázs & Csala Nagy Ildikó",
+      "eredmeny": "0:2",
+      "h_atlag": 60.9,
+      "v_atlag": 64.4,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 76
+    },
+    {
+      "reszmeccs_sorszam": 5,
+      "blokk": 2,
+      "hazai": "Fekete Barbara",
+      "vendeg": "Dolhai Zsolt",
+      "eredmeny": "0:2",
+      "h_atlag": 70.4,
+      "v_atlag": 57,
+      "h_max_kiszallo": 39,
+      "v_max_kiszallo": 76
+    },
+    {
+      "reszmeccs_sorszam": 6,
+      "blokk": 2,
+      "hazai": "Fülöp Ádám",
+      "vendeg": "Csala Nagy Ildikó",
+      "eredmeny": "2:1",
+      "h_atlag": 66.6,
+      "v_atlag": 72.5,
+      "h_max_kiszallo": 84,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 7,
+      "blokk": 2,
+      "hazai": "Bodnár András",
+      "vendeg": "Albrecht Balázs",
+      "eredmeny": "0:2",
+      "h_atlag": 66.9,
+      "v_atlag": 75,
+      "h_max_kiszallo": 37,
+      "v_max_kiszallo": 113
+    },
+    {
+      "reszmeccs_sorszam": 8,
+      "blokk": 2,
+      "hazai": "Fekete Barbara & Fülöp Ádám",
+      "vendeg": "Csala Nagy Ildikó & Dolhai Zsolt",
+      "eredmeny": "0:2",
+      "h_atlag": 70.8,
+      "v_atlag": 64,
+      "h_max_kiszallo": 59,
+      "v_max_kiszallo": 63
+    },
+    {
+      "reszmeccs_sorszam": 9,
+      "blokk": 3,
+      "hazai": "Bodnár András",
+      "vendeg": "Dolhai Zsolt",
+      "eredmeny": "2:0",
+      "h_atlag": 70.9,
+      "v_atlag": 71.5,
+      "h_max_kiszallo": 90,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 10,
+      "blokk": 3,
+      "hazai": "Fülöp Ádám",
+      "vendeg": "Albrecht Balázs",
+      "eredmeny": "0:2",
+      "h_atlag": 74,
+      "v_atlag": 75.3,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 67
+    },
+    {
+      "reszmeccs_sorszam": 11,
+      "blokk": 3,
+      "hazai": "Fekete Barbara",
+      "vendeg": "Csala Nagy Ildikó",
+      "eredmeny": "1:2",
+      "h_atlag": 62.4,
+      "v_atlag": 75.3,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 43
+    },
+    {
+      "reszmeccs_sorszam": 12,
+      "blokk": 3,
+      "hazai": "Bodnár András & Fülöp Ádám",
+      "vendeg": "Albrecht Balázs & Dolhai Zsolt",
+      "eredmeny": "0:2",
+      "h_atlag": 66.1,
+      "v_atlag": 56.6,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 49
+    }
+  ],
+  "statisztikak": [
+    {
+      "nev": "Bodnár András",
+      "csapat": "K&H",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 0,
+      "co_70": 1,
+      "extra_pont": 3
+    },
+    {
+      "nev": "Albrecht Balázs",
+      "csapat": "MFB",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 1,
+      "co_70": 1,
+      "extra_pont": 5
+    },
+    {
+      "nev": "Fekete Barbara",
+      "csapat": "K&H",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 1
+    },
+    {
+      "nev": "Csala Nagy Ildikó",
+      "csapat": "MFB",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 1,
+      "co_70": 1,
+      "extra_pont": 5
+    },
+    {
+      "nev": "Fülöp Ádám",
+      "csapat": "K&H",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 0,
+      "co_70": 1,
+      "extra_pont": 3
+    },
+    {
+      "nev": "Dolhai Zsolt",
+      "csapat": "MFB",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 0,
+      "co_70": 2,
+      "extra_pont": 4
+    }
+  ]
+}
