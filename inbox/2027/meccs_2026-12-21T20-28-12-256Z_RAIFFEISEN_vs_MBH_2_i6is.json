@@ -1,0 +1,204 @@
+{
+  "forras": "web_scorer_501_merged_12",
+  "datum": "2027-01-15",
+  "szakasz": "alapszakasz",
+  "ag": null,
+  "fordulo": "10. Forduló",
+  "forduloNev": "10. Forduló",
+  "tipus": "alapszakasz",
+  "hazai_csapat": "RAIFFEISEN",
+  "vendeg_csapat": "MBH 2",
+  "papir_vegeredmeny": "7:5",
+  "osszes_leg": "17:12",
+  "reszmeccsek_szama": 12,
+  "meccsek": [
+    {
+      "reszmeccs_sorszam": 1,
+      "blokk": 1,
+      "hazai": "Balázs Tünde",
+      "vendeg": "Khotricza Tamás",
+      "eredmeny": "0:2",
+      "h_atlag": 71.3,
+      "v_atlag": 61.7,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 58
+    },
+    {
+      "reszmeccs_sorszam": 2,
+      "blokk": 1,
+      "hazai": "Kelemen Tamás",
+      "vendeg": "Kissné Kovács Ildikó",
+      "eredmeny": "2:1",
+      "h_atlag": 64.4,
+      "v_atlag": 57.1,
+      "h_max_kiszallo": 57,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 3,
+      "blokk": 1,
+      "hazai": "Kertész Krisztina",
+      "vendeg": "Szász Tamás",
+      "eredmeny": "0:2",
+      "h_atlag": 56.7,
+      "v_atlag": 62.2,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 95
+    },
+    {
+      "reszmeccs_sorszam": 4,
+      "blokk": 1,
+      "hazai": "Balázs Tünde & Kelemen Tamás",
+      "vendeg": "Khotricza Tamás & Kissné Kovács Ildikó",
+      "eredmeny": "2:0",
+      "h_atlag": 67.2,
+      "v_atlag": 70.6,
+      "h_max_kiszallo": 107,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 5,
+      "blokk": 2,
+      "hazai": "Kelemen Tamás",
+      "vendeg": "Szász Tamás",
+      "eredmeny": "2:0",
+      "h_atlag": 74.3,
+      "v_atlag": 70.6,
+      "h_max_kiszallo": 78,
+      "v_max_kiszallo": 47
+    },
+    {
+      "reszmeccs_sorszam": 6,
+      "blokk": 2,
+      "hazai": "Kertész Krisztina",
+      "vendeg": "Kissné Kovács Ildikó",
+      "eredmeny": "1:2",
+      "h_atlag": 59.7,
+      "v_atlag": 59.4,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 57
+    },
+    {
+      "reszmeccs_sorszam": 7,
+      "blokk": 2,
+      "hazai": "Balázs Tünde",
+      "vendeg": "Khotricza Tamás",
+      "eredmeny": "2:0",
+      "h_atlag": 65.3,
+      "v_atlag": 60.8,
+      "h_max_kiszallo": 80,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 8,
+      "blokk": 2,
+      "hazai": "Kelemen Tamás & Kertész Krisztina",
+      "vendeg": "Kissné Kovács Ildikó & Szász Tamás",
+      "eredmeny": "2:0",
+      "h_atlag": 63,
+      "v_atlag": 73.9,
+      "h_max_kiszallo": 43,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 9,
+      "blokk": 3,
+      "hazai": "Balázs Tünde",
+      "vendeg": "Szász Tamás",
+      "eredmeny": "1:2",
+      "h_atlag": 72.1,
+      "v_atlag": 62.4,
+      "h_max_kiszallo": 40,
+      "v_max_kiszallo": 41
+    },
+    {
+      "reszmeccs_sorszam": 10,
+      "blokk": 3,
+      "hazai": "Kertész Krisztina",
+      "vendeg": "Khotricza Tamás",
+      "eredmeny": "2:1",
+      "h_atlag": 67.2,
+      "v_atlag": 64.9,
+      "h_max_kiszallo": 84,
+      "v_max_kiszallo": 58
+    },
+    {
+      "reszmeccs_sorszam": 11,
+      "blokk": 3,
+      "hazai": "Kelemen Tamás",
+      "vendeg": "Kissné Kovács Ildikó",
+      "eredmeny": "1:2",
+      "h_atlag": 56.7,
+      "v_atlag": 59.1,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 85
+    },
+    {
+      "reszmeccs_sorszam": 12,
+      "blokk": 3,
+      "hazai": "Balázs Tünde & Kertész Krisztina",
+      "vendeg": "Khotricza Tamás & Szász Tamás",
+      "eredmeny": "2:0",
+      "h_atlag": 68,
+      "v_atlag": 60.2,
+      "h_max_kiszallo": 42,
+      "v_max_kiszallo": 0
+    }
+  ],
+  "statisztikak": [
+    {
+      "nev": "Balázs Tünde",
+      "csapat": "RAIFFEISEN",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 1,
+      "co_70": 1,
+      "extra_pont": 4
+    },
+    {
+      "nev": "Khotricza Tamás",
+      "csapat": "MBH 2",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 0
+    },
+    {
+      "nev": "Kelemen Tamás",
+      "csapat": "RAIFFEISEN",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 1,
+      "co_70": 1,
+      "extra_pont": 4
+    },
+    {
+      "nev": "Kissné Kovács Ildikó",
+      "csapat": "MBH 2",
+      "d_170": 0,
+      "d_140": 3,
+      "do_100": 0,
+      "co_70": 1,
+      "extra_pont": 4
+    },
+    {
+      "nev": "Kertész Krisztina",
+      "csapat": "RAIFFEISEN",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 0,
+      "co_70": 1,
+      "extra_pont": 2
+    },
+    {
+      "nev": "Szász Tamás",
+      "csapat": "MBH 2",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 0,
+      "co_70": 1,
+      "extra_pont": 2
+    }
+  ]
+}
