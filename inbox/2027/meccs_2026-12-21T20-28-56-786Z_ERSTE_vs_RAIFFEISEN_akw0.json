@@ -1,0 +1,204 @@
+{
+  "forras": "web_scorer_501_merged_12",
+  "datum": "2027-01-15",
+  "szakasz": "alapszakasz",
+  "ag": null,
+  "fordulo": "12. Forduló",
+  "forduloNev": "12. Forduló",
+  "tipus": "alapszakasz",
+  "hazai_csapat": "ERSTE",
+  "vendeg_csapat": "RAIFFEISEN",
+  "papir_vegeredmeny": "0:12",
+  "osszes_leg": "3:24",
+  "reszmeccsek_szama": 12,
+  "meccsek": [
+    {
+      "reszmeccs_sorszam": 1,
+      "blokk": 1,
+      "hazai": "Beregszászi Brigitta",
+      "vendeg": "Balázs Tünde",
+      "eredmeny": "0:2",
+      "h_atlag": 65,
+      "v_atlag": 64.9,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 45
+    },
+    {
+      "reszmeccs_sorszam": 2,
+      "blokk": 1,
+      "hazai": "Bruzsik Nikolett Triniti",
+      "vendeg": "Kelemen Tamás",
+      "eredmeny": "0:2",
+      "h_atlag": 69.4,
+      "v_atlag": 68.5,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 92
+    },
+    {
+      "reszmeccs_sorszam": 3,
+      "blokk": 1,
+      "hazai": "Csík Balázs",
+      "vendeg": "Kertész Krisztina",
+      "eredmeny": "1:2",
+      "h_atlag": 65.8,
+      "v_atlag": 67.8,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 106
+    },
+    {
+      "reszmeccs_sorszam": 4,
+      "blokk": 1,
+      "hazai": "Beregszászi Brigitta & Bruzsik Nikolett Triniti",
+      "vendeg": "Balázs Tünde & Kelemen Tamás",
+      "eredmeny": "0:2",
+      "h_atlag": 65.9,
+      "v_atlag": 59.2,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 85
+    },
+    {
+      "reszmeccs_sorszam": 5,
+      "blokk": 2,
+      "hazai": "Bruzsik Nikolett Triniti",
+      "vendeg": "Kertész Krisztina",
+      "eredmeny": "0:2",
+      "h_atlag": 58.8,
+      "v_atlag": 54.2,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 43
+    },
+    {
+      "reszmeccs_sorszam": 6,
+      "blokk": 2,
+      "hazai": "Csík Balázs",
+      "vendeg": "Kelemen Tamás",
+      "eredmeny": "0:2",
+      "h_atlag": 67,
+      "v_atlag": 61.5,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 113
+    },
+    {
+      "reszmeccs_sorszam": 7,
+      "blokk": 2,
+      "hazai": "Beregszászi Brigitta",
+      "vendeg": "Balázs Tünde",
+      "eredmeny": "0:2",
+      "h_atlag": 59.7,
+      "v_atlag": 66.4,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 72
+    },
+    {
+      "reszmeccs_sorszam": 8,
+      "blokk": 2,
+      "hazai": "Bruzsik Nikolett Triniti & Csík Balázs",
+      "vendeg": "Kelemen Tamás & Kertész Krisztina",
+      "eredmeny": "1:2",
+      "h_atlag": 68.8,
+      "v_atlag": 74,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 119
+    },
+    {
+      "reszmeccs_sorszam": 9,
+      "blokk": 3,
+      "hazai": "Beregszászi Brigitta",
+      "vendeg": "Kertész Krisztina",
+      "eredmeny": "0:2",
+      "h_atlag": 61.1,
+      "v_atlag": 58.6,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 74
+    },
+    {
+      "reszmeccs_sorszam": 10,
+      "blokk": 3,
+      "hazai": "Csík Balázs",
+      "vendeg": "Balázs Tünde",
+      "eredmeny": "1:2",
+      "h_atlag": 69.1,
+      "v_atlag": 69.6,
+      "h_max_kiszallo": 54,
+      "v_max_kiszallo": 90
+    },
+    {
+      "reszmeccs_sorszam": 11,
+      "blokk": 3,
+      "hazai": "Bruzsik Nikolett Triniti",
+      "vendeg": "Kelemen Tamás",
+      "eredmeny": "0:2",
+      "h_atlag": 74.2,
+      "v_atlag": 66.1,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 111
+    },
+    {
+      "reszmeccs_sorszam": 12,
+      "blokk": 3,
+      "hazai": "Beregszászi Brigitta & Csík Balázs",
+      "vendeg": "Balázs Tünde & Kertész Krisztina",
+      "eredmeny": "0:2",
+      "h_atlag": 60,
+      "v_atlag": 55.3,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 47
+    }
+  ],
+  "statisztikak": [
+    {
+      "nev": "Beregszászi Brigitta",
+      "csapat": "ERSTE",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 0
+    },
+    {
+      "nev": "Balázs Tünde",
+      "csapat": "RAIFFEISEN",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 0,
+      "co_70": 3,
+      "extra_pont": 5
+    },
+    {
+      "nev": "Bruzsik Nikolett Triniti",
+      "csapat": "ERSTE",
+      "d_170": 0,
+      "d_140": 3,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 3
+    },
+    {
+      "nev": "Kelemen Tamás",
+      "csapat": "RAIFFEISEN",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 3,
+      "co_70": 2,
+      "extra_pont": 10
+    },
+    {
+      "nev": "Csík Balázs",
+      "csapat": "ERSTE",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 1
+    },
+    {
+      "nev": "Kertész Krisztina",
+      "csapat": "RAIFFEISEN",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 2,
+      "co_70": 1,
+      "extra_pont": 6
+    }
+  ]
+}
