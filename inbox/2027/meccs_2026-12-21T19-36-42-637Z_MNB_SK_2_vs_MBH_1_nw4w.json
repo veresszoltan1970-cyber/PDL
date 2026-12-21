@@ -1,0 +1,49 @@
+{
+  "forras": "web_scorer_501_merged_12",
+  "datum": "2027-01-15",
+  "szakasz": "alapszakasz",
+  "ag": null,
+  "fordulo": "2. Forduló",
+  "forduloNev": "2. Forduló",
+  "tipus": "alapszakasz",
+  "hazai_csapat": "MNB SK 2",
+  "vendeg_csapat": "MBH 1",
+  "papir_vegeredmeny": "1:0",
+  "osszes_leg": "2:0",
+  "reszmeccsek_szama": 1,
+  "meccsek": [
+    {
+      "reszmeccs_sorszam": 1,
+      "blokk": 1,
+      "hazai": "Gyarmati Adrienne",
+      "vendeg": "Kovács Dániel",
+      "eredmeny": "2:0",
+      "h_atlag": 115.62,
+      "v_atlag": 106.25,
+      "h_max_kiszallo": 103,
+      "v_max_kiszallo": 0
+    }
+  ],
+  "statisztikak": [
+    {
+      "nev": "Gyarmati Adrienne",
+      "csapat": "MNB SK 2",
+      "d_170": 0,
+      "d_140": 4,
+      "do_100": 1,
+      "co_70": 1,
+      "extra_pont": 7
+    },
+    {
+      "nev": "Kovács Dániel",
+      "csapat": "MBH 1",
+      "d_170": 0,
+      "d_140": 6,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 6
+    }
+  ],
+  "nem_nevezett_jatekosok": [],
+  "figyelmeztetesek": []
+}
