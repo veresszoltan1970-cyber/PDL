@@ -1,0 +1,204 @@
+{
+  "forras": "web_scorer_501_merged_12",
+  "datum": "2027-01-15",
+  "szakasz": "rajatszas",
+  "ag": "felso",
+  "fordulo": "Rájátszás - 3. Forduló (Felsőház)",
+  "forduloNev": "Rájátszás - 3. Forduló (Felsőház) (Felső ág)",
+  "tipus": "rajatszas_felso",
+  "hazai_csapat": "OTP 1",
+  "vendeg_csapat": "MNB SK 1",
+  "papir_vegeredmeny": "12:0",
+  "osszes_leg": "24:5",
+  "reszmeccsek_szama": 12,
+  "meccsek": [
+    {
+      "reszmeccs_sorszam": 1,
+      "blokk": 1,
+      "hazai": "Asztalán Teréz",
+      "vendeg": "Csjernyik István",
+      "eredmeny": "2:0",
+      "h_atlag": 64.8,
+      "v_atlag": 60.4,
+      "h_max_kiszallo": 60,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 2,
+      "blokk": 1,
+      "hazai": "Bakondi Milán",
+      "vendeg": "Katona József",
+      "eredmeny": "2:0",
+      "h_atlag": 72.5,
+      "v_atlag": 73.2,
+      "h_max_kiszallo": 111,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 3,
+      "blokk": 1,
+      "hazai": "Kovács Erzsébet",
+      "vendeg": "Nágel Balázs",
+      "eredmeny": "2:1",
+      "h_atlag": 75.1,
+      "v_atlag": 62,
+      "h_max_kiszallo": 43,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 4,
+      "blokk": 1,
+      "hazai": "Asztalán Teréz & Bakondi Milán",
+      "vendeg": "Csjernyik István & Katona József",
+      "eredmeny": "2:0",
+      "h_atlag": 73.3,
+      "v_atlag": 67.3,
+      "h_max_kiszallo": 75,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 5,
+      "blokk": 2,
+      "hazai": "Bakondi Milán",
+      "vendeg": "Nágel Balázs",
+      "eredmeny": "2:1",
+      "h_atlag": 65.6,
+      "v_atlag": 65.2,
+      "h_max_kiszallo": 99,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 6,
+      "blokk": 2,
+      "hazai": "Kovács Erzsébet",
+      "vendeg": "Katona József",
+      "eredmeny": "2:0",
+      "h_atlag": 57,
+      "v_atlag": 62,
+      "h_max_kiszallo": 85,
+      "v_max_kiszallo": 75
+    },
+    {
+      "reszmeccs_sorszam": 7,
+      "blokk": 2,
+      "hazai": "Asztalán Teréz",
+      "vendeg": "Csjernyik István",
+      "eredmeny": "2:0",
+      "h_atlag": 61.9,
+      "v_atlag": 57.5,
+      "h_max_kiszallo": 99,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 8,
+      "blokk": 2,
+      "hazai": "Bakondi Milán & Kovács Erzsébet",
+      "vendeg": "Katona József & Nágel Balázs",
+      "eredmeny": "2:0",
+      "h_atlag": 56.2,
+      "v_atlag": 73,
+      "h_max_kiszallo": 78,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 9,
+      "blokk": 3,
+      "hazai": "Asztalán Teréz",
+      "vendeg": "Nágel Balázs",
+      "eredmeny": "2:1",
+      "h_atlag": 58.8,
+      "v_atlag": 75.1,
+      "h_max_kiszallo": 48,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 10,
+      "blokk": 3,
+      "hazai": "Kovács Erzsébet",
+      "vendeg": "Csjernyik István",
+      "eredmeny": "2:1",
+      "h_atlag": 60.8,
+      "v_atlag": 58.6,
+      "h_max_kiszallo": 71,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 11,
+      "blokk": 3,
+      "hazai": "Bakondi Milán",
+      "vendeg": "Katona József",
+      "eredmeny": "2:1",
+      "h_atlag": 75.2,
+      "v_atlag": 69.4,
+      "h_max_kiszallo": 50,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 12,
+      "blokk": 3,
+      "hazai": "Asztalán Teréz & Kovács Erzsébet",
+      "vendeg": "Csjernyik István & Nágel Balázs",
+      "eredmeny": "2:0",
+      "h_atlag": 62.2,
+      "v_atlag": 63.4,
+      "h_max_kiszallo": 92,
+      "v_max_kiszallo": 0
+    }
+  ],
+  "statisztikak": [
+    {
+      "nev": "Asztalán Teréz",
+      "csapat": "OTP 1",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 0,
+      "co_70": 3,
+      "extra_pont": 4
+    },
+    {
+      "nev": "Csjernyik István",
+      "csapat": "MNB SK 1",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 2
+    },
+    {
+      "nev": "Bakondi Milán",
+      "csapat": "OTP 1",
+      "d_170": 0,
+      "d_140": 4,
+      "do_100": 1,
+      "co_70": 3,
+      "extra_pont": 9
+    },
+    {
+      "nev": "Katona József",
+      "csapat": "MNB SK 1",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 1
+    },
+    {
+      "nev": "Kovács Erzsébet",
+      "csapat": "OTP 1",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 0,
+      "co_70": 4,
+      "extra_pont": 6
+    },
+    {
+      "nev": "Nágel Balázs",
+      "csapat": "MNB SK 1",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 2
+    }
+  ]
+}
