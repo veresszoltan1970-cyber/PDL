@@ -1,0 +1,204 @@
+{
+  "forras": "web_scorer_501_merged_12",
+  "datum": "2027-01-15",
+  "szakasz": "rajatszas",
+  "ag": "also",
+  "fordulo": "Rájátszás - 4. Forduló (Alsóház)",
+  "forduloNev": "Rájátszás - 4. Forduló (Alsóház) (Alsó ág)",
+  "tipus": "rajatszas_also",
+  "hazai_csapat": "K&H",
+  "vendeg_csapat": "COFIDIS",
+  "papir_vegeredmeny": "1:11",
+  "osszes_leg": "6:22",
+  "reszmeccsek_szama": 12,
+  "meccsek": [
+    {
+      "reszmeccs_sorszam": 1,
+      "blokk": 1,
+      "hazai": "Bodnár András",
+      "vendeg": "Abai Sándor",
+      "eredmeny": "0:2",
+      "h_atlag": 60.6,
+      "v_atlag": 63.2,
+      "h_max_kiszallo": 60,
+      "v_max_kiszallo": 87
+    },
+    {
+      "reszmeccs_sorszam": 2,
+      "blokk": 1,
+      "hazai": "Fekete Barbara",
+      "vendeg": "Bányainé Kocsis Mariann",
+      "eredmeny": "0:2",
+      "h_atlag": 58.8,
+      "v_atlag": 58.9,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 96
+    },
+    {
+      "reszmeccs_sorszam": 3,
+      "blokk": 1,
+      "hazai": "Fülöp Ádám",
+      "vendeg": "Baranyai Nagy Erzsébet",
+      "eredmeny": "0:2",
+      "h_atlag": 75.6,
+      "v_atlag": 54.2,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 93
+    },
+    {
+      "reszmeccs_sorszam": 4,
+      "blokk": 1,
+      "hazai": "Bodnár András & Fekete Barbara",
+      "vendeg": "Abai Sándor & Bányainé Kocsis Mariann",
+      "eredmeny": "1:2",
+      "h_atlag": 63.3,
+      "v_atlag": 73.9,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 106
+    },
+    {
+      "reszmeccs_sorszam": 5,
+      "blokk": 2,
+      "hazai": "Fekete Barbara",
+      "vendeg": "Baranyai Nagy Erzsébet",
+      "eredmeny": "1:2",
+      "h_atlag": 73.7,
+      "v_atlag": 59.3,
+      "h_max_kiszallo": 35,
+      "v_max_kiszallo": 83
+    },
+    {
+      "reszmeccs_sorszam": 6,
+      "blokk": 2,
+      "hazai": "Fülöp Ádám",
+      "vendeg": "Bányainé Kocsis Mariann",
+      "eredmeny": "2:0",
+      "h_atlag": 57.5,
+      "v_atlag": 69.9,
+      "h_max_kiszallo": 100,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 7,
+      "blokk": 2,
+      "hazai": "Bodnár András",
+      "vendeg": "Abai Sándor",
+      "eredmeny": "0:2",
+      "h_atlag": 71.5,
+      "v_atlag": 61.3,
+      "h_max_kiszallo": 37,
+      "v_max_kiszallo": 83
+    },
+    {
+      "reszmeccs_sorszam": 8,
+      "blokk": 2,
+      "hazai": "Fekete Barbara & Fülöp Ádám",
+      "vendeg": "Bányainé Kocsis Mariann & Baranyai Nagy Erzsébet",
+      "eredmeny": "0:2",
+      "h_atlag": 63.2,
+      "v_atlag": 73.9,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 64
+    },
+    {
+      "reszmeccs_sorszam": 9,
+      "blokk": 3,
+      "hazai": "Bodnár András",
+      "vendeg": "Baranyai Nagy Erzsébet",
+      "eredmeny": "1:2",
+      "h_atlag": 58.8,
+      "v_atlag": 62.2,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 68
+    },
+    {
+      "reszmeccs_sorszam": 10,
+      "blokk": 3,
+      "hazai": "Fülöp Ádám",
+      "vendeg": "Abai Sándor",
+      "eredmeny": "0:2",
+      "h_atlag": 74.1,
+      "v_atlag": 72.6,
+      "h_max_kiszallo": 76,
+      "v_max_kiszallo": 108
+    },
+    {
+      "reszmeccs_sorszam": 11,
+      "blokk": 3,
+      "hazai": "Fekete Barbara",
+      "vendeg": "Bányainé Kocsis Mariann",
+      "eredmeny": "1:2",
+      "h_atlag": 61.8,
+      "v_atlag": 63.6,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 72
+    },
+    {
+      "reszmeccs_sorszam": 12,
+      "blokk": 3,
+      "hazai": "Bodnár András & Fülöp Ádám",
+      "vendeg": "Abai Sándor & Baranyai Nagy Erzsébet",
+      "eredmeny": "0:2",
+      "h_atlag": 71.3,
+      "v_atlag": 67.2,
+      "h_max_kiszallo": 59,
+      "v_max_kiszallo": 51
+    }
+  ],
+  "statisztikak": [
+    {
+      "nev": "Bodnár András",
+      "csapat": "K&H",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 2
+    },
+    {
+      "nev": "Abai Sándor",
+      "csapat": "COFIDIS",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 2,
+      "co_70": 2,
+      "extra_pont": 8
+    },
+    {
+      "nev": "Fekete Barbara",
+      "csapat": "K&H",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 1
+    },
+    {
+      "nev": "Bányainé Kocsis Mariann",
+      "csapat": "COFIDIS",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 1,
+      "co_70": 2,
+      "extra_pont": 5
+    },
+    {
+      "nev": "Fülöp Ádám",
+      "csapat": "K&H",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 1,
+      "co_70": 0,
+      "extra_pont": 2
+    },
+    {
+      "nev": "Baranyai Nagy Erzsébet",
+      "csapat": "COFIDIS",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 0,
+      "co_70": 2,
+      "extra_pont": 2
+    }
+  ]
+}
