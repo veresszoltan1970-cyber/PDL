@@ -1,0 +1,78 @@
+{
+  "forras": "web_scorer_501_merged_12",
+  "datum": "2027-01-15",
+  "szakasz": "alapszakasz",
+  "ag": null,
+  "fordulo": "1. Forduló",
+  "forduloNev": "1. Forduló",
+  "tipus": "alapszakasz",
+  "hazai_csapat": "OTP 1",
+  "vendeg_csapat": "OTP 2",
+  "papir_vegeredmeny": "1:1",
+  "osszes_leg": "2:2",
+  "reszmeccsek_szama": 2,
+  "meccsek": [
+    {
+      "reszmeccs_sorszam": 1,
+      "blokk": 1,
+      "hazai": "Asztalán Teréz",
+      "vendeg": "Bárdos Boglárka",
+      "eredmeny": "0:2",
+      "h_atlag": 6.5,
+      "v_atlag": 6.5,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 2,
+      "blokk": 1,
+      "hazai": "Bakondi Milán",
+      "vendeg": "Benkő Lajos",
+      "eredmeny": "2:0",
+      "h_atlag": 10,
+      "v_atlag": 5,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 0
+    }
+  ],
+  "statisztikak": [
+    {
+      "nev": "Asztalán Teréz",
+      "csapat": "OTP 1",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 0
+    },
+    {
+      "nev": "Bárdos Boglárka",
+      "csapat": "OTP 2",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 0
+    },
+    {
+      "nev": "Bakondi Milán",
+      "csapat": "OTP 1",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 0
+    },
+    {
+      "nev": "Benkő Lajos",
+      "csapat": "OTP 2",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 0
+    }
+  ],
+  "nem_nevezett_jatekosok": [],
+  "figyelmeztetesek": []
+}
