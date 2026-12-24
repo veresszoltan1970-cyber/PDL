@@ -1,9 +1,9 @@
 [
   {
-  "tipus": "szabalyzat",
-  "url": "https://raw.githubusercontent.com/veresszoltan1970-cyber/PDL2/main/PDL%20versenykiiras%20es%20szabalykonyv%202027.pdf",
-  "nev": "Szabálykönyv"
-}, 
+    "tipus": "szabalyzat",
+    "url": "https://raw.githubusercontent.com/veresszoltan1970-cyber/PDL2/main/PDL%20versenykiiras%20es%20szabalykonyv%202027.pdf",
+    "nev": "Szabálykönyv"
+  },
   {
     "tipus": "naptar",
     "leiras": "A bajnoksag teljes menetrendje es idopontjai",
@@ -96,6 +96,36 @@
     "fordulo": 13,
     "nev": "13. Fordulo",
     "url": "https://raw.githubusercontent.com/veresszoltan1970-cyber/PDL/main/2027/fordulo13.json"
+  },
+  {
+    "tipus": "rajatszas",
+    "fordulo": 1,
+    "nev": "Rájátszás 1.",
+    "url": "https://raw.githubusercontent.com/veresszoltan1970-cyber/PDL/main/2027/rajatszas_01.json"
+  },
+  {
+    "tipus": "rajatszas",
+    "fordulo": 2,
+    "nev": "Rájátszás 2.",
+    "url": "https://raw.githubusercontent.com/veresszoltan1970-cyber/PDL/main/2027/rajatszas_02.json"
+  },
+  {
+    "tipus": "rajatszas",
+    "fordulo": 3,
+    "nev": "Rájátszás 3.",
+    "url": "https://raw.githubusercontent.com/veresszoltan1970-cyber/PDL/main/2027/rajatszas_03.json"
+  },
+  {
+    "tipus": "rajatszas",
+    "fordulo": 4,
+    "nev": "Rájátszás 4.",
+    "url": "https://raw.githubusercontent.com/veresszoltan1970-cyber/PDL/main/2027/rajatszas_04.json"
+  },
+  {
+    "tipus": "rajatszas",
+    "fordulo": 5,
+    "nev": "Rájátszás 5.",
+    "url": "https://raw.githubusercontent.com/veresszoltan1970-cyber/PDL/main/2027/rajatszas_05.json"
   },
   {
     "tipus": "rajatszas_felso",
