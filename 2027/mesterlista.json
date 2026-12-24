@@ -1,10 +1,5 @@
 [
   {
-    "tipus": "szabalyzat",
-    "url": "https://raw.githubusercontent.com/veresszoltan1970-cyber/PDL2/main/PDL%20versenykiiras%20es%20szabalykonyv%202027.pdf",
-    "nev": "Szabálykönyv"
-  },
-  {
     "tipus": "naptar",
     "leiras": "A bajnoksag teljes menetrendje es idopontjai",
     "url": "https://raw.githubusercontent.com/veresszoltan1970-cyber/PDL/main/2027/naptar.json"
