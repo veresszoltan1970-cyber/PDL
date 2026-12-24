@@ -20,6 +20,17 @@
         "v_atlag": 6.5,
         "h_max_kiszallo": 0,
         "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 2,
+        "blokk": 1,
+        "hazai": "Bakondi Milán",
+        "vendeg": "Benkő Lajos",
+        "eredmeny": "2:0",
+        "h_atlag": 10,
+        "v_atlag": 5,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 0
       }
     ],
     "statisztikak": [
@@ -40,10 +51,28 @@
         "do_100": 0,
         "co_70": 0,
         "extra_pont": 0
+      },
+      {
+        "nev": "Bakondi Milán",
+        "csapat": "OTP 1",
+        "d_170": 0,
+        "d_140": 0,
+        "do_100": 0,
+        "co_70": 0,
+        "extra_pont": 0
+      },
+      {
+        "nev": "Benkő Lajos",
+        "csapat": "OTP 2",
+        "d_170": 0,
+        "d_140": 0,
+        "do_100": 0,
+        "co_70": 0,
+        "extra_pont": 0
       }
     ],
-    "papir_vegeredmeny": "0:1",
-    "osszes_leg": "0:2",
-    "reszmeccsek_szama": 1
+    "papir_vegeredmeny": "1:1",
+    "osszes_leg": "2:2",
+    "reszmeccsek_szama": 2
   }
 ]
