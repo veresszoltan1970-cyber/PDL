@@ -340,6 +340,17 @@
         "v_atlag": 5.5,
         "h_max_kiszallo": 0,
         "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 8,
+        "blokk": 2,
+        "hazai": "Kissné Kovács Ildikó & Szász Tamás",
+        "vendeg": "Janisch Ádám & Kovács István",
+        "eredmeny": "2:0",
+        "h_atlag": 96.97,
+        "v_atlag": 80.3,
+        "h_max_kiszallo": 105,
+        "v_max_kiszallo": 0
       }
     ],
     "statisztikak": [
@@ -364,11 +375,11 @@
       {
         "nev": "Kissné Kovács Ildikó",
         "csapat": "MBH 2",
-        "d_170": 0,
+        "d_170": 1,
         "d_140": 0,
         "do_100": 0,
         "co_70": 0,
-        "extra_pont": 0
+        "extra_pont": 2
       },
       {
         "nev": "Janisch Ádám",
@@ -378,10 +389,28 @@
         "do_100": 0,
         "co_70": 0,
         "extra_pont": 0
+      },
+      {
+        "nev": "Szász Tamás",
+        "csapat": "MBH 2",
+        "d_170": 0,
+        "d_140": 0,
+        "do_100": 1,
+        "co_70": 0,
+        "extra_pont": 2
+      },
+      {
+        "nev": "Kovács István",
+        "csapat": "GARANTIQA",
+        "d_170": 0,
+        "d_140": 0,
+        "do_100": 0,
+        "co_70": 0,
+        "extra_pont": 0
       }
     ],
-    "papir_vegeredmeny": "1:1",
-    "osszes_leg": "2:2",
-    "reszmeccsek_szama": 2
+    "papir_vegeredmeny": "2:1",
+    "osszes_leg": "4:2",
+    "reszmeccsek_szama": 3
   }
 ]
