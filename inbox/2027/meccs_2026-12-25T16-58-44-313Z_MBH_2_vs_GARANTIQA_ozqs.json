@@ -1,0 +1,78 @@
+{
+  "forras": "web_scorer_501_merged_12",
+  "datum": "2027-01-15",
+  "szakasz": "alapszakasz",
+  "ag": null,
+  "fordulo": "3. Forduló",
+  "forduloNev": "3. Forduló",
+  "tipus": "alapszakasz",
+  "hazai_csapat": "MBH 2",
+  "vendeg_csapat": "GARANTIQA",
+  "papir_vegeredmeny": "1:1",
+  "osszes_leg": "2:2",
+  "reszmeccsek_szama": 2,
+  "meccsek": [
+    {
+      "reszmeccs_sorszam": 1,
+      "blokk": 1,
+      "hazai": "Khotricza Tamás",
+      "vendeg": "Beregi Gabriella",
+      "eredmeny": "2:0",
+      "h_atlag": 5,
+      "v_atlag": 1.5,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 4,
+      "blokk": 1,
+      "hazai": "Khotricza Tamás & Kissné Kovács Ildikó",
+      "vendeg": "Beregi Gabriella & Janisch Ádám",
+      "eredmeny": "0:2",
+      "h_atlag": 8.5,
+      "v_atlag": 5.5,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 0
+    }
+  ],
+  "statisztikak": [
+    {
+      "nev": "Khotricza Tamás",
+      "csapat": "MBH 2",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 0
+    },
+    {
+      "nev": "Beregi Gabriella",
+      "csapat": "GARANTIQA",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 0
+    },
+    {
+      "nev": "Kissné Kovács Ildikó",
+      "csapat": "MBH 2",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 0
+    },
+    {
+      "nev": "Janisch Ádám",
+      "csapat": "GARANTIQA",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 0
+    }
+  ],
+  "nem_nevezett_jatekosok": [],
+  "figyelmeztetesek": []
+}
