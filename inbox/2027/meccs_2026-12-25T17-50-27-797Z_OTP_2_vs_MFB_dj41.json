@@ -1,0 +1,67 @@
+{
+  "forras": "web_scorer_501_merged_12",
+  "datum": "2027-01-15",
+  "szakasz": "alapszakasz",
+  "ag": null,
+  "fordulo": "3. Forduló",
+  "forduloNev": "3. Forduló",
+  "tipus": "alapszakasz",
+  "hazai_csapat": "OTP 2",
+  "vendeg_csapat": "MFB",
+  "papir_vegeredmeny": "0:1",
+  "osszes_leg": "0:2",
+  "reszmeccsek_szama": 1,
+  "meccsek": [
+    {
+      "reszmeccs_sorszam": 4,
+      "blokk": 1,
+      "hazai": "Konkoly Zsuzsanna & Csák Márton",
+      "vendeg": "Papp Ágnes & Peha Roland",
+      "eredmeny": "0:2",
+      "h_atlag": 84.3,
+      "v_atlag": 91.09,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 156
+    }
+  ],
+  "statisztikak": [
+    {
+      "nev": "Konkoly Zsuzsanna",
+      "csapat": "OTP 2",
+      "d_170": 1,
+      "d_140": 0,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 2
+    },
+    {
+      "nev": "Csák Márton",
+      "csapat": "OTP 2",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 0
+    },
+    {
+      "nev": "Papp Ágnes",
+      "csapat": "MFB",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 1
+    },
+    {
+      "nev": "Peha Roland",
+      "csapat": "MFB",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 2,
+      "co_70": 0,
+      "extra_pont": 5
+    }
+  ],
+  "nem_nevezett_jatekosok": [],
+  "figyelmeztetesek": []
+}
