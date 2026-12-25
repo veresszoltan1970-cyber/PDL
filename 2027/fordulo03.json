@@ -235,6 +235,17 @@
         "v_atlag": 88.41,
         "h_max_kiszallo": 0,
         "v_max_kiszallo": 70
+      },
+      {
+        "reszmeccs_sorszam": 12,
+        "blokk": 3,
+        "hazai": "Csibor László & Szabó Katalin",
+        "vendeg": "Bruzsik Nikolett Triniti & Könnyű János",
+        "eredmeny": "0:2",
+        "h_atlag": 72.82,
+        "v_atlag": 88.41,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 99
       }
     ],
     "statisztikak": [
@@ -250,11 +261,11 @@
       {
         "nev": "Bruzsik Nikolett Triniti",
         "csapat": "ERSTE",
-        "d_170": 1,
+        "d_170": 2,
         "d_140": 6,
         "do_100": 1,
-        "co_70": 2,
-        "extra_pont": 12
+        "co_70": 3,
+        "extra_pont": 15
       },
       {
         "nev": "Kamarás Róbert",
@@ -273,10 +284,28 @@
         "do_100": 0,
         "co_70": 1,
         "extra_pont": 3
+      },
+      {
+        "nev": "Szabó Katalin",
+        "csapat": "MBH 1",
+        "d_170": 0,
+        "d_140": 0,
+        "do_100": 0,
+        "co_70": 0,
+        "extra_pont": 0
+      },
+      {
+        "nev": "Könnyű János",
+        "csapat": "ERSTE",
+        "d_170": 1,
+        "d_140": 0,
+        "do_100": 0,
+        "co_70": 1,
+        "extra_pont": 3
       }
     ],
-    "papir_vegeredmeny": "0:2",
-    "osszes_leg": "0:4",
-    "reszmeccsek_szama": 2
+    "papir_vegeredmeny": "0:3",
+    "osszes_leg": "0:6",
+    "reszmeccsek_szama": 3
   }
 ]
