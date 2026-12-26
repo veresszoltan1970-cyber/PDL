@@ -1,0 +1,204 @@
+{
+  "forras": "web_scorer_501_merged_12",
+  "datum": "2027-01-15",
+  "szakasz": "alapszakasz",
+  "ag": null,
+  "fordulo": "3. Forduló",
+  "forduloNev": "3. Forduló",
+  "tipus": "alapszakasz",
+  "hazai_csapat": "RAIFFEISEN",
+  "vendeg_csapat": "MNB SK 1",
+  "papir_vegeredmeny": "12:0",
+  "osszes_leg": "24:4",
+  "reszmeccsek_szama": 12,
+  "meccsek": [
+    {
+      "reszmeccs_sorszam": 1,
+      "blokk": 1,
+      "hazai": "Balázs Tünde",
+      "vendeg": "Csjernyik István",
+      "eredmeny": "2:1",
+      "h_atlag": 59.9,
+      "v_atlag": 57.8,
+      "h_max_kiszallo": 74,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 2,
+      "blokk": 1,
+      "hazai": "Kelemen Tamás",
+      "vendeg": "Katona József",
+      "eredmeny": "2:0",
+      "h_atlag": 59.7,
+      "v_atlag": 55,
+      "h_max_kiszallo": 41,
+      "v_max_kiszallo": 76
+    },
+    {
+      "reszmeccs_sorszam": 3,
+      "blokk": 1,
+      "hazai": "Kertész Krisztina",
+      "vendeg": "Nágel Balázs",
+      "eredmeny": "2:0",
+      "h_atlag": 61.7,
+      "v_atlag": 73.5,
+      "h_max_kiszallo": 98,
+      "v_max_kiszallo": 62
+    },
+    {
+      "reszmeccs_sorszam": 4,
+      "blokk": 1,
+      "hazai": "Balázs Tünde & Kelemen Tamás",
+      "vendeg": "Csjernyik István & Katona József",
+      "eredmeny": "2:0",
+      "h_atlag": 64.2,
+      "v_atlag": 56.8,
+      "h_max_kiszallo": 90,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 5,
+      "blokk": 2,
+      "hazai": "Kelemen Tamás",
+      "vendeg": "Nágel Balázs",
+      "eredmeny": "2:1",
+      "h_atlag": 65.6,
+      "v_atlag": 69.5,
+      "h_max_kiszallo": 81,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 6,
+      "blokk": 2,
+      "hazai": "Kertész Krisztina",
+      "vendeg": "Katona József",
+      "eredmeny": "2:1",
+      "h_atlag": 62.9,
+      "v_atlag": 60.9,
+      "h_max_kiszallo": 114,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 7,
+      "blokk": 2,
+      "hazai": "Balázs Tünde",
+      "vendeg": "Csjernyik István",
+      "eredmeny": "2:0",
+      "h_atlag": 65.1,
+      "v_atlag": 72,
+      "h_max_kiszallo": 111,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 8,
+      "blokk": 2,
+      "hazai": "Kelemen Tamás & Kertész Krisztina",
+      "vendeg": "Katona József & Nágel Balázs",
+      "eredmeny": "2:0",
+      "h_atlag": 59.9,
+      "v_atlag": 70.6,
+      "h_max_kiszallo": 62,
+      "v_max_kiszallo": 70
+    },
+    {
+      "reszmeccs_sorszam": 9,
+      "blokk": 3,
+      "hazai": "Balázs Tünde",
+      "vendeg": "Nágel Balázs",
+      "eredmeny": "2:0",
+      "h_atlag": 75.2,
+      "v_atlag": 59.2,
+      "h_max_kiszallo": 112,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 10,
+      "blokk": 3,
+      "hazai": "Kertész Krisztina",
+      "vendeg": "Csjernyik István",
+      "eredmeny": "2:0",
+      "h_atlag": 64.3,
+      "v_atlag": 54,
+      "h_max_kiszallo": 86,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 11,
+      "blokk": 3,
+      "hazai": "Kelemen Tamás",
+      "vendeg": "Katona József",
+      "eredmeny": "2:0",
+      "h_atlag": 69.9,
+      "v_atlag": 65.2,
+      "h_max_kiszallo": 94,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 12,
+      "blokk": 3,
+      "hazai": "Balázs Tünde & Kertész Krisztina",
+      "vendeg": "Csjernyik István & Nágel Balázs",
+      "eredmeny": "2:1",
+      "h_atlag": 62.3,
+      "v_atlag": 65,
+      "h_max_kiszallo": 44,
+      "v_max_kiszallo": 0
+    }
+  ],
+  "statisztikak": [
+    {
+      "nev": "Balázs Tünde",
+      "csapat": "RAIFFEISEN",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 2,
+      "co_70": 2,
+      "extra_pont": 7
+    },
+    {
+      "nev": "Csjernyik István",
+      "csapat": "MNB SK 1",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 1
+    },
+    {
+      "nev": "Kelemen Tamás",
+      "csapat": "RAIFFEISEN",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 0,
+      "co_70": 3,
+      "extra_pont": 4
+    },
+    {
+      "nev": "Katona József",
+      "csapat": "MNB SK 1",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 0
+    },
+    {
+      "nev": "Kertész Krisztina",
+      "csapat": "RAIFFEISEN",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 1,
+      "co_70": 2,
+      "extra_pont": 6
+    },
+    {
+      "nev": "Nágel Balázs",
+      "csapat": "MNB SK 1",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 2
+    }
+  ]
+}
