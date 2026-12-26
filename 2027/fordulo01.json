@@ -22,6 +22,28 @@
         "v_max_kiszallo": 0
       },
       {
+        "reszmeccs_sorszam": 2,
+        "blokk": 1,
+        "hazai": "Énekes Andrea",
+        "vendeg": "Bányainé Kocsis Mariann",
+        "eredmeny": "1:2",
+        "h_atlag": 66.4,
+        "v_atlag": 60.2,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 43
+      },
+      {
+        "reszmeccs_sorszam": 3,
+        "blokk": 1,
+        "hazai": "Janisch Ádám",
+        "vendeg": "Baranyai Nagy Erzsébet",
+        "eredmeny": "0:2",
+        "h_atlag": 62.5,
+        "v_atlag": 75.4,
+        "h_max_kiszallo": 57,
+        "v_max_kiszallo": 103
+      },
+      {
         "reszmeccs_sorszam": 4,
         "blokk": 1,
         "hazai": "Beregi Gabriella & Janisch Ádám",
@@ -31,6 +53,94 @@
         "v_atlag": 74.42,
         "h_max_kiszallo": 95,
         "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 5,
+        "blokk": 2,
+        "hazai": "Nagy Sándor Mátyás",
+        "vendeg": "Baranyai Nagy Erzsébet",
+        "eredmeny": "0:2",
+        "h_atlag": 63.7,
+        "v_atlag": 59.1,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 79
+      },
+      {
+        "reszmeccs_sorszam": 6,
+        "blokk": 2,
+        "hazai": "Janisch Ádám",
+        "vendeg": "Bányainé Kocsis Mariann",
+        "eredmeny": "0:2",
+        "h_atlag": 66.1,
+        "v_atlag": 60.8,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 109
+      },
+      {
+        "reszmeccs_sorszam": 7,
+        "blokk": 2,
+        "hazai": "Kummer Ildikó",
+        "vendeg": "Abai Sándor",
+        "eredmeny": "0:2",
+        "h_atlag": 74.7,
+        "v_atlag": 54,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 63
+      },
+      {
+        "reszmeccs_sorszam": 8,
+        "blokk": 2,
+        "hazai": "Nagy Sándor Mátyás & Janisch Ádám",
+        "vendeg": "Bányainé Kocsis Mariann & Baranyai Nagy Erzsébet",
+        "eredmeny": "2:0",
+        "h_atlag": 54.9,
+        "v_atlag": 56.2,
+        "h_max_kiszallo": 57,
+        "v_max_kiszallo": 38
+      },
+      {
+        "reszmeccs_sorszam": 9,
+        "blokk": 3,
+        "hazai": "Kummer Ildikó",
+        "vendeg": "Baranyai Nagy Erzsébet",
+        "eredmeny": "1:2",
+        "h_atlag": 61,
+        "v_atlag": 68.6,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 103
+      },
+      {
+        "reszmeccs_sorszam": 10,
+        "blokk": 3,
+        "hazai": "Janisch Ádám",
+        "vendeg": "Abai Sándor",
+        "eredmeny": "2:0",
+        "h_atlag": 65.4,
+        "v_atlag": 55.5,
+        "h_max_kiszallo": 116,
+        "v_max_kiszallo": 73
+      },
+      {
+        "reszmeccs_sorszam": 11,
+        "blokk": 3,
+        "hazai": "Nagy Sándor Mátyás",
+        "vendeg": "Bányainé Kocsis Mariann",
+        "eredmeny": "0:2",
+        "h_atlag": 54.4,
+        "v_atlag": 59.2,
+        "h_max_kiszallo": 46,
+        "v_max_kiszallo": 60
+      },
+      {
+        "reszmeccs_sorszam": 12,
+        "blokk": 3,
+        "hazai": "Kummer Ildikó & Janisch Ádám",
+        "vendeg": "Abai Sándor & Baranyai Nagy Erzsébet",
+        "eredmeny": "0:2",
+        "h_atlag": 67.7,
+        "v_atlag": 66.6,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 40
       }
     ],
     "statisztikak": [
@@ -47,10 +157,10 @@
         "nev": "Janisch Ádám",
         "csapat": "GARANTIQA",
         "d_170": 1,
-        "d_140": 0,
-        "do_100": 0,
+        "d_140": 1,
+        "do_100": 1,
         "co_70": 0,
-        "extra_pont": 2
+        "extra_pont": 5
       },
       {
         "nev": "Kerékgyártó József",
@@ -69,10 +179,64 @@
         "do_100": 0,
         "co_70": 0,
         "extra_pont": 4
+      },
+      {
+        "nev": "Énekes Andrea",
+        "csapat": "GARANTIQA",
+        "d_170": 0,
+        "d_140": 0,
+        "do_100": 0,
+        "co_70": 0,
+        "extra_pont": 0
+      },
+      {
+        "nev": "Bányainé Kocsis Mariann",
+        "csapat": "COFIDIS",
+        "d_170": 0,
+        "d_140": 1,
+        "do_100": 1,
+        "co_70": 0,
+        "extra_pont": 3
+      },
+      {
+        "nev": "Baranyai Nagy Erzsébet",
+        "csapat": "COFIDIS",
+        "d_170": 0,
+        "d_140": 2,
+        "do_100": 2,
+        "co_70": 1,
+        "extra_pont": 7
+      },
+      {
+        "nev": "Nagy Sándor Mátyás",
+        "csapat": "GARANTIQA",
+        "d_170": 0,
+        "d_140": 2,
+        "do_100": 0,
+        "co_70": 0,
+        "extra_pont": 2
+      },
+      {
+        "nev": "Kummer Ildikó",
+        "csapat": "GARANTIQA",
+        "d_170": 0,
+        "d_140": 0,
+        "do_100": 0,
+        "co_70": 0,
+        "extra_pont": 0
+      },
+      {
+        "nev": "Abai Sándor",
+        "csapat": "COFIDIS",
+        "d_170": 1,
+        "d_140": 2,
+        "do_100": 0,
+        "co_70": 0,
+        "extra_pont": 4
       }
     ],
-    "papir_vegeredmeny": "2:0",
-    "osszes_leg": "4:0",
-    "reszmeccsek_szama": 2
+    "papir_vegeredmeny": "4:8",
+    "osszes_leg": "10:16",
+    "reszmeccsek_szama": 12
   }
 ]
