@@ -11,6 +11,17 @@
     "vendeg_csapat": "COFIDIS",
     "meccsek": [
       {
+        "reszmeccs_sorszam": 1,
+        "blokk": 1,
+        "hazai": "Beregi Gabriella",
+        "vendeg": "Kerékgyártó József",
+        "eredmeny": "2:0",
+        "h_atlag": 130.7,
+        "v_atlag": 68.71,
+        "h_max_kiszallo": 122,
+        "v_max_kiszallo": 0
+      },
+      {
         "reszmeccs_sorszam": 4,
         "blokk": 1,
         "hazai": "Beregi Gabriella & Janisch Ádám",
@@ -27,10 +38,10 @@
         "nev": "Beregi Gabriella",
         "csapat": "GARANTIQA",
         "d_170": 0,
-        "d_140": 0,
-        "do_100": 0,
-        "co_70": 1,
-        "extra_pont": 1
+        "d_140": 5,
+        "do_100": 1,
+        "co_70": 2,
+        "extra_pont": 9
       },
       {
         "nev": "Janisch Ádám",
@@ -45,10 +56,10 @@
         "nev": "Kerékgyártó József",
         "csapat": "COFIDIS",
         "d_170": 0,
-        "d_140": 0,
+        "d_140": 2,
         "do_100": 0,
         "co_70": 0,
-        "extra_pont": 0
+        "extra_pont": 2
       },
       {
         "nev": "Lovas Tamás",
@@ -60,8 +71,8 @@
         "extra_pont": 4
       }
     ],
-    "papir_vegeredmeny": "1:0",
-    "osszes_leg": "2:0",
-    "reszmeccsek_szama": 1
+    "papir_vegeredmeny": "2:0",
+    "osszes_leg": "4:0",
+    "reszmeccsek_szama": 2
   }
 ]
