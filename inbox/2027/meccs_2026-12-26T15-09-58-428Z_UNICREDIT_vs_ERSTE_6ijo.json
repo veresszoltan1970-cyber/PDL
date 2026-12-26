@@ -1,0 +1,204 @@
+{
+  "forras": "web_scorer_501_merged_12",
+  "datum": "2027-01-15",
+  "szakasz": "alapszakasz",
+  "ag": null,
+  "fordulo": "1. Forduló",
+  "forduloNev": "1. Forduló",
+  "tipus": "alapszakasz",
+  "hazai_csapat": "UNICREDIT",
+  "vendeg_csapat": "ERSTE",
+  "papir_vegeredmeny": "12:0",
+  "osszes_leg": "24:5",
+  "reszmeccsek_szama": 12,
+  "meccsek": [
+    {
+      "reszmeccs_sorszam": 1,
+      "blokk": 1,
+      "hazai": "Belicza Fanni Mirella",
+      "vendeg": "Beregszászi Brigitta",
+      "eredmeny": "2:1",
+      "h_atlag": 67.9,
+      "v_atlag": 74.5,
+      "h_max_kiszallo": 56,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 2,
+      "blokk": 1,
+      "hazai": "Deák Csongor",
+      "vendeg": "Bruzsik Nikolett Triniti",
+      "eredmeny": "2:1",
+      "h_atlag": 59.3,
+      "v_atlag": 64.3,
+      "h_max_kiszallo": 86,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 3,
+      "blokk": 1,
+      "hazai": "Horváth Zoltán",
+      "vendeg": "Csík Balázs",
+      "eredmeny": "2:1",
+      "h_atlag": 56.5,
+      "v_atlag": 70.3,
+      "h_max_kiszallo": 45,
+      "v_max_kiszallo": 52
+    },
+    {
+      "reszmeccs_sorszam": 4,
+      "blokk": 1,
+      "hazai": "Belicza Fanni Mirella & Deák Csongor",
+      "vendeg": "Beregszászi Brigitta & Bruzsik Nikolett Triniti",
+      "eredmeny": "2:0",
+      "h_atlag": 70.8,
+      "v_atlag": 68.2,
+      "h_max_kiszallo": 110,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 5,
+      "blokk": 2,
+      "hazai": "Deák Csongor",
+      "vendeg": "Csík Balázs",
+      "eredmeny": "2:1",
+      "h_atlag": 65.4,
+      "v_atlag": 74.8,
+      "h_max_kiszallo": 84,
+      "v_max_kiszallo": 62
+    },
+    {
+      "reszmeccs_sorszam": 6,
+      "blokk": 2,
+      "hazai": "Horváth Zoltán",
+      "vendeg": "Bruzsik Nikolett Triniti",
+      "eredmeny": "2:0",
+      "h_atlag": 55.8,
+      "v_atlag": 68.1,
+      "h_max_kiszallo": 114,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 7,
+      "blokk": 2,
+      "hazai": "Belicza Fanni Mirella",
+      "vendeg": "Beregszászi Brigitta",
+      "eredmeny": "2:0",
+      "h_atlag": 68.2,
+      "v_atlag": 58.3,
+      "h_max_kiszallo": 116,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 8,
+      "blokk": 2,
+      "hazai": "Deák Csongor & Horváth Zoltán",
+      "vendeg": "Bruzsik Nikolett Triniti & Csík Balázs",
+      "eredmeny": "2:1",
+      "h_atlag": 60.7,
+      "v_atlag": 65.2,
+      "h_max_kiszallo": 45,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 9,
+      "blokk": 3,
+      "hazai": "Belicza Fanni Mirella",
+      "vendeg": "Csík Balázs",
+      "eredmeny": "2:0",
+      "h_atlag": 60.8,
+      "v_atlag": 63.6,
+      "h_max_kiszallo": 112,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 10,
+      "blokk": 3,
+      "hazai": "Horváth Zoltán",
+      "vendeg": "Beregszászi Brigitta",
+      "eredmeny": "2:0",
+      "h_atlag": 72.5,
+      "v_atlag": 73.2,
+      "h_max_kiszallo": 78,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 11,
+      "blokk": 3,
+      "hazai": "Deák Csongor",
+      "vendeg": "Bruzsik Nikolett Triniti",
+      "eredmeny": "2:0",
+      "h_atlag": 58.3,
+      "v_atlag": 56.3,
+      "h_max_kiszallo": 104,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 12,
+      "blokk": 3,
+      "hazai": "Belicza Fanni Mirella & Horváth Zoltán",
+      "vendeg": "Beregszászi Brigitta & Csík Balázs",
+      "eredmeny": "2:0",
+      "h_atlag": 60.9,
+      "v_atlag": 61.6,
+      "h_max_kiszallo": 64,
+      "v_max_kiszallo": 0
+    }
+  ],
+  "statisztikak": [
+    {
+      "nev": "Belicza Fanni Mirella",
+      "csapat": "UNICREDIT",
+      "d_170": 1,
+      "d_140": 0,
+      "do_100": 3,
+      "co_70": 0,
+      "extra_pont": 8
+    },
+    {
+      "nev": "Beregszászi Brigitta",
+      "csapat": "ERSTE",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 0
+    },
+    {
+      "nev": "Deák Csongor",
+      "csapat": "UNICREDIT",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 2,
+      "co_70": 2,
+      "extra_pont": 6
+    },
+    {
+      "nev": "Bruzsik Nikolett Triniti",
+      "csapat": "ERSTE",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 1
+    },
+    {
+      "nev": "Horváth Zoltán",
+      "csapat": "UNICREDIT",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 1,
+      "co_70": 1,
+      "extra_pont": 5
+    },
+    {
+      "nev": "Csík Balázs",
+      "csapat": "ERSTE",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 2
+    }
+  ]
+}
