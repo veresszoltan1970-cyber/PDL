@@ -1,0 +1,204 @@
+{
+  "forras": "web_scorer_501_merged_12",
+  "datum": "2027-01-15",
+  "szakasz": "alapszakasz",
+  "ag": null,
+  "fordulo": "9. Forduló",
+  "forduloNev": "9. Forduló",
+  "tipus": "alapszakasz",
+  "hazai_csapat": "MNB SK 2",
+  "vendeg_csapat": "MBH 2",
+  "papir_vegeredmeny": "2:10",
+  "osszes_leg": "7:21",
+  "reszmeccsek_szama": 12,
+  "meccsek": [
+    {
+      "reszmeccs_sorszam": 1,
+      "blokk": 1,
+      "hazai": "Gyarmati Adrienne",
+      "vendeg": "Khotricza Tamás",
+      "eredmeny": "1:2",
+      "h_atlag": 67.8,
+      "v_atlag": 73.4,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 81
+    },
+    {
+      "reszmeccs_sorszam": 2,
+      "blokk": 1,
+      "hazai": "Kovács Gergő",
+      "vendeg": "Kissné Kovács Ildikó",
+      "eredmeny": "1:2",
+      "h_atlag": 73.2,
+      "v_atlag": 64.2,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 58
+    },
+    {
+      "reszmeccs_sorszam": 3,
+      "blokk": 1,
+      "hazai": "Nagy Csaba",
+      "vendeg": "Szász Tamás",
+      "eredmeny": "0:2",
+      "h_atlag": 56.7,
+      "v_atlag": 64,
+      "h_max_kiszallo": 41,
+      "v_max_kiszallo": 85
+    },
+    {
+      "reszmeccs_sorszam": 4,
+      "blokk": 1,
+      "hazai": "Gyarmati Adrienne & Kovács Gergő",
+      "vendeg": "Khotricza Tamás & Kissné Kovács Ildikó",
+      "eredmeny": "0:2",
+      "h_atlag": 58.9,
+      "v_atlag": 73.5,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 68
+    },
+    {
+      "reszmeccs_sorszam": 5,
+      "blokk": 2,
+      "hazai": "Kovács Gergő",
+      "vendeg": "Szász Tamás",
+      "eredmeny": "1:2",
+      "h_atlag": 65.7,
+      "v_atlag": 68.1,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 50
+    },
+    {
+      "reszmeccs_sorszam": 6,
+      "blokk": 2,
+      "hazai": "Nagy Csaba",
+      "vendeg": "Kissné Kovács Ildikó",
+      "eredmeny": "0:2",
+      "h_atlag": 63.7,
+      "v_atlag": 70.6,
+      "h_max_kiszallo": 43,
+      "v_max_kiszallo": 69
+    },
+    {
+      "reszmeccs_sorszam": 7,
+      "blokk": 2,
+      "hazai": "Gyarmati Adrienne",
+      "vendeg": "Khotricza Tamás",
+      "eredmeny": "0:2",
+      "h_atlag": 64.3,
+      "v_atlag": 56.6,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 45
+    },
+    {
+      "reszmeccs_sorszam": 8,
+      "blokk": 2,
+      "hazai": "Kovács Gergő & Nagy Csaba",
+      "vendeg": "Kissné Kovács Ildikó & Szász Tamás",
+      "eredmeny": "0:2",
+      "h_atlag": 62.2,
+      "v_atlag": 63.9,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 45
+    },
+    {
+      "reszmeccs_sorszam": 9,
+      "blokk": 3,
+      "hazai": "Gyarmati Adrienne",
+      "vendeg": "Szász Tamás",
+      "eredmeny": "0:2",
+      "h_atlag": 68.1,
+      "v_atlag": 65.7,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 66
+    },
+    {
+      "reszmeccs_sorszam": 10,
+      "blokk": 3,
+      "hazai": "Nagy Csaba",
+      "vendeg": "Khotricza Tamás",
+      "eredmeny": "2:0",
+      "h_atlag": 74.4,
+      "v_atlag": 61.9,
+      "h_max_kiszallo": 69,
+      "v_max_kiszallo": 69
+    },
+    {
+      "reszmeccs_sorszam": 11,
+      "blokk": 3,
+      "hazai": "Kovács Gergő",
+      "vendeg": "Kissné Kovács Ildikó",
+      "eredmeny": "2:1",
+      "h_atlag": 54.5,
+      "v_atlag": 66.2,
+      "h_max_kiszallo": 89,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 12,
+      "blokk": 3,
+      "hazai": "Gyarmati Adrienne & Nagy Csaba",
+      "vendeg": "Khotricza Tamás & Szász Tamás",
+      "eredmeny": "0:2",
+      "h_atlag": 62.5,
+      "v_atlag": 66.9,
+      "h_max_kiszallo": 61,
+      "v_max_kiszallo": 82
+    }
+  ],
+  "statisztikak": [
+    {
+      "nev": "Gyarmati Adrienne",
+      "csapat": "MNB SK 2",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 1
+    },
+    {
+      "nev": "Khotricza Tamás",
+      "csapat": "MBH 2",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 0,
+      "co_70": 2,
+      "extra_pont": 3
+    },
+    {
+      "nev": "Kovács Gergő",
+      "csapat": "MNB SK 2",
+      "d_170": 0,
+      "d_140": 4,
+      "do_100": 0,
+      "co_70": 1,
+      "extra_pont": 5
+    },
+    {
+      "nev": "Kissné Kovács Ildikó",
+      "csapat": "MBH 2",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 1
+    },
+    {
+      "nev": "Nagy Csaba",
+      "csapat": "MNB SK 2",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 1
+    },
+    {
+      "nev": "Szász Tamás",
+      "csapat": "MBH 2",
+      "d_170": 0,
+      "d_140": 3,
+      "do_100": 0,
+      "co_70": 2,
+      "extra_pont": 5
+    }
+  ]
+}
