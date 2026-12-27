@@ -108,6 +108,17 @@
         "v_atlag": 67.22,
         "h_max_kiszallo": 81,
         "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 11,
+        "blokk": 3,
+        "hazai": "Czudar Farkas",
+        "vendeg": "Papp Ágnes",
+        "eredmeny": "2:0",
+        "h_atlag": 91.09,
+        "v_atlag": 41.9,
+        "h_max_kiszallo": 105,
+        "v_max_kiszallo": 0
       }
     ],
     "statisztikak": [
@@ -134,9 +145,9 @@
         "csapat": "COFIDIS",
         "d_170": 0,
         "d_140": 6,
-        "do_100": 1,
+        "do_100": 2,
         "co_70": 2,
-        "extra_pont": 10
+        "extra_pont": 12
       },
       {
         "nev": "Papp Ágnes",
@@ -166,8 +177,8 @@
         "extra_pont": 15
       }
     ],
-    "papir_vegeredmeny": "7:2",
-    "osszes_leg": "15:5",
-    "reszmeccsek_szama": 9
+    "papir_vegeredmeny": "8:2",
+    "osszes_leg": "17:5",
+    "reszmeccsek_szama": 10
   }
 ]
