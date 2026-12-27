@@ -1,0 +1,204 @@
+{
+  "forras": "web_scorer_501_merged_12",
+  "datum": "2027-01-15",
+  "szakasz": "alapszakasz",
+  "ag": null,
+  "fordulo": "2. Forduló",
+  "forduloNev": "2. Forduló",
+  "tipus": "alapszakasz",
+  "hazai_csapat": "COFIDIS",
+  "vendeg_csapat": "MFB",
+  "papir_vegeredmeny": "9:2",
+  "osszes_leg": "19:5",
+  "reszmeccsek_szama": 11,
+  "meccsek": [
+    {
+      "reszmeccs_sorszam": 1,
+      "blokk": 1,
+      "hazai": "Bányainé Kocsis Mariann",
+      "vendeg": "Ruzicska Buza Boglárka",
+      "eredmeny": "2:0",
+      "h_atlag": 93.94,
+      "v_atlag": 81,
+      "h_max_kiszallo": 128,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 2,
+      "blokk": 1,
+      "hazai": "Czudar Farkas",
+      "vendeg": "Papp Ágnes",
+      "eredmeny": "2:0",
+      "h_atlag": 100.2,
+      "v_atlag": 75.56,
+      "h_max_kiszallo": 150,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 3,
+      "blokk": 1,
+      "hazai": "Németh Anikó",
+      "vendeg": "Dolhai Zsolt",
+      "eredmeny": "0:2",
+      "h_atlag": 96.63,
+      "v_atlag": 125.25,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 81
+    },
+    {
+      "reszmeccs_sorszam": 4,
+      "blokk": 1,
+      "hazai": "Bányainé Kocsis Mariann & Czudar Farkas",
+      "vendeg": "Ruzicska Buza Boglárka & Papp Ágnes",
+      "eredmeny": "2:0",
+      "h_atlag": 69.91,
+      "v_atlag": 43.71,
+      "h_max_kiszallo": 90,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 5,
+      "blokk": 2,
+      "hazai": "Czudar Farkas",
+      "vendeg": "Dolhai Zsolt",
+      "eredmeny": "1:2",
+      "h_atlag": 70.88,
+      "v_atlag": 75.38,
+      "h_max_kiszallo": 52,
+      "v_max_kiszallo": 119
+    },
+    {
+      "reszmeccs_sorszam": 6,
+      "blokk": 2,
+      "hazai": "Németh Anikó",
+      "vendeg": "Papp Ágnes",
+      "eredmeny": "2:0",
+      "h_atlag": 96.97,
+      "v_atlag": 33.9,
+      "h_max_kiszallo": 81,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 7,
+      "blokk": 2,
+      "hazai": "Bányainé Kocsis Mariann",
+      "vendeg": "Ruzicska Buza Boglárka",
+      "eredmeny": "2:0",
+      "h_atlag": 100.2,
+      "v_atlag": 67.33,
+      "h_max_kiszallo": 164,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 8,
+      "blokk": 2,
+      "hazai": "Czudar Farkas & Németh Anikó",
+      "vendeg": "Papp Ágnes & Dolhai Zsolt",
+      "eredmeny": "2:1",
+      "h_atlag": 81.17,
+      "v_atlag": 75.24,
+      "h_max_kiszallo": 53,
+      "v_max_kiszallo": 68
+    },
+    {
+      "reszmeccs_sorszam": 9,
+      "blokk": 3,
+      "hazai": "Bányainé Kocsis Mariann",
+      "vendeg": "Dolhai Zsolt",
+      "eredmeny": "2:0",
+      "h_atlag": 107.36,
+      "v_atlag": 67.22,
+      "h_max_kiszallo": 81,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 11,
+      "blokk": 3,
+      "hazai": "Czudar Farkas",
+      "vendeg": "Papp Ágnes",
+      "eredmeny": "2:0",
+      "h_atlag": 91.09,
+      "v_atlag": 41.9,
+      "h_max_kiszallo": 105,
+      "v_max_kiszallo": 0
+    },
+    {
+      "reszmeccs_sorszam": 12,
+      "blokk": 3,
+      "hazai": "Bányainé Kocsis Mariann & Németh Anikó",
+      "vendeg": "Németh Norbert & Dolhai Zsolt",
+      "eredmeny": "2:0",
+      "h_atlag": 111.33,
+      "v_atlag": 43.63,
+      "h_max_kiszallo": 146,
+      "v_max_kiszallo": 0
+    }
+  ],
+  "statisztikak": [
+    {
+      "nev": "Bányainé Kocsis Mariann",
+      "csapat": "COFIDIS",
+      "d_170": 1,
+      "d_140": 13,
+      "do_100": 2,
+      "co_70": 2,
+      "extra_pont": 21
+    },
+    {
+      "nev": "Ruzicska Buza Boglárka",
+      "csapat": "MFB",
+      "d_170": 0,
+      "d_140": 4,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 4
+    },
+    {
+      "nev": "Czudar Farkas",
+      "csapat": "COFIDIS",
+      "d_170": 0,
+      "d_140": 6,
+      "do_100": 2,
+      "co_70": 2,
+      "extra_pont": 12
+    },
+    {
+      "nev": "Papp Ágnes",
+      "csapat": "MFB",
+      "d_170": 0,
+      "d_140": 4,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 4
+    },
+    {
+      "nev": "Németh Anikó",
+      "csapat": "COFIDIS",
+      "d_170": 2,
+      "d_140": 13,
+      "do_100": 2,
+      "co_70": 2,
+      "extra_pont": 23
+    },
+    {
+      "nev": "Dolhai Zsolt",
+      "csapat": "MFB",
+      "d_170": 1,
+      "d_140": 11,
+      "do_100": 1,
+      "co_70": 1,
+      "extra_pont": 16
+    },
+    {
+      "nev": "Németh Norbert",
+      "csapat": "MFB",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 0
+    }
+  ],
+  "nem_nevezett_jatekosok": [],
+  "figyelmeztetesek": []
+}
