@@ -86,6 +86,17 @@
         "v_atlag": 67.33,
         "h_max_kiszallo": 164,
         "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 8,
+        "blokk": 2,
+        "hazai": "Czudar Farkas & Németh Anikó",
+        "vendeg": "Papp Ágnes & Dolhai Zsolt",
+        "eredmeny": "2:1",
+        "h_atlag": 81.17,
+        "v_atlag": 75.24,
+        "h_max_kiszallo": 53,
+        "v_max_kiszallo": 68
       }
     ],
     "statisztikak": [
@@ -111,41 +122,41 @@
         "nev": "Czudar Farkas",
         "csapat": "COFIDIS",
         "d_170": 0,
-        "d_140": 6,
+        "d_140": 8,
         "do_100": 1,
         "co_70": 2,
-        "extra_pont": 10
+        "extra_pont": 12
       },
       {
         "nev": "Papp Ágnes",
         "csapat": "MFB",
         "d_170": 0,
-        "d_140": 4,
+        "d_140": 7,
         "do_100": 0,
         "co_70": 0,
-        "extra_pont": 4
+        "extra_pont": 7
       },
       {
         "nev": "Németh Anikó",
         "csapat": "COFIDIS",
         "d_170": 1,
-        "d_140": 10,
+        "d_140": 13,
         "do_100": 0,
         "co_70": 2,
-        "extra_pont": 14
+        "extra_pont": 17
       },
       {
         "nev": "Dolhai Zsolt",
         "csapat": "MFB",
         "d_170": 1,
-        "d_140": 8,
+        "d_140": 10,
         "do_100": 1,
         "co_70": 1,
-        "extra_pont": 13
+        "extra_pont": 15
       }
     ],
-    "papir_vegeredmeny": "5:2",
-    "osszes_leg": "11:4",
-    "reszmeccsek_szama": 7
+    "papir_vegeredmeny": "6:2",
+    "osszes_leg": "13:5",
+    "reszmeccsek_szama": 8
   }
 ]
