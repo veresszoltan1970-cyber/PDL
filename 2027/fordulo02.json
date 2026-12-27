@@ -110,6 +110,17 @@
         "v_max_kiszallo": 0
       },
       {
+        "reszmeccs_sorszam": 10,
+        "blokk": 3,
+        "hazai": "Németh Anikó",
+        "vendeg": "Németh Norbert",
+        "eredmeny": "2:0",
+        "h_atlag": 150.3,
+        "v_atlag": 66.67,
+        "h_max_kiszallo": 141,
+        "v_max_kiszallo": 0
+      },
+      {
         "reszmeccs_sorszam": 11,
         "blokk": 3,
         "hazai": "Czudar Farkas",
@@ -172,11 +183,11 @@
       {
         "nev": "Németh Anikó",
         "csapat": "COFIDIS",
-        "d_170": 2,
-        "d_140": 13,
-        "do_100": 2,
-        "co_70": 2,
-        "extra_pont": 23
+        "d_170": 4,
+        "d_140": 17,
+        "do_100": 3,
+        "co_70": 3,
+        "extra_pont": 34
       },
       {
         "nev": "Dolhai Zsolt",
@@ -191,14 +202,14 @@
         "nev": "Németh Norbert",
         "csapat": "MFB",
         "d_170": 0,
-        "d_140": 0,
+        "d_140": 1,
         "do_100": 0,
         "co_70": 0,
-        "extra_pont": 0
+        "extra_pont": 1
       }
     ],
-    "papir_vegeredmeny": "9:2",
-    "osszes_leg": "19:5",
-    "reszmeccsek_szama": 11
+    "papir_vegeredmeny": "10:2",
+    "osszes_leg": "21:5",
+    "reszmeccsek_szama": 12
   }
 ]
