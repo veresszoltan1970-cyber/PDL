@@ -20,6 +20,17 @@
         "v_atlag": 81.56,
         "h_max_kiszallo": 105,
         "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 4,
+        "blokk": 1,
+        "hazai": "Balázs Tünde & Kelemen Tamás",
+        "vendeg": "Katona József & Tengely Veronika",
+        "eredmeny": "0:2",
+        "h_atlag": 64.6,
+        "v_atlag": 72.91,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 134
       }
     ],
     "statisztikak": [
@@ -37,13 +48,31 @@
         "csapat": "MNB SK 1",
         "d_170": 0,
         "d_140": 2,
+        "do_100": 1,
+        "co_70": 0,
+        "extra_pont": 4
+      },
+      {
+        "nev": "Kelemen Tamás",
+        "csapat": "RAIFFEISEN",
+        "d_170": 1,
+        "d_140": 0,
         "do_100": 0,
         "co_70": 0,
         "extra_pont": 2
+      },
+      {
+        "nev": "Tengely Veronika",
+        "csapat": "MNB SK 1",
+        "d_170": 1,
+        "d_140": 0,
+        "do_100": 1,
+        "co_70": 0,
+        "extra_pont": 4
       }
     ],
-    "papir_vegeredmeny": "1:0",
-    "osszes_leg": "2:0",
-    "reszmeccsek_szama": 1
+    "papir_vegeredmeny": "1:1",
+    "osszes_leg": "2:2",
+    "reszmeccsek_szama": 2
   }
 ]
