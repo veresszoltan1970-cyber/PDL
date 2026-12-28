@@ -75,6 +75,17 @@
         "v_atlag": 91,
         "h_max_kiszallo": 121,
         "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 7,
+        "blokk": 2,
+        "hazai": "Balázs Tünde",
+        "vendeg": "Nágel Balázs",
+        "eredmeny": "0:2",
+        "h_atlag": 37.33,
+        "v_atlag": 42.96,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 52
       }
     ],
     "statisztikak": [
@@ -100,19 +111,19 @@
         "nev": "Kelemen Tamás",
         "csapat": "RAIFFEISEN",
         "d_170": 5,
-        "d_140": 8,
-        "do_100": 4,
+        "d_140": 12,
+        "do_100": 6,
         "co_70": 0,
-        "extra_pont": 26
+        "extra_pont": 34
       },
       {
         "nev": "Tengely Veronika",
         "csapat": "MNB SK 1",
         "d_170": 3,
-        "d_140": 2,
+        "d_140": 4,
         "do_100": 1,
         "co_70": 0,
-        "extra_pont": 10
+        "extra_pont": 12
       },
       {
         "nev": "Nagy László",
@@ -131,10 +142,19 @@
         "do_100": 1,
         "co_70": 1,
         "extra_pont": 15
+      },
+      {
+        "nev": "Nágel Balázs",
+        "csapat": "MNB SK 1",
+        "d_170": 0,
+        "d_140": 0,
+        "do_100": 0,
+        "co_70": 0,
+        "extra_pont": 0
       }
     ],
-    "papir_vegeredmeny": "4:2",
-    "osszes_leg": "8:4",
-    "reszmeccsek_szama": 6
+    "papir_vegeredmeny": "4:3",
+    "osszes_leg": "8:6",
+    "reszmeccsek_szama": 7
   }
 ]
