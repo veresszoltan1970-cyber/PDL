@@ -22,6 +22,17 @@
         "v_max_kiszallo": 0
       },
       {
+        "reszmeccs_sorszam": 3,
+        "blokk": 1,
+        "hazai": "Nagy László",
+        "vendeg": "Csjernyik István",
+        "eredmeny": "0:2",
+        "h_atlag": 112.17,
+        "v_atlag": 150.3,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 141
+      },
+      {
         "reszmeccs_sorszam": 4,
         "blokk": 1,
         "hazai": "Balázs Tünde & Kelemen Tamás",
@@ -69,10 +80,28 @@
         "do_100": 1,
         "co_70": 0,
         "extra_pont": 4
+      },
+      {
+        "nev": "Nagy László",
+        "csapat": "RAIFFEISEN",
+        "d_170": 2,
+        "d_140": 2,
+        "do_100": 0,
+        "co_70": 0,
+        "extra_pont": 6
+      },
+      {
+        "nev": "Csjernyik István",
+        "csapat": "MNB SK 1",
+        "d_170": 2,
+        "d_140": 4,
+        "do_100": 1,
+        "co_70": 1,
+        "extra_pont": 11
       }
     ],
-    "papir_vegeredmeny": "1:1",
-    "osszes_leg": "2:2",
-    "reszmeccsek_szama": 2
+    "papir_vegeredmeny": "1:2",
+    "osszes_leg": "2:4",
+    "reszmeccsek_szama": 3
   }
 ]
