@@ -31,6 +31,17 @@
         "v_atlag": 7.5,
         "h_max_kiszallo": 104,
         "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 3,
+        "blokk": 1,
+        "hazai": "Kovács Dániel",
+        "vendeg": "Dolhai Zsolt",
+        "eredmeny": "2:0",
+        "h_atlag": 150.38,
+        "v_atlag": 5.6,
+        "h_max_kiszallo": 41,
+        "v_max_kiszallo": 0
       }
     ],
     "statisztikak": [
@@ -69,10 +80,28 @@
         "do_100": 0,
         "co_70": 0,
         "extra_pont": 0
+      },
+      {
+        "nev": "Kovács Dániel",
+        "csapat": "MBH 1",
+        "d_170": 4,
+        "d_140": 0,
+        "do_100": 0,
+        "co_70": 0,
+        "extra_pont": 8
+      },
+      {
+        "nev": "Dolhai Zsolt",
+        "csapat": "MFB",
+        "d_170": 0,
+        "d_140": 0,
+        "do_100": 0,
+        "co_70": 0,
+        "extra_pont": 0
       }
     ],
-    "papir_vegeredmeny": "2:0",
-    "osszes_leg": "4:0",
-    "reszmeccsek_szama": 2
+    "papir_vegeredmeny": "3:0",
+    "osszes_leg": "6:0",
+    "reszmeccsek_szama": 3
   }
 ]
