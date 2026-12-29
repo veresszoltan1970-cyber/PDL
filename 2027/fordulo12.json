@@ -20,6 +20,17 @@
         "v_atlag": 66.29,
         "h_max_kiszallo": 126,
         "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 2,
+        "blokk": 1,
+        "hazai": "Kamarás Róbert",
+        "vendeg": "Csala Nagy Ildikó",
+        "eredmeny": "2:0",
+        "h_atlag": 126.63,
+        "v_atlag": 7.5,
+        "h_max_kiszallo": 104,
+        "v_max_kiszallo": 0
       }
     ],
     "statisztikak": [
@@ -40,10 +51,28 @@
         "do_100": 0,
         "co_70": 0,
         "extra_pont": 2
+      },
+      {
+        "nev": "Kamarás Róbert",
+        "csapat": "MBH 1",
+        "d_170": 2,
+        "d_140": 0,
+        "do_100": 1,
+        "co_70": 0,
+        "extra_pont": 6
+      },
+      {
+        "nev": "Csala Nagy Ildikó",
+        "csapat": "MFB",
+        "d_170": 0,
+        "d_140": 0,
+        "do_100": 0,
+        "co_70": 0,
+        "extra_pont": 0
       }
     ],
-    "papir_vegeredmeny": "1:0",
-    "osszes_leg": "2:0",
-    "reszmeccsek_szama": 1
+    "papir_vegeredmeny": "2:0",
+    "osszes_leg": "4:0",
+    "reszmeccsek_szama": 2
   }
 ]
