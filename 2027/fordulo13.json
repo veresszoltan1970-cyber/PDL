@@ -424,5 +424,209 @@
     "papir_vegeredmeny": "10:2",
     "osszes_leg": "21:8",
     "reszmeccsek_szama": 12
+  },
+  {
+    "forras": "github_inbox_merged",
+    "datum": "2027-01-29",
+    "szakasz": "alapszakasz",
+    "ag": null,
+    "fordulo": 13,
+    "forduloNev": "13. Forduló",
+    "tipus": "alapszakasz",
+    "hazai_csapat": "ERSTE",
+    "vendeg_csapat": "MNB SK 1",
+    "meccsek": [
+      {
+        "reszmeccs_sorszam": 1,
+        "blokk": 1,
+        "hazai": "Bruzsik Nikolett Triniti",
+        "vendeg": "Tengely Veronika",
+        "eredmeny": "0:2",
+        "h_atlag": 31.11,
+        "v_atlag": 44.56,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 2,
+        "blokk": 1,
+        "hazai": "Könnyű János",
+        "vendeg": "Csjernyik István",
+        "eredmeny": "2:0",
+        "h_atlag": 48.5,
+        "v_atlag": 48,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 3,
+        "blokk": 1,
+        "hazai": "Mohr Lajos",
+        "vendeg": "Nágel Balázs",
+        "eredmeny": "1:2",
+        "h_atlag": 42,
+        "v_atlag": 47.9,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 4,
+        "blokk": 1,
+        "hazai": "Bruzsik Nikolett Triniti & Könnyű János",
+        "vendeg": "Csjernyik István & Tengely Veronika",
+        "eredmeny": "0:2",
+        "h_atlag": 0,
+        "v_atlag": 0,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 5,
+        "blokk": 2,
+        "hazai": "Könnyű János",
+        "vendeg": "Nágel Balázs",
+        "eredmeny": "2:0",
+        "h_atlag": 65.35,
+        "v_atlag": 50.67,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 6,
+        "blokk": 2,
+        "hazai": "Mohr Lajos",
+        "vendeg": "Tengely Veronika",
+        "eredmeny": "2:0",
+        "h_atlag": 46.2,
+        "v_atlag": 30.1,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 7,
+        "blokk": 2,
+        "hazai": "Bruzsik Nikolett Triniti",
+        "vendeg": "Csjernyik István",
+        "eredmeny": "0:2",
+        "h_atlag": 27.5,
+        "v_atlag": 36.2,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 8,
+        "blokk": 2,
+        "hazai": "Könnyű János & Mohr Lajos",
+        "vendeg": "Tengely Veronika & Nágel Balázs",
+        "eredmeny": "2:0",
+        "h_atlag": 0,
+        "v_atlag": 0,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 9,
+        "blokk": 3,
+        "hazai": "Bruzsik Nikolett Triniti",
+        "vendeg": "Nágel Balázs",
+        "eredmeny": "0:2",
+        "h_atlag": 32.1,
+        "v_atlag": 42.9,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 10,
+        "blokk": 3,
+        "hazai": "Mohr Lajos",
+        "vendeg": "Csjernyik István",
+        "eredmeny": "0:2",
+        "h_atlag": 46.3,
+        "v_atlag": 57.8,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 11,
+        "blokk": 3,
+        "hazai": "Könnyű János",
+        "vendeg": "Tengely Veronika",
+        "eredmeny": "1:2",
+        "h_atlag": 50.9,
+        "v_atlag": 43.6,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 12,
+        "blokk": 3,
+        "hazai": "Bruzsik Nikolett Triniti & Mohr Lajos",
+        "vendeg": "Csjernyik István & Nágel Balázs",
+        "eredmeny": "1:2",
+        "h_atlag": 0,
+        "v_atlag": 0,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 0
+      }
+    ],
+    "statisztikak": [
+      {
+        "nev": "Bruzsik Nikolett Triniti",
+        "csapat": "ERSTE",
+        "d_170": 0,
+        "d_140": 0,
+        "do_100": 0,
+        "co_70": 0,
+        "extra_pont": 0
+      },
+      {
+        "nev": "Könnyű János",
+        "csapat": "ERSTE",
+        "d_170": 1,
+        "d_140": 2,
+        "do_100": 1,
+        "co_70": 0,
+        "extra_pont": 6
+      },
+      {
+        "nev": "Mohr Lajos",
+        "csapat": "ERSTE",
+        "d_170": 0,
+        "d_140": 1,
+        "do_100": 0,
+        "co_70": 0,
+        "extra_pont": 1
+      },
+      {
+        "nev": "Csjernyik István",
+        "csapat": "MNB SK 1",
+        "d_170": 0,
+        "d_140": 2,
+        "do_100": 0,
+        "co_70": 0,
+        "extra_pont": 2
+      },
+      {
+        "nev": "Tengely Veronika",
+        "csapat": "MNB SK 1",
+        "d_170": 0,
+        "d_140": 0,
+        "do_100": 1,
+        "co_70": 0,
+        "extra_pont": 2
+      },
+      {
+        "nev": "Nágel Balázs",
+        "csapat": "MNB SK 1",
+        "d_170": 0,
+        "d_140": 0,
+        "do_100": 0,
+        "co_70": 0,
+        "extra_pont": 0
+      }
+    ],
+    "papir_vegeredmeny": "4:8",
+    "osszes_leg": "11:16",
+    "reszmeccsek_szama": 12
   }
 ]
