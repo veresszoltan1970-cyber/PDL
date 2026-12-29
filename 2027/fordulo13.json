@@ -211,5 +211,218 @@
     "papir_vegeredmeny": "2:10",
     "osszes_leg": "8:20",
     "reszmeccsek_szama": 12
+  },
+  {
+    "forras": "github_inbox_merged",
+    "datum": "2027-01-29",
+    "szakasz": "alapszakasz",
+    "ag": null,
+    "fordulo": 13,
+    "forduloNev": "13. Forduló",
+    "tipus": "alapszakasz",
+    "hazai_csapat": "OTP 2",
+    "vendeg_csapat": "GARANTIQA",
+    "meccsek": [
+      {
+        "reszmeccs_sorszam": 1,
+        "blokk": 1,
+        "hazai": "Réthelyi Attila",
+        "vendeg": "Kovács István",
+        "eredmeny": "2:0",
+        "h_atlag": 48.5,
+        "v_atlag": 34.5,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 2,
+        "blokk": 1,
+        "hazai": "Konkoly Zsuzsanna",
+        "vendeg": "Nagy Sándor Mátyás",
+        "eredmeny": "2:1",
+        "h_atlag": 25,
+        "v_atlag": 31.1,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 3,
+        "blokk": 1,
+        "hazai": "Benkő Lajos",
+        "vendeg": "Beregi Gabriella",
+        "eredmeny": "2:1",
+        "h_atlag": 33.6,
+        "v_atlag": 27.96,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 4,
+        "blokk": 1,
+        "hazai": "Réthelyi Attila & Konkoly Zsuzsanna",
+        "vendeg": "Nagy Sándor Mátyás & Kovács István",
+        "eredmeny": "1:2",
+        "h_atlag": 0,
+        "v_atlag": 0,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 5,
+        "blokk": 2,
+        "hazai": "Konkoly Zsuzsanna",
+        "vendeg": "Beregi Gabriella",
+        "eredmeny": "2:1",
+        "h_atlag": 30.5,
+        "v_atlag": 33.2,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 6,
+        "blokk": 2,
+        "hazai": "Benkő Lajos",
+        "vendeg": "Kovács István",
+        "eredmeny": "2:0",
+        "h_atlag": 33.79,
+        "v_atlag": 32.97,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 7,
+        "blokk": 2,
+        "hazai": "Réthelyi Attila",
+        "vendeg": "Nagy Sándor Mátyás",
+        "eredmeny": "2:0",
+        "h_atlag": 54.65,
+        "v_atlag": 35.22,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 8,
+        "blokk": 2,
+        "hazai": "Konkoly Zsuzsanna & Benkő Lajos",
+        "vendeg": "Kovács István & Beregi Gabriella",
+        "eredmeny": "0:2",
+        "h_atlag": 0,
+        "v_atlag": 0,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 9,
+        "blokk": 3,
+        "hazai": "Réthelyi Attila",
+        "vendeg": "Beregi Gabriella",
+        "eredmeny": "2:0",
+        "h_atlag": 47,
+        "v_atlag": 36,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 10,
+        "blokk": 3,
+        "hazai": "Kozlok Krisztián",
+        "vendeg": "Nagy Sándor Mátyás",
+        "eredmeny": "2:1",
+        "h_atlag": 40.6,
+        "v_atlag": 38.69,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 11,
+        "blokk": 3,
+        "hazai": "Konkoly Zsuzsanna",
+        "vendeg": "Kovács István",
+        "eredmeny": "2:0",
+        "h_atlag": 30.8,
+        "v_atlag": 31.6,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 12,
+        "blokk": 3,
+        "hazai": "Réthelyi Attila & Kozlok Krisztián",
+        "vendeg": "Nagy Sándor Mátyás & Beregi Gabriella",
+        "eredmeny": "2:0",
+        "h_atlag": 0,
+        "v_atlag": 0,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 0
+      }
+    ],
+    "statisztikak": [
+      {
+        "nev": "Réthelyi Attila",
+        "csapat": "OTP 2",
+        "d_170": 0,
+        "d_140": 0,
+        "do_100": 0,
+        "co_70": 1,
+        "extra_pont": 1
+      },
+      {
+        "nev": "Konkoly Zsuzsanna",
+        "csapat": "OTP 2",
+        "d_170": 0,
+        "d_140": 0,
+        "do_100": 0,
+        "co_70": 0,
+        "extra_pont": 0
+      },
+      {
+        "nev": "Benkő Lajos",
+        "csapat": "OTP 2",
+        "d_170": 0,
+        "d_140": 0,
+        "do_100": 0,
+        "co_70": 0,
+        "extra_pont": 0
+      },
+      {
+        "nev": "Kozlok Krisztián",
+        "csapat": "OTP 2",
+        "d_170": 0,
+        "d_140": 1,
+        "do_100": 0,
+        "co_70": 0,
+        "extra_pont": 1
+      },
+      {
+        "nev": "Nagy Sándor Mátyás",
+        "csapat": "GARANTIQA",
+        "d_170": 0,
+        "d_140": 0,
+        "do_100": 0,
+        "co_70": 0,
+        "extra_pont": 0
+      },
+      {
+        "nev": "Kovács István",
+        "csapat": "GARANTIQA",
+        "d_170": 0,
+        "d_140": 1,
+        "do_100": 0,
+        "co_70": 0,
+        "extra_pont": 1
+      },
+      {
+        "nev": "Beregi Gabriella",
+        "csapat": "GARANTIQA",
+        "d_170": 0,
+        "d_140": 0,
+        "do_100": 0,
+        "co_70": 0,
+        "extra_pont": 0
+      }
+    ],
+    "papir_vegeredmeny": "10:2",
+    "osszes_leg": "21:8",
+    "reszmeccsek_szama": 12
   }
 ]
