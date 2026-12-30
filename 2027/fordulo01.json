@@ -202,5 +202,218 @@
     "papir_vegeredmeny": "8:4",
     "osszes_leg": "17:11",
     "reszmeccsek_szama": 12
+  },
+  {
+    "forras": "github_inbox_merged",
+    "datum": "2027-01-30",
+    "szakasz": "alapszakasz",
+    "ag": null,
+    "fordulo": 1,
+    "forduloNev": "1. Forduló",
+    "tipus": "alapszakasz",
+    "hazai_csapat": "OTP 1",
+    "vendeg_csapat": "OTP 2",
+    "meccsek": [
+      {
+        "reszmeccs_sorszam": 1,
+        "blokk": 1,
+        "hazai": "Veress Zoltán",
+        "vendeg": "Konkoly Zsuzsanna",
+        "eredmeny": "2:0",
+        "h_atlag": 75.1,
+        "v_atlag": 39.2,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 2,
+        "blokk": 1,
+        "hazai": "Asztalán Teréz",
+        "vendeg": "Réthelyi Attila",
+        "eredmeny": "2:1",
+        "h_atlag": 39.9,
+        "v_atlag": 47.8,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 3,
+        "blokk": 1,
+        "hazai": "Bakondi Milán",
+        "vendeg": "Kozlok Krisztián",
+        "eredmeny": "2:0",
+        "h_atlag": 68.3,
+        "v_atlag": 46.6,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 4,
+        "blokk": 1,
+        "hazai": "Veress Zoltán & Asztalán Teréz",
+        "vendeg": "Réthelyi Attila & Konkoly Zsuzsanna",
+        "eredmeny": "2:0",
+        "h_atlag": 0,
+        "v_atlag": 0,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 5,
+        "blokk": 2,
+        "hazai": "Asztalán Teréz",
+        "vendeg": "Kozlok Krisztián",
+        "eredmeny": "0:2",
+        "h_atlag": 32.5,
+        "v_atlag": 47.7,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 6,
+        "blokk": 2,
+        "hazai": "Bakondi Milán",
+        "vendeg": "Konkoly Zsuzsanna",
+        "eredmeny": "2:0",
+        "h_atlag": 65.3,
+        "v_atlag": 42.9,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 7,
+        "blokk": 2,
+        "hazai": "Veress Zoltán",
+        "vendeg": "Réthelyi Attila",
+        "eredmeny": "2:0",
+        "h_atlag": 57.8,
+        "v_atlag": 49.2,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 8,
+        "blokk": 2,
+        "hazai": "Asztalán Teréz & Bakondi Milán",
+        "vendeg": "Konkoly Zsuzsanna & Kozlok Krisztián",
+        "eredmeny": "2:1",
+        "h_atlag": 0,
+        "v_atlag": 0,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 9,
+        "blokk": 3,
+        "hazai": "Sipos Bálint",
+        "vendeg": "Kozlok Krisztián",
+        "eredmeny": "2:0",
+        "h_atlag": 66.8,
+        "v_atlag": 26.7,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 10,
+        "blokk": 3,
+        "hazai": "Bakondi Milán",
+        "vendeg": "Réthelyi Attila",
+        "eredmeny": "2:0",
+        "h_atlag": 68.3,
+        "v_atlag": 51.6,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 11,
+        "blokk": 3,
+        "hazai": "Asztalán Teréz",
+        "vendeg": "Konkoly Zsuzsanna",
+        "eredmeny": "1:2",
+        "h_atlag": 29.4,
+        "v_atlag": 29.4,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 12,
+        "blokk": 3,
+        "hazai": "Bakondi Milán & Sipos Bálint",
+        "vendeg": "Réthelyi Attila & Kozlok Krisztián",
+        "eredmeny": "2:0",
+        "h_atlag": 0,
+        "v_atlag": 0,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 0
+      }
+    ],
+    "statisztikak": [
+      {
+        "nev": "Veress Zoltán",
+        "csapat": "OTP 1",
+        "d_170": 1,
+        "d_140": 1,
+        "do_100": 1,
+        "co_70": 0,
+        "extra_pont": 5
+      },
+      {
+        "nev": "Asztalán Teréz",
+        "csapat": "OTP 1",
+        "d_170": 0,
+        "d_140": 0,
+        "do_100": 0,
+        "co_70": 0,
+        "extra_pont": 0
+      },
+      {
+        "nev": "Bakondi Milán",
+        "csapat": "OTP 1",
+        "d_170": 0,
+        "d_140": 0,
+        "do_100": 1,
+        "co_70": 0,
+        "extra_pont": 2
+      },
+      {
+        "nev": "Sipos Bálint",
+        "csapat": "OTP 1",
+        "d_170": 0,
+        "d_140": 0,
+        "do_100": 0,
+        "co_70": 0,
+        "extra_pont": 0
+      },
+      {
+        "nev": "Réthelyi Attila",
+        "csapat": "OTP 2",
+        "d_170": 0,
+        "d_140": 0,
+        "do_100": 0,
+        "co_70": 0,
+        "extra_pont": 0
+      },
+      {
+        "nev": "Konkoly Zsuzsanna",
+        "csapat": "OTP 2",
+        "d_170": 0,
+        "d_140": 0,
+        "do_100": 0,
+        "co_70": 0,
+        "extra_pont": 0
+      },
+      {
+        "nev": "Kozlok Krisztián",
+        "csapat": "OTP 2",
+        "d_170": 0,
+        "d_140": 0,
+        "do_100": 1,
+        "co_70": 0,
+        "extra_pont": 2
+      }
+    ],
+    "papir_vegeredmeny": "10:2",
+    "osszes_leg": "21:6",
+    "reszmeccsek_szama": 12
   }
 ]
