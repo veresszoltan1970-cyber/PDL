@@ -1,0 +1,61 @@
+name: Védett fájlok törlés elleni védelme
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - '2026/**'
+      - '2027/bankok.json'
+      - '2027/jatekosok.json'
+      - '2027/mesterlista.json'
+      - '2027/naptar.json'
+      - 'pdl_config.json'
+
+permissions:
+  contents: write
+
+jobs:
+  protect-deleted-files:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Repó letöltése
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Védett fájlok törlésének ellenőrzése és visszaállítása
+        run: |
+          COMMIT_MSG="$(git log -1 --pretty=%B)"
+
+          if echo "$COMMIT_MSG" | grep -iq "\[engedelyezve\]"; then
+            echo "Szándékos módosítás/törlés ([engedelyezve] kulcsszó megadva). Nincs teendő."
+            exit 0
+          fi
+
+          DELETED_FILES="$(git diff --diff-filter=D --name-only HEAD~1 HEAD)"
+          if [ -z "$DELETED_FILES" ]; then
+            echo "Nem történt fájltörlés. Nincs teendő."
+            exit 0
+          fi
+
+          RESTORED=0
+          while IFS= read -r file; do
+            case "$file" in
+              2026/*|2027/bankok.json|2027/jatekosok.json|2027/mesterlista.json|2027/naptar.json|pdl_config.json)
+                echo "Védett fájl törlése észlelve, visszaállítás: $file"
+                git checkout HEAD~1 -- "$file"
+                RESTORED=1
+                ;;
+            esac
+          done <<< "$DELETED_FILES"
+
+          if [ "$RESTORED" -eq 1 ]; then
+            git config user.name "PDL Fájlvédelem"
+            git config user.email "actions@github.com"
+            git commit -m "Védelem: véletlenül törölt fájl(ok) automatikus visszaállítása [skip ci]"
+            git push
+            echo "A védett fájl(ok) sikeresen visszaállítva!"
+          else
+            echo "A törölt fájlok nem szerepelnek a védett listán."
+          fi
