@@ -1,0 +1,49 @@
+{
+  "forras": "web_scorer_501_merged_12",
+  "datum": "2027-01-15",
+  "szakasz": "alapszakasz",
+  "ag": null,
+  "fordulo": "10. Forduló",
+  "forduloNev": "10. Forduló",
+  "tipus": "alapszakasz",
+  "hazai_csapat": "UNICREDIT",
+  "vendeg_csapat": "MFB",
+  "papir_vegeredmeny": "1:0",
+  "osszes_leg": "2:0",
+  "reszmeccsek_szama": 1,
+  "meccsek": [
+    {
+      "reszmeccs_sorszam": 1,
+      "blokk": 1,
+      "hazai": "Belicza Fanni Mirella",
+      "vendeg": "Albrecht Balázs",
+      "eredmeny": "2:0",
+      "h_atlag": 136.64,
+      "v_atlag": 121.14,
+      "h_max_kiszallo": 81,
+      "v_max_kiszallo": 0
+    }
+  ],
+  "statisztikak": [
+    {
+      "nev": "Belicza Fanni Mirella",
+      "csapat": "UNICREDIT",
+      "d_170": 0,
+      "d_140": 6,
+      "do_100": 0,
+      "co_70": 2,
+      "extra_pont": 8
+    },
+    {
+      "nev": "Albrecht Balázs",
+      "csapat": "MFB",
+      "d_170": 0,
+      "d_140": 6,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 6
+    }
+  ],
+  "nem_nevezett_jatekosok": [],
+  "figyelmeztetesek": []
+}
