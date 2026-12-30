@@ -1,0 +1,204 @@
+{
+  "forras": "web_scorer_501_merged_12",
+  "datum": "2027-01-15",
+  "szakasz": "alapszakasz",
+  "ag": null,
+  "fordulo": "11. Forduló",
+  "forduloNev": "11. Forduló",
+  "tipus": "alapszakasz",
+  "hazai_csapat": "COFIDIS",
+  "vendeg_csapat": "UNICREDIT",
+  "papir_vegeredmeny": "0:12",
+  "osszes_leg": "5:24",
+  "reszmeccsek_szama": 12,
+  "meccsek": [
+    {
+      "reszmeccs_sorszam": 1,
+      "blokk": 1,
+      "hazai": "Abai Sándor",
+      "vendeg": "Belicza Fanni Mirella",
+      "eredmeny": "1:2",
+      "h_atlag": 67,
+      "v_atlag": 75.7,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 118
+    },
+    {
+      "reszmeccs_sorszam": 2,
+      "blokk": 1,
+      "hazai": "Bányainé Kocsis Mariann",
+      "vendeg": "Deák Csongor",
+      "eredmeny": "0:2",
+      "h_atlag": 69.9,
+      "v_atlag": 57.1,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 99
+    },
+    {
+      "reszmeccs_sorszam": 3,
+      "blokk": 1,
+      "hazai": "Baranyai Nagy Erzsébet",
+      "vendeg": "Horváth Zoltán",
+      "eredmeny": "0:2",
+      "h_atlag": 72.9,
+      "v_atlag": 70.7,
+      "h_max_kiszallo": 68,
+      "v_max_kiszallo": 65
+    },
+    {
+      "reszmeccs_sorszam": 4,
+      "blokk": 1,
+      "hazai": "Abai Sándor & Bányainé Kocsis Mariann",
+      "vendeg": "Belicza Fanni Mirella & Deák Csongor",
+      "eredmeny": "0:2",
+      "h_atlag": 65.2,
+      "v_atlag": 63.7,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 86
+    },
+    {
+      "reszmeccs_sorszam": 5,
+      "blokk": 2,
+      "hazai": "Bányainé Kocsis Mariann",
+      "vendeg": "Horváth Zoltán",
+      "eredmeny": "0:2",
+      "h_atlag": 57.6,
+      "v_atlag": 63.9,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 86
+    },
+    {
+      "reszmeccs_sorszam": 6,
+      "blokk": 2,
+      "hazai": "Baranyai Nagy Erzsébet",
+      "vendeg": "Deák Csongor",
+      "eredmeny": "0:2",
+      "h_atlag": 56.9,
+      "v_atlag": 60,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 83
+    },
+    {
+      "reszmeccs_sorszam": 7,
+      "blokk": 2,
+      "hazai": "Abai Sándor",
+      "vendeg": "Belicza Fanni Mirella",
+      "eredmeny": "1:2",
+      "h_atlag": 57.6,
+      "v_atlag": 54.9,
+      "h_max_kiszallo": 54,
+      "v_max_kiszallo": 89
+    },
+    {
+      "reszmeccs_sorszam": 8,
+      "blokk": 2,
+      "hazai": "Bányainé Kocsis Mariann & Baranyai Nagy Erzsébet",
+      "vendeg": "Deák Csongor & Horváth Zoltán",
+      "eredmeny": "1:2",
+      "h_atlag": 55.5,
+      "v_atlag": 64.6,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 41
+    },
+    {
+      "reszmeccs_sorszam": 9,
+      "blokk": 3,
+      "hazai": "Abai Sándor",
+      "vendeg": "Horváth Zoltán",
+      "eredmeny": "0:2",
+      "h_atlag": 69.6,
+      "v_atlag": 65.3,
+      "h_max_kiszallo": 36,
+      "v_max_kiszallo": 88
+    },
+    {
+      "reszmeccs_sorszam": 10,
+      "blokk": 3,
+      "hazai": "Baranyai Nagy Erzsébet",
+      "vendeg": "Belicza Fanni Mirella",
+      "eredmeny": "0:2",
+      "h_atlag": 64.8,
+      "v_atlag": 56.2,
+      "h_max_kiszallo": 71,
+      "v_max_kiszallo": 45
+    },
+    {
+      "reszmeccs_sorszam": 11,
+      "blokk": 3,
+      "hazai": "Bányainé Kocsis Mariann",
+      "vendeg": "Deák Csongor",
+      "eredmeny": "1:2",
+      "h_atlag": 58.4,
+      "v_atlag": 58.6,
+      "h_max_kiszallo": 62,
+      "v_max_kiszallo": 99
+    },
+    {
+      "reszmeccs_sorszam": 12,
+      "blokk": 3,
+      "hazai": "Abai Sándor & Baranyai Nagy Erzsébet",
+      "vendeg": "Belicza Fanni Mirella & Horváth Zoltán",
+      "eredmeny": "1:2",
+      "h_atlag": 55.7,
+      "v_atlag": 57.9,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 104
+    }
+  ],
+  "statisztikak": [
+    {
+      "nev": "Abai Sándor",
+      "csapat": "COFIDIS",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 0
+    },
+    {
+      "nev": "Belicza Fanni Mirella",
+      "csapat": "UNICREDIT",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 2,
+      "co_70": 2,
+      "extra_pont": 7
+    },
+    {
+      "nev": "Bányainé Kocsis Mariann",
+      "csapat": "COFIDIS",
+      "d_170": 0,
+      "d_140": 3,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 3
+    },
+    {
+      "nev": "Deák Csongor",
+      "csapat": "UNICREDIT",
+      "d_170": 0,
+      "d_140": 2,
+      "do_100": 0,
+      "co_70": 4,
+      "extra_pont": 6
+    },
+    {
+      "nev": "Baranyai Nagy Erzsébet",
+      "csapat": "COFIDIS",
+      "d_170": 0,
+      "d_140": 3,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 3
+    },
+    {
+      "nev": "Horváth Zoltán",
+      "csapat": "UNICREDIT",
+      "d_170": 0,
+      "d_140": 1,
+      "do_100": 1,
+      "co_70": 2,
+      "extra_pont": 5
+    }
+  ]
+}
