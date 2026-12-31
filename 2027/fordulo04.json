@@ -1,0 +1,40 @@
+[
+  {
+    "forras": "github_inbox_merged",
+    "datum": "2027-01-15",
+    "szakasz": "alapszakasz",
+    "ag": null,
+    "fordulo": 4,
+    "forduloNev": "4. Forduló",
+    "tipus": "alapszakasz",
+    "hazai_csapat": "UNICREDIT",
+    "vendeg_csapat": "K&H",
+    "meccsek": [
+      {
+        "reszmeccs_sorszam": 1,
+        "blokk": 1,
+        "hazai": "Unicredit Péter",
+        "vendeg": "???",
+        "eredmeny": "2:0",
+        "h_atlag": 0,
+        "v_atlag": 0,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 0
+      }
+    ],
+    "statisztikak": [
+      {
+        "nev": "Unicredit Péter",
+        "csapat": "UNICREDIT",
+        "d_170": 0,
+        "d_140": 0,
+        "do_100": 0,
+        "co_70": 0,
+        "extra_pont": 0
+      }
+    ],
+    "papir_vegeredmeny": "1:0",
+    "osszes_leg": "2:0",
+    "reszmeccsek_szama": 1
+  }
+]
