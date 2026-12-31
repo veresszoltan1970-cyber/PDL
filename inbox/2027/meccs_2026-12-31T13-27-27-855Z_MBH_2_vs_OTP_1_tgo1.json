@@ -1,0 +1,67 @@
+{
+  "forras": "web_scorer_501_merged_12",
+  "datum": "2027-01-15",
+  "szakasz": "alapszakasz",
+  "ag": null,
+  "fordulo": "2. Forduló",
+  "forduloNev": "2. Forduló",
+  "tipus": "alapszakasz",
+  "hazai_csapat": "MBH 2",
+  "vendeg_csapat": "OTP 1",
+  "papir_vegeredmeny": "0:1",
+  "osszes_leg": "0:2",
+  "reszmeccsek_szama": 1,
+  "meccsek": [
+    {
+      "reszmeccs_sorszam": 4,
+      "blokk": 1,
+      "hazai": "Khotricza Tamás & Kissné Kovács Ildikó",
+      "vendeg": "Veress Zoltán & Sipos Bálint",
+      "eredmeny": "0:2",
+      "h_atlag": 79,
+      "v_atlag": 115.62,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 139
+    }
+  ],
+  "statisztikak": [
+    {
+      "nev": "Khotricza Tamás",
+      "csapat": "MBH 2",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 0
+    },
+    {
+      "nev": "Kissné Kovács Ildikó",
+      "csapat": "MBH 2",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 0
+    },
+    {
+      "nev": "Veress Zoltán",
+      "csapat": "OTP 1",
+      "d_170": 3,
+      "d_140": 1,
+      "do_100": 1,
+      "co_70": 0,
+      "extra_pont": 9
+    },
+    {
+      "nev": "Sipos Bálint",
+      "csapat": "OTP 1",
+      "d_170": 0,
+      "d_140": 0,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 0
+    }
+  ],
+  "nem_nevezett_jatekosok": [],
+  "figyelmeztetesek": []
+}
