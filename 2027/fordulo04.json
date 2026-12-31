@@ -20,6 +20,17 @@
         "v_atlag": 0,
         "h_max_kiszallo": 0,
         "v_max_kiszallo": 0
+      },
+      {
+        "reszmeccs_sorszam": 4,
+        "blokk": 1,
+        "hazai": "Unicredit Péter & Belicza Fanni Mirella",
+        "vendeg": "??? & Rekop Ádám",
+        "eredmeny": "2:0",
+        "h_atlag": 0,
+        "v_atlag": 0,
+        "h_max_kiszallo": 0,
+        "v_max_kiszallo": 0
       }
     ],
     "statisztikak": [
@@ -31,10 +42,28 @@
         "do_100": 0,
         "co_70": 0,
         "extra_pont": 0
+      },
+      {
+        "nev": "Belicza Fanni Mirella",
+        "csapat": "UNICREDIT",
+        "d_170": 0,
+        "d_140": 0,
+        "do_100": 0,
+        "co_70": 0,
+        "extra_pont": 0
+      },
+      {
+        "nev": "Rekop Ádám",
+        "csapat": "K&H",
+        "d_170": 0,
+        "d_140": 0,
+        "do_100": 0,
+        "co_70": 0,
+        "extra_pont": 0
       }
     ],
-    "papir_vegeredmeny": "1:0",
-    "osszes_leg": "2:0",
-    "reszmeccsek_szama": 1
+    "papir_vegeredmeny": "2:0",
+    "osszes_leg": "4:0",
+    "reszmeccsek_szama": 2
   }
 ]
