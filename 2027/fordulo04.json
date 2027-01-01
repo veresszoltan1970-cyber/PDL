@@ -1105,17 +1105,28 @@
         "v_atlag": 78.62,
         "h_max_kiszallo": 100,
         "v_max_kiszallo": 128
+      },
+      {
+        "reszmeccs_sorszam": 12,
+        "blokk": 3,
+        "hazai": "Bárdos Boglárka & Csák Márton",
+        "vendeg": "Abai Sándor & Czudar Farkas",
+        "eredmeny": "2:0",
+        "h_atlag": 104.61,
+        "v_atlag": 51.57,
+        "h_max_kiszallo": 23,
+        "v_max_kiszallo": 0
       }
     ],
     "statisztikak": [
       {
         "nev": "Bárdos Boglárka",
         "csapat": "OTP 2",
-        "d_170": 4,
-        "d_140": 2,
+        "d_170": 6,
+        "d_140": 4,
         "do_100": 2,
         "co_70": 0,
-        "extra_pont": 14
+        "extra_pont": 20
       },
       {
         "nev": "Abai Sándor",
@@ -1143,10 +1154,28 @@
         "do_100": 1,
         "co_70": 0,
         "extra_pont": 5
+      },
+      {
+        "nev": "Csák Márton",
+        "csapat": "OTP 2",
+        "d_170": 0,
+        "d_140": 0,
+        "do_100": 0,
+        "co_70": 0,
+        "extra_pont": 0
+      },
+      {
+        "nev": "Czudar Farkas",
+        "csapat": "COFIDIS",
+        "d_170": 0,
+        "d_140": 0,
+        "do_100": 0,
+        "co_70": 0,
+        "extra_pont": 0
       }
     ],
-    "papir_vegeredmeny": "1:1",
-    "osszes_leg": "3:2",
-    "reszmeccsek_szama": 2
+    "papir_vegeredmeny": "2:1",
+    "osszes_leg": "5:2",
+    "reszmeccsek_szama": 3
   }
 ]
