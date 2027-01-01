@@ -1,0 +1,64 @@
+{
+  "forras": "web_scorer_501_merged_12",
+  "datum": "2027-01-15",
+  "szakasz": "alapszakasz",
+  "ag": null,
+  "fordulo": "4. Forduló",
+  "forduloNev": "4. Forduló",
+  "tipus": "alapszakasz",
+  "hazai_csapat": "ERSTE",
+  "vendeg_csapat": "OTP 1",
+  "papir_vegeredmeny": "0:1",
+  "osszes_leg": "0:2",
+  "reszmeccsek_szama": 1,
+  "meccsek": [
+    {
+      "reszmeccs_sorszam": 1,
+      "blokk": 1,
+      "hazai": "Beregszászi Brigitta",
+      "vendeg": "Teszt Otp1",
+      "eredmeny": "0:2",
+      "h_atlag": 92.43,
+      "v_atlag": 125.25,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 136
+    }
+  ],
+  "statisztikak": [
+    {
+      "nev": "Beregszászi Brigitta",
+      "csapat": "ERSTE",
+      "d_170": 0,
+      "d_140": 4,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 4
+    },
+    {
+      "nev": "Teszt Otp1",
+      "csapat": "OTP 1",
+      "d_170": 1,
+      "d_140": 4,
+      "do_100": 1,
+      "co_70": 0,
+      "extra_pont": 8,
+      "nem_nevezett": true
+    }
+  ],
+  "nem_nevezett_jatekosok": [
+    {
+      "nev": "Teszt Otp1",
+      "becenev": "otp1",
+      "csapat": "OTP 1",
+      "nem": "Férfi",
+      "nem_nevezett": true,
+      "reszmeccsek": [
+        1
+      ],
+      "figyelmeztetes": "Figyelem: Teszt Otp1 még nem szerepelt a hivatalos névsorban (OTP 1), felvétele a 2027/jatekosok.json listába ellenőrizendő."
+    }
+  ],
+  "figyelmeztetesek": [
+    "Figyelem: Teszt Otp1 még nem szerepelt a hivatalos névsorban (OTP 1), felvétele a 2027/jatekosok.json listába ellenőrizendő."
+  ]
+}
