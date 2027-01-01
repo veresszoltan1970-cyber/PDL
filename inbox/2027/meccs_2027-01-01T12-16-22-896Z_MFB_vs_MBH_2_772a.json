@@ -1,0 +1,49 @@
+{
+  "forras": "web_scorer_501_merged_12",
+  "datum": "2027-01-15",
+  "szakasz": "alapszakasz",
+  "ag": null,
+  "fordulo": "4. Forduló",
+  "forduloNev": "4. Forduló",
+  "tipus": "alapszakasz",
+  "hazai_csapat": "MFB",
+  "vendeg_csapat": "MBH 2",
+  "papir_vegeredmeny": "0:1",
+  "osszes_leg": "0:2",
+  "reszmeccsek_szama": 1,
+  "meccsek": [
+    {
+      "reszmeccs_sorszam": 1,
+      "blokk": 1,
+      "hazai": "Papp Ágnes",
+      "vendeg": "Kissné Kovács Ildikó",
+      "eredmeny": "0:2",
+      "h_atlag": 64.14,
+      "v_atlag": 136.64,
+      "h_max_kiszallo": 0,
+      "v_max_kiszallo": 41
+    }
+  ],
+  "statisztikak": [
+    {
+      "nev": "Papp Ágnes",
+      "csapat": "MFB",
+      "d_170": 0,
+      "d_140": 3,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 3
+    },
+    {
+      "nev": "Kissné Kovács Ildikó",
+      "csapat": "MBH 2",
+      "d_170": 2,
+      "d_140": 4,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 8
+    }
+  ],
+  "nem_nevezett_jatekosok": [],
+  "figyelmeztetesek": []
+}
