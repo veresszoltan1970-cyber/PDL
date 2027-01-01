@@ -1,0 +1,64 @@
+{
+  "forras": "web_scorer_501_merged_12",
+  "datum": "2027-01-15",
+  "szakasz": "alapszakasz",
+  "ag": null,
+  "fordulo": "4. Forduló",
+  "forduloNev": "4. Forduló",
+  "tipus": "alapszakasz",
+  "hazai_csapat": "MNB SK 2",
+  "vendeg_csapat": "GARANTIQA",
+  "papir_vegeredmeny": "1:0",
+  "osszes_leg": "2:0",
+  "reszmeccsek_szama": 1,
+  "meccsek": [
+    {
+      "reszmeccs_sorszam": 1,
+      "blokk": 1,
+      "hazai": "Aaaaaaaateszt",
+      "vendeg": "Beregi Gabriella",
+      "eredmeny": "2:0",
+      "h_atlag": 125.25,
+      "v_atlag": 101.86,
+      "h_max_kiszallo": 81,
+      "v_max_kiszallo": 0
+    }
+  ],
+  "statisztikak": [
+    {
+      "nev": "Aaaaaaaateszt",
+      "csapat": "MNB SK 2",
+      "d_170": 0,
+      "d_140": 6,
+      "do_100": 0,
+      "co_70": 2,
+      "extra_pont": 8,
+      "nem_nevezett": true
+    },
+    {
+      "nev": "Beregi Gabriella",
+      "csapat": "GARANTIQA",
+      "d_170": 0,
+      "d_140": 5,
+      "do_100": 0,
+      "co_70": 0,
+      "extra_pont": 5
+    }
+  ],
+  "nem_nevezett_jatekosok": [
+    {
+      "nev": "Aaaaaaaateszt",
+      "becenev": "aateszti",
+      "csapat": "MNB SK 2",
+      "nem": "Női",
+      "nem_nevezett": true,
+      "reszmeccsek": [
+        1
+      ],
+      "figyelmeztetes": "Figyelem: Aaaaaaaateszt még nem szerepelt a hivatalos névsorban (MNB SK 2), felvétele a 2027/jatekosok.json listába ellenőrizendő."
+    }
+  ],
+  "figyelmeztetesek": [
+    "Figyelem: Aaaaaaaateszt még nem szerepelt a hivatalos névsorban (MNB SK 2), felvétele a 2027/jatekosok.json listába ellenőrizendő."
+  ]
+}
