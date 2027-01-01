@@ -1,0 +1,49 @@
+[
+  {
+    "forras": "github_inbox_merged",
+    "datum": "2027-01-15",
+    "szakasz": "alapszakasz",
+    "ag": null,
+    "fordulo": 5,
+    "forduloNev": "5. Forduló",
+    "tipus": "alapszakasz",
+    "hazai_csapat": "MFB",
+    "vendeg_csapat": "ERSTE",
+    "meccsek": [
+      {
+        "reszmeccs_sorszam": 1,
+        "blokk": 1,
+        "hazai": "Albrecht Balázs",
+        "vendeg": "Bruzsik Nikolett Triniti",
+        "eredmeny": "2:0",
+        "h_atlag": 141.53,
+        "v_atlag": 60.2,
+        "h_max_kiszallo": 121,
+        "v_max_kiszallo": 0
+      }
+    ],
+    "statisztikak": [
+      {
+        "nev": "Albrecht Balázs",
+        "csapat": "MFB",
+        "d_170": 2,
+        "d_140": 2,
+        "do_100": 1,
+        "co_70": 0,
+        "extra_pont": 8
+      },
+      {
+        "nev": "Bruzsik Nikolett Triniti",
+        "csapat": "ERSTE",
+        "d_170": 0,
+        "d_140": 2,
+        "do_100": 0,
+        "co_70": 0,
+        "extra_pont": 2
+      }
+    ],
+    "papir_vegeredmeny": "1:0",
+    "osszes_leg": "2:0",
+    "reszmeccsek_szama": 1
+  }
+]
