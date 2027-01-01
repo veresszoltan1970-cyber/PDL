@@ -46,6 +46,10 @@ function teamKey(raw) {
     .replace(/[^a-z0-9]/g, "");
 }
 
+function playerKey(nev, csapat) {
+  return `${stripAccents(nev).replace(/\s+/g, " ")}|${teamKey(csapat)}`;
+}
+
 function isPlayoffText(text) {
   return /rájátszás|rajatszas|alsóház|alsohaz|felsőház|felsohaz|\br\s*\d+/i.test(String(text || ""));
 }
@@ -321,12 +325,130 @@ function mergeMatchRecord(existingMatch, incomingDoc, roundInfo) {
   };
 }
 
+function normalizeNewPlayerEntry(raw) {
+  if (!raw || typeof raw !== "object") return null;
+  const nev = String(raw.nev || raw.name || "").trim().replace(/\s+/g, " ");
+  const csapat = String(raw.csapat || raw.team || "").trim().toUpperCase();
+  if (!nev || nev === "???" || !csapat) return null;
+
+  const fallbackNick = nev.split(/\s+/).slice(-1)[0] || nev;
+  const becenev = String(raw.becenev || raw.nickname || "").trim() || fallbackNick;
+  const rawNem = String(raw.nem || raw.gender || "").trim();
+  const nem = rawNem === "Férfi" || rawNem === "Női" ? rawNem : (rawNem || "Ismeretlen");
+
+  return { nev, becenev, csapat, nem };
+}
+
+function collectUnregisteredFromDoc(doc, bucket) {
+  if (!doc || typeof doc !== "object") return;
+
+  if (Array.isArray(doc.nem_nevezett_jatekosok)) {
+    for (const item of doc.nem_nevezett_jatekosok) {
+      const entry = normalizeNewPlayerEntry(item);
+      if (entry) bucket.push(entry);
+    }
+  }
+
+  if (Array.isArray(doc.statisztikak)) {
+    for (const st of doc.statisztikak) {
+      if (st && st.nem_nevezett === true) {
+        const entry = normalizeNewPlayerEntry(st);
+        if (entry) bucket.push(entry);
+      }
+    }
+  }
+}
+
+function extractPlayerArray(parsed) {
+  if (Array.isArray(parsed)) return parsed;
+  if (parsed && Array.isArray(parsed.jatekosok)) return parsed.jatekosok;
+  if (parsed && Array.isArray(parsed.players)) return parsed.players;
+  return [];
+}
+
+function formatPlayersJson(list) {
+  if (!list.length) return "[]\n";
+  const lines = list.map(p =>
+    `  { "nev": ${JSON.stringify(p.nev)}, "becenev": ${JSON.stringify(p.becenev)}, "csapat": ${JSON.stringify(p.csapat)}, "nem": ${JSON.stringify(p.nem)} }`
+  );
+  return `[\n${lines.join(",\n")}\n]\n`;
+}
+
+function syncUnregisteredPlayersFile(year, incomingEntries) {
+  const yearDir = path.join(ROOT_DIR, String(year));
+  const officialPath = path.join(yearDir, "jatekosok.json");
+  const newPlayersPath = path.join(yearDir, "uj_nevezett_jatekosok.json");
+
+  const officialKeys = new Set();
+  if (fs.existsSync(officialPath)) {
+    const officialList = extractPlayerArray(readJsonSafe(officialPath));
+    for (const p of officialList) {
+      const nev = String(p?.nev || p?.name || "").trim();
+      const csapat = String(p?.csapat || p?.team || "").trim();
+      if (nev && csapat) {
+        officialKeys.add(playerKey(nev, csapat));
+      }
+    }
+  }
+
+  const fileExisted = fs.existsSync(newPlayersPath);
+  const existingList = fileExisted ? extractPlayerArray(readJsonSafe(newPlayersPath)) : [];
+
+  const mergedMap = new Map();
+
+  const upsert = raw => {
+    const entry = normalizeNewPlayerEntry(raw);
+    if (!entry) return;
+    const key = playerKey(entry.nev, entry.csapat);
+    if (officialKeys.has(key)) return;
+
+    const prev = mergedMap.get(key);
+    if (!prev) {
+      mergedMap.set(key, entry);
+      return;
+    }
+
+    const updatedNem =
+      (prev.nem === "Ismeretlen" || !prev.nem) && (entry.nem === "Férfi" || entry.nem === "Női")
+        ? entry.nem
+        : prev.nem;
+    const updatedNick = prev.becenev || entry.becenev;
+    mergedMap.set(key, {
+      nev: prev.nev,
+      becenev: updatedNick,
+      csapat: prev.csapat,
+      nem: updatedNem
+    });
+  };
+
+  existingList.forEach(upsert);
+  (incomingEntries || []).forEach(upsert);
+
+  const finalList = Array.from(mergedMap.values()).sort((a, b) =>
+    a.csapat.localeCompare(b.csapat, "hu") || a.nev.localeCompare(b.nev, "hu")
+  );
+
+  if (!finalList.length && !fileExisted) return;
+
+  fs.mkdirSync(yearDir, { recursive: true });
+  const nextContent = formatPlayersJson(finalList);
+  const prevContent = fileExisted ? fs.readFileSync(newPlayersPath, "utf8") : "";
+
+  if (nextContent !== prevContent) {
+    fs.writeFileSync(newPlayersPath, nextContent, "utf8");
+    console.log(`Frissítve: ${path.relative(ROOT_DIR, newPlayersPath)} (${finalList.length} fő)`);
+  }
+}
+
 function main() {
   const inboxFiles = listJsonFilesRecursive(INBOX_DIR);
   if (!inboxFiles.length) {
     console.log("Nincs feldolgozandó fájl az inbox mappában.");
     return;
   }
+
+  const touchedYears = new Set();
+  const unregisteredByYear = new Map();
 
   for (const filePath of inboxFiles) {
     const parsedFile = readJsonSafe(filePath);
@@ -342,6 +464,12 @@ function main() {
         console.log(`Kihagyva (év < ${MIN_YEAR}): ${filePath}`);
         continue;
       }
+
+      touchedYears.add(year);
+      if (!unregisteredByYear.has(year)) {
+        unregisteredByYear.set(year, []);
+      }
+      collectUnregisteredFromDoc(doc, unregisteredByYear.get(year));
 
       const hTeamRaw = String(doc.hazai_csapat || "").trim();
       const vTeamRaw = String(doc.vendeg_csapat || "").trim();
@@ -379,6 +507,10 @@ function main() {
       fs.writeFileSync(targetFile, JSON.stringify(existingArr, null, 2) + "\n", "utf8");
       console.log(`Frissítve: ${path.relative(ROOT_DIR, targetFile)} (${hTeamRaw} vs ${vTeamRaw})`);
     }
+  }
+
+  for (const year of touchedYears) {
+    syncUnregisteredPlayersFile(year, unregisteredByYear.get(year) || []);
   }
 }
 
